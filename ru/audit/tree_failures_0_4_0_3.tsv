@@ -1,0 +1,16 @@
+version	id	stringId	kind	check	line	en	ru	detail
+0_3	2511		Notable	sign	2	25% increased Critical Damage Bonus for Attack Damage	+25% к бонусу критического урона для урона атаками	[('', '25')] vs [('+', '25')]
+0_3	2936		Normal	sign	2	15% increased Critical Damage Bonus for Attack Damage	+15% к бонусу критического урона для урона атаками	[('', '15')] vs [('+', '15')]
+0_3	6229		Notable	sign	2	40% increased Critical Damage Bonus with One Handed Melee Weapons	+40% к бонусу критического урона одноручным оружием ближнего боя	[('', '40')] vs [('+', '40')]
+0_3	15606		Notable	numbers	2	Consuming Glory grants you 3% increased Attack damage per Glory consumed for 6 seconds, up to 60% (Not supported in PoB yet)	Поглощение славы дарует вам 3% повышение урона от атак на 6 секунд за каждую единицу поглощенной славы, вплоть до 100% (Пока не поддерживается в PoB)	[('', '3'), ('', '6'), ('', '60')] vs [('', '3'), ('', '6'), ('', '100')]
+0_3	15617		Notable	numbers	3	Life Flasks applied to you grant Guard for 4 seconds equal to 8% of the Life Recovery per Second they apply (Not supported in PoB yet)	Дарует 8% от ожидаемого восстановления вашего здоровья от флакона за 1 секунду в виде обороны на 4 секунды при использовании (Пока не поддерживается в PoB)	[('', '4'), ('', '8')] vs [('', '8'), ('', '1'), ('', '4')]
+0_3	19802		Normal	sign	2	15% increased Critical Damage Bonus for Attack Damage	+15% к бонусу критического урона для урона атаками	[('', '15')] vs [('+', '15')]
+0_3	21453		Notable	numbers	3	10% chance to Defend with 200% of Armour	10% шанс на защиту с удвоенной броней	[('', '10'), ('', '200')] vs [('', '10')]
+0_3	26176		Normal	sign	2	15% increased Critical Damage Bonus for Attack Damage	+15% к бонусу критического урона для урона атаками	[('', '15')] vs [('+', '15')]
+0_3	29762		Notable	numbers	3	Warcries Debilitate Enemies	Боевые кличи изнуряют врагов на 1 секунду	[] vs [('', '1')]
+0_3	39204		Notable@Stormweaver	numbers	3	20% increased Effect of Arcane Surge on you per ten percent missing Mana (Not supported in PoB yet)	20% усиление эффекта Колдовского всплеска на вас за каждые 10% недостающей маны (Пока не поддерживается в PoB)	[('', '20')] vs [('', '20'), ('', '10')]
+0_3	53386		Normal	sign	2	15% increased Critical Damage Bonus for Attack Damage	+15% к бонусу критического урона для урона атаками	[('', '15')] vs [('+', '15')]
+0_3	54937		Notable	numbers	3	Every Rage also grants 1% increased Armour	1% увеличение брони за 1 свирепости	[('', '1')] vs [('', '1'), ('', '1')]
+0_3	57388		Notable	sign	3	20% increased Critical Damage Bonus for Attack Damage	+20% к бонусу критического урона для урона атаками	[('', '20')] vs [('+', '20')]
+0_3	64399		Normal	sign	2	15% increased Critical Damage Bonus for Attack Damage	+15% к бонусу критического урона для урона атаками	[('', '15')] vs [('+', '15')]
+0_4	59	AscendancyWitch3Notable9	Notable@Lich	oracle	1	You can apply an additional Curse	Вы можете накладывать дополнительное проклятие	Вы можете наложить дополнительное проклятие

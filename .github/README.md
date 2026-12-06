@@ -41,7 +41,7 @@ powershell -File ru\sync.ps1 -Force     # принудительно перев�
 - SimpleGraphic ([PathOfBuilding-SimpleGraphic](https://github.com/PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic)): MIT, Copyright (c) 2016 David Gowor. Правка для кириллицы (`ru/simplegraphic/cyrillic.patch`) основана на `SimpleGraphic/ru-unicode.patch` из [legendaryguides/pob-ru](https://github.com/legendaryguides/pob-ru) (MIT; в его `LICENSE.md` указано: «Copyright (c) 2016 David Gowor»).
 - [serg9375/PathOfBuilding-RU](https://github.com/serg9375/PathOfBuilding-RU) (русская версия для PoE 1): образец структуры слоя перевода, часть строк интерфейса (`ru/ui_tr/seed_poe1.tsv`) и скриптов.
 - [pathofexile-dat](https://github.com/SnosMe/poe-dat-viewer) (MIT): чтение клиента игры.
-- Шрифты кириллицы растеризованы из Liberation Sans (SIL OFL), DejaVu Sans Mono и PT Sans / PT Serif (SIL OFL); лицензии в `ru/fonts/licenses/`.
+- Шрифты кириллицы растеризованы из Liberation Sans (SIL OFL), DejaVu Sans Mono и PT Sans / PT Serif (SIL OFL); кириллическая капитель для «Fontin SmallCaps» взята из Alegreya SC 2.003 (SIL OFL 1.1, Copyright 2011 The Alegreya Project Authors, [github.com/huertatipografica/Alegreya](https://github.com/huertatipografica/Alegreya); файлы `AlegreyaSC-Regular.ttf`/`AlegreyaSC-Italic.ttf` из [google/fonts](https://github.com/google/fonts/tree/main/ofl/alegreyasc)); лицензии в `ru/fonts/licenses/`.
 - Игровые данные и тексты © Grinding Gear Games. Path of Exile — товарный знак Grinding Gear Games.
 
 Оригинальный README: [README.md](../README.md).

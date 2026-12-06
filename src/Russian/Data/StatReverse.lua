@@ -51,11 +51,10 @@ t["# здоровья за каждые #% повышения редкости �
 t["# здоровья за каждый удар чарами по врагу"]={{e="Gain {0} Life per Enemy Hit with Spells",s={0}}}
 t["# здоровья за убийство за заряд ярости"]={{e="{0} Life gained on Kill per Frenzy Charge",s={0}}}
 t["# здоровья за убийство за уровень"]={{e="Gain {0} Life on Kill per Level",s={0}}}
-t["# здоровья, получаемого за каждого врага,  пораженного усиленными атаками"]={{e="{0} Life gained per Enemy Hit with Supported Attacks",s={0}}}
-t["# здоровья, теряемого за каждого врага,  пораженного усиленными атаками"]={{e="{0} Life lost per Enemy Hit with Supported Attacks",s={0}}}
+t["# здоровья, получаемого за каждого врага, пораженного усиленными атаками"]={{e="{0} Life gained per Enemy Hit with Supported Attacks",s={0}}}
+t["# здоровья, теряемого за каждого врага, пораженного усиленными атаками"]={{e="{0} Life lost per Enemy Hit with Supported Attacks",s={0}}}
 t["# интеллекта за каждое невыбранное пассивное умение в радиусе"]={{e="{0:+d} Intelligence for each Unallocated Passive in Radius",s={0}}}
 t["# интеллекта за каждую # интеллекта на выбранных пассивных умениях в радиусе"]={{e="{0} Intelligence per 1 Intelligence on Allocated Passives in Radius",s={0,false}}}
-t["# к  лимиту зарядов умения"]={{e="Skills have +{0} to Limit",s={0}},{e="Storm Skills have +{0} to Limit",s={0}}}
 t["# к базовому времени использования при превращении"]={{e="+{0} seconds to base use time when Shapeshifting",s={0}}}
 t["# к броне"]={{e="{0:+d} to Armour",s={0}}}
 t["# к броне во время действия предотвращения получения душ"]={{e="{0:+d} to Armour during Soul Gain Prevention",s={0}}}
@@ -134,6 +133,7 @@ t["# к лимиту Торнадо"]={{e="+{0} to Limit of Tornadoes",s={0}}}
 t["# к лимиту активных стен щитов"]={{e="{0:+d} to active Shield Wall Limit",s={0}}}
 t["# к лимиту барьерных приспешников"]={{e="{0:+d} to Wardbound Minion Limit",s={0}}}
 t["# к лимиту для стихийных умений"]={{e="{0:+d} to Limit for Elemental Skills",s={0}}}
+t["# к лимиту зарядов умения"]={{e="Skills have +{0} to Limit",s={0}},{e="Storm Skills have +{0} to Limit",s={0}}}
 t["# к лимиту зарядов усиленных умений"]={{e="Supported Skills have +{0} to Limit",s={0}}}
 t["# к лимиту приспешников, призываемых умениями временных приспешников"]={{e="Temporary Minion Skills have {0:+d} to Limit of Minions summoned",s={0}}}
 t["# к лимиту проявлений веризия"]={{e="{0:+d} to Verisium Manifestation Limit",s={0}}}
@@ -190,7 +190,7 @@ t["# к максимуму зарядов выносливости, если у 
 t["# к максимуму зарядов выносливости, ярости и энергии"]={{e="{0:+d} to Maximum Endurance, Frenzy and Power Charges",s={0}}}
 t["# к максимуму зарядов душ за каждый действующий на вас самоцвет Бездны"]={{e="{0:+d} to Maximum Spirit Charges per Abyss Jewel affecting you",s={0}}}
 t["# к максимуму зарядов крови"]={{e="{0:+d} to Maximum Blood Charges",s={0}}}
-t["# к максимуму зарядов неистовства у демонических приспешников"]={{e="Demonic Minions have +{0}  to maximum Fury Charges",s={0}}}
+t["# к максимуму зарядов неистовства у демонических приспешников"]={{e="Demonic Minions have +{0} to maximum Fury Charges",s={0}}}
 t["# к максимуму зарядов претендента"]={{e="{0:+d} to Maximum Challenger Charges",s={0}}}
 t["# к максимуму зарядов разгона"]={{e="{0:+d} to Maximum Blitz Charges",s={0}}}
 t["# к максимуму зарядов свирепости с мечом в руках"]={{e="{0:+d} to Maximum Rage while wielding a Sword",s={0}}}
@@ -554,8 +554,8 @@ t["# регенерации маны в секунду"]={{e="Regenerate {0} Man
 t["# регенерация здоровья в секунду за каждое заполненное гнездо"]={{e="{0} Life Regeneration per second per Socket filled",s={0}}}
 t["# редкий монстр в каждой области дублируется"]={{e="1 Rare Monster per Area is Duplicated",s={false}}}
 t["# редкий монстр заменяется случайным боссом карты"]={{e="1 Rare Monster is replaced by a random Map Boss",s={false}}}
-t["# редкий монстр на картах болот  с #% шансом будет заменен случайным боссом карт"]={{e="1 Rare Monster in Swamp Areas has {0}% chance to be replaced by a random Map Boss",s={false,0}}}
 t["# редкий монстр на картах болот будет заменен случайным боссом карт"]={{e="1 Rare Monster in Swamp Areas is replaced by a random Map Boss",s={false}}}
+t["# редкий монстр на картах болот с #% шансом будет заменен случайным боссом карт"]={{e="1 Rare Monster in Swamp Areas has {0}% chance to be replaced by a random Map Boss",s={false,0}}}
 t["# редкий монстр с #% шансом заменяется случайным боссом карты"]={{e="{0}% chance 1 Rare Monster is replaced by a random Map Boss",s={false,0}}}
 t["# редких монстра будут заменены на случайного босса карты"]={{e="3 additional Rare Monsters are replaced by a random Map Boss",s={false}}}
 t["# редких монстра с #% шансом будут заменены на случайного босса карты"]={{e="{0}% chance 3 additional Rare Monsters are replaced by a random Map Boss",s={false,0}}}
@@ -674,9 +674,6 @@ t["# ячейка для оберегов, если у вас есть как м
 t["# ячейки в Кровавом горне"]={{e="{0:+d} Crucible slots",s={0}}}
 t["# ячейки для оберегов"]={{e="{0:+d} Charm Slots",s={0}}}
 t["# ячейки для оберегов, если у вас есть как минимум # даров"]={{e="{0:+d} Charm Slots if you have at least 100 Tribute",s={0,false}}}
-t["#%  получаемого урона от оглушающих ударов восстанавливается в виде здоровья"]={{e="{0}% of Damage taken from Stunning Hits is Recovered as Life",s={0}}}
-t["#%  получаемого урона от оглушающих ударов восстанавливается в виде энергетического щита"]={{e="{0}% of Damage taken from Stunning Hits is Recovered as Energy Shield",s={0}}}
-t["#%  уменьшение области действия первоначального мощного удара"]={{e="Initial Slam has {0}% reduced Area of Effect",s={0}}}
 t["#% Всезнания удовлетворяют требования к характеристикам"]={{e="Attribute Requirements can be satisfied by {0}% of Omniscience",s={0}}}
 t["#% Шанс не удалить заряды при использовании"]={{e="{0}% chance to not remove Charges on use",s={0}}}
 t["#% брони применяется к получаемому урону от стихий"]={{e="+100% of Armour applies to Elemental Damage",s={false}}}
@@ -795,7 +792,7 @@ t["#% дополнительного уменьшения получаемого
 t["#% дополнительного уменьшения получаемого физического урона, пока на вас действует не-ваал умение обороны"]={{e="20% additional Physical Damage Reduction while affected by a Non-Vaal Guard Skill",s={false}}}
 t["#% дополнительного уменьшения получаемого физического урона, пока у вас как минимум # набожности"]={{e="{0}% additional Physical Damage Reduction while you have at least 150 Devotion",s={0,false}}}
 t["#% заблокированного урона восполняется в виде маны"]={{e="{0}% of damage Blocked is Recouped as Mana",s={0}}}
-t["#% замедление восстановления  блока"]={{e="{0}% reduced Block Recovery",s={0}}}
+t["#% замедление восстановления блока"]={{e="{0}% reduced Block Recovery",s={0}}}
 t["#% замедление восстановления после оглушения и блока за каждый заряд Укрепления"]={{e="{0}% reduced Stun and Block Recovery per Fortification",s={0}}}
 t["#% замедление начала перезарядки энергетического щита"]={{e="{0}% slower start of Energy Shield Recharge",s={0}}}
 t["#% замедление начала перезарядки энергетического щита будучи превращенным"]={{e="{0}% slower start of Energy Shield Recharge while Shapeshifted",s={0}}}
@@ -804,9 +801,6 @@ t["#% замедление начала перезарядки энергети�
 t["#% замедление начала перезарядки энергетического щита под действием Дисциплины"]={{e="{0}% slower start of Energy Shield Recharge while affected by Discipline",s={0}}}
 t["#% замедление начала перезарядки энергетического щита при неполном здоровье"]={{e="{0}% slower start of Energy Shield Recharge when not on Full Life",s={0}}}
 t["#% защита решимости от ударов врагов"]={{e="{0}% Resolve Mitigation from Enemy Hits",s={0}}}
-t["#% к [CriticalDamageBonus|бонусу критического урона] размещённых атак"]={{e="Socketed Attacks have {0:+d}% to Critical Damage Bonus",s={0}}}
-t["#% к [CriticalDamageBonus|бонусу критического урона] размещённых чар"]={{e="Socketed Spells have {0:+d}% to Critical Damage Bonus",s={0}}}
-t["#% к бонусу  максимального урона от Отрицательного эффекта при распространении"]={{e="{1:+d}% to maximum Debuff Damage bonus from spreading",s={1}}}
 t["#% к бонусу критического урона"]={{e="{0:+d}% to Critical Damage Bonus",s={0}}}
 t["#% к бонусу критического урона атаками с парным оружием в руках"]={{e="{0:+d}% to Attack Critical Damage Bonus while Dual Wielding",s={0}}}
 t["#% к бонусу критического урона ближайших союзников"]={{e="Nearby Allies have {0:+d}% to Critical Damage Bonus",s={0}}}
@@ -873,6 +867,9 @@ t["#% к бонусу критического урона, если недавн
 t["#% к бонусу критического урона, пока область не изолирована"]={{e="{0:+d}% to Critical Damage Bonus while area is not in Lockdown",s={0}}}
 t["#% к бонусу критического урона, пока область не изолирована\nИгроки имеют #% к бонусу критического урона, пока область не изолирована"]={{e="{0:+d}% to Critical Damage Bonus while area is not in Lockdown\nPlayers have {0:+d}% to Critical Damage Bonus while area is not in Lockdown",s={0,0}}}
 t["#% к бонусу критического урона, пока поблизости есть редкий или уникальный враг"]={{e="{0:+d}% Critical Damage Bonus while a Rare or Unique Enemy is Nearby",s={0}}}
+t["#% к бонусу критического урона] размещённых атак"]={{e="Socketed Attacks have {0:+d}% to Critical Damage Bonus",s={0}}}
+t["#% к бонусу критического урона] размещённых чар"]={{e="Socketed Spells have {0:+d}% to Critical Damage Bonus",s={0}}}
+t["#% к бонусу максимального урона от Отрицательного эффекта при распространении"]={{e="{1:+d}% to maximum Debuff Damage bonus from spreading",s={1}}}
 t["#% к глобальному бонусу критического урона за зеленое гнездо"]={{e="+{0}% to Global Critical Damage Bonus per Green Socket",s={0}}}
 t["#% к глобальному бонусу критического урона при отсутствии зарядов ярости"]={{e="{0:+d}% Global Critical Damage Bonus while you have no Frenzy Charges",s={0}}}
 t["#% к глобальному бонусу критического урона с луком в руках"]={{e="{0:+d}% to Global Critical Damage Bonus while wielding a Bow",s={0}}}
@@ -1001,10 +998,10 @@ t["#% к сопротивлению всем стихиям, если у вас 
 t["#% к сопротивлению всем стихям и максимуму сопротивления всем стихиям под действием не-ваал умения обороны"]={{e="+10% to all Elemental Resistances and maximum Elemental Resistances while affected by a Non-Vaal Guard Skill",s={false}}}
 t["#% к сопротивлению всем стихям и максимуму сопротивления всем стихиям под действием не-ваал умения обороны\n#% дополнительного уменьшения получаемого физического урона, пока на вас действует не-ваал умение обороны\nНа #% больше получаемого урона, если недавно закончился положительный эффект не-ваал умения обороны"]={{e="+10% to all Elemental Resistances and maximum Elemental Resistances while affected by a Non-Vaal Guard Skill\n20% additional Physical Damage Reduction while affected by a Non-Vaal Guard Skill\n20% more Damage taken if a Non-Vaal Guard Buff was lost Recently",s={false,false,false}}}
 t["#% к сопротивлению голема льда стихиям"]={{e="{0:+d}% to Ice Golem Elemental Resistances",s={0}}}
-end)();(function()
 t["#% к сопротивлению голема молнии стихиям"]={{e="{0:+d}% to Lightning Golem Elemental Resistances",s={0}}}
 t["#% к сопротивлению голема огня стихиям"]={{e="{0:+d}% increased Flame Golem Elemental Resistances",s={0}}}
 t["#% к сопротивлению голема хаоса стихиям"]={{e="{0:+d}% to Chaos Golem Elemental Resistances",s={0}}}
+end)();(function()
 t["#% к сопротивлению каменного голема стихиям"]={{e="{0:+d}% to Stone Golem Elemental Resistances",s={0}}}
 t["#% к сопротивлению молнии"]={{e="{0:+d}% to Lightning Resistance",s={0}}}
 t["#% к сопротивлению молнии и огню за каждый надетый предмет со свойством сопротивления холоду"]={{e="{0:+d}% to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier",s={0}}}
@@ -1541,7 +1538,6 @@ t["#% повышение скорости атаки если мана не на
 t["#% повышение скорости атаки если недавно вы не получали заряд ярости"]={{e="{0}% increased Attack Speed if you haven't gained a Frenzy Charge Recently",s={0}}}
 t["#% повышение скорости атаки если недавно вы успешно парировали"]={{e="{0}% increased Attack Speed if you've successfully Parried Recently",s={0}}}
 t["#% повышение скорости атаки жезлами"]={{e="{0}% increased Attack Speed with Wands",s={0}}}
-t["#% повышение скорости атаки за  каждый избыточный шанс блока"]={{e="{0}% increased Attack Speed per Overcapped Block chance",s={0}}}
 t["#% повышение скорости атаки за #% качества"]={{e="{0}% increased Attack Speed per 8% Quality",s={0,false}}}
 t["#% повышение скорости атаки за заряд опустошения"]={{e="{0}% increased Attack Speed per Reave stack",s={0}}}
 t["#% повышение скорости атаки за заряд ярости"]={{e="{0}% increased Attack Speed per Frenzy Charge",s={0}}}
@@ -1551,6 +1547,7 @@ t["#% повышение скорости атаки за каждую Трав�
 t["#% повышение скорости атаки за каждые # духа"]={{e="{0}% increased Attack Speed per 20 Spirit",s={0,false}}}
 t["#% повышение скорости атаки за каждые # ловкости"]={{e="{0}% increased Attack Speed per 20 Dexterity",s={0,false}},{e="{0}% increased Attack Speed per 10 Dexterity",s={0,false}},{e="{0}% increased Attack Speed per 25 Dexterity",s={0,false}}}
 t["#% повышение скорости атаки за каждые # меткости, вплоть до #%"]={{e="{0}% increased Attack Speed per 400 Accuracy Rating, up to 20%",s={0,false,false}}}
+t["#% повышение скорости атаки за каждый избыточный шанс блока"]={{e="{0}% increased Attack Speed per Overcapped Block chance",s={0}}}
 t["#% повышение скорости атаки и передвижения, пока у вас есть приспешник-зверь"]={{e="{0}% increased Attack and Movement Speed while you have a Bestial Minion",s={0}}}
 t["#% повышение скорости атаки и сотворения чар"]={{e="{0}% increased Attack and Cast Speed",s={0}}}
 t["#% повышение скорости атаки и сотворения чар во время Боевого ража"]={{e="{0}% increased Attack and Cast Speed during Onslaught",s={0}}}
@@ -2002,10 +1999,10 @@ t["#% повышение скорости сотворения чар за ка�
 t["#% повышение скорости сотворения чар монстров"]={{e="{0}% increased Monster Cast Speed",s={0}}}
 t["#% повышение скорости сотворения чар под действием Фанатизма"]={{e="{0}% increased Cast Speed while affected by Zealotry",s={0}}}
 t["#% повышение скорости сотворения чар пока вы охлаждены"]={{e="{0}% increased Cast Speed while Chilled",s={0}}}
-end)();(function()
 t["#% повышение скорости сотворения чар при малом количестве здоровья"]={{e="{0}% increased Cast Speed when on Low Life",s={0}}}
 t["#% повышение скорости сотворения чар при полной мане"]={{e="{0}% increased Cast Speed while on Full Mana",s={0}}}
 t["#% повышение скорости сотворения чар при полном здоровье"]={{e="{0}% increased Cast Speed when on Full Life",s={0}}}
+end)();(function()
 t["#% повышение скорости сотворения чар приспешников"]={{e="{0}% increased Minion Cast Speed",s={0}}}
 t["#% повышение скорости сотворения чар размещённых умений"]={{e="Socketed Skills have {0}% increased Cast Speed",s={0}}}
 t["#% повышение скорости сотворения чар с луком в руках"]={{e="{0}% increased Cast Speed while wielding a Bow",s={0}}}
@@ -2176,7 +2173,7 @@ t["#% повышения и снижения скорости сотворени
 t["#% получаемого во время действия эффекта урона восполняется в виде здоровья"]={{e="{0}% of Damage taken during effect Recouped as Life",s={0}}}
 t["#% получаемого от отклоненных ударов урона восполняется в виде здоровья"]={{e="{0}% of Damage taken from Deflected Hits Recouped as Life",s={0}}}
 t["#% получаемого приспешниками физического урона становится уроном от молнии"]={{e="Minions take {0}% of Physical Damage as Lightning Damage",s={0}}}
-t["#% получаемого союзниками в вашем присутствии урона от ударов  берется из вашего энергетического щита вместо их"]={{e="{0}% of Damage from Hits against Allies in your Presence is taken from your Energy Shield before them",s={0}}}
+t["#% получаемого союзниками в вашем присутствии урона от ударов берется из вашего энергетического щита вместо их"]={{e="{0}% of Damage from Hits against Allies in your Presence is taken from your Energy Shield before them",s={0}}}
 t["#% получаемого стихийного урона берется из маны вместо здоровья"]={{e="{0}% of Elemental Damage is taken from Mana before Life",s={0}}}
 t["#% получаемого урона восполняется в виде здоровья"]={{e="{0}% of damage taken Recouped as Life while",s={0}}}
 t["#% получаемого урона восполняется в виде здоровья\nпока у вас есть Чувствительность анимы"]={{e="{0}% of damage taken Recouped as Life while\nyou have Animus Sensitivity",s={0}}}
@@ -2193,6 +2190,8 @@ t["#% получаемого урона от молнии от ударов ст
 t["#% получаемого урона от молнии от ударов становится уроном от холода"]={{e="{0}% of Lightning Damage from Hits taken as Cold Damage",s={0}}}
 t["#% получаемого урона от молнии становится уроном от огня"]={{e="{0}% of Lightning Damage taken as Fire Damage",s={0}}}
 t["#% получаемого урона от молнии становится уроном от холода"]={{e="{0}% of Lightning damage taken as Cold damage",s={0}}}
+t["#% получаемого урона от оглушающих ударов восстанавливается в виде здоровья"]={{e="{0}% of Damage taken from Stunning Hits is Recovered as Life",s={0}}}
+t["#% получаемого урона от оглушающих ударов восстанавливается в виде энергетического щита"]={{e="{0}% of Damage taken from Stunning Hits is Recovered as Energy Shield",s={0}}}
 t["#% получаемого урона от огня от ударов становится уроном от молнии"]={{e="{0}% of Fire Damage from Hits taken as Lightning Damage",s={0}}}
 t["#% получаемого урона от огня от ударов становится уроном от холода"]={{e="{0}% of Fire Damage from Hits taken as Cold Damage",s={0}}}
 t["#% получаемого урона от огня от ударов становится физическим уроном"]={{e="{0}% of Fire Damage from Hits taken as Physical Damage",s={0}}}
@@ -2416,7 +2415,7 @@ t["#% снижение скорости атаки Рассечения"]={{e="{
 t["#% снижение скорости атаки Сокрушающего щита"]={{e="{0}% reduced Shield Crush Attack Speed",s={0}}}
 t["#% снижение скорости атаки Стрелы-двойника и её клонов"]={{e="Mirror Arrow and Mirror Arrow Clones have {0}% reduced Attack Speed",s={0}}}
 t["#% снижение скорости атаки Стрелы-телепорта и её клонов"]={{e="Blink Arrow and Blink Arrow Clones have {0}% reduced Attack Speed",s={0}}}
-t["#% снижение скорости атаки Тяжелого удара"]={{e="{0}% reduced Heavy Strike  Speed",s={0}}}
+t["#% снижение скорости атаки Тяжелого удара"]={{e="{0}% reduced Heavy Strike Speed",s={0}}}
 t["#% снижение скорости атаки Удара стихии"]={{e="{0}% reduced Elemental Hit Attack Speed",s={0}}}
 t["#% снижение скорости атаки Удара щитом"]={{e="{0}% reduced Shield Charge Attack Speed",s={0}}}
 t["#% снижение скорости атаки Удара щитом и Цепного крюка за каждые # убийств во время Буйства"]={{e="Shield Charge and Chain Hook have has {0}% reduced Attack Speed per 10 Rampage Kills",s={0,false}}}
@@ -2437,7 +2436,6 @@ t["#% снижение скорости атаки если мана не на �
 t["#% снижение скорости атаки если недавно вы не получали заряд ярости"]={{e="{0}% reduced Attack Speed if you haven't gained a Frenzy Charge Recently",s={0}}}
 t["#% снижение скорости атаки если недавно вы успешно парировали"]={{e="{0}% reduced Attack Speed if you've successfully Parried Recently",s={0}}}
 t["#% снижение скорости атаки жезлами"]={{e="{0}% reduced Attack Speed with Wands",s={0}}}
-t["#% снижение скорости атаки за  каждый избыточный шанс блока"]={{e="{0}% reduced Attack Speed per Overcapped Block chance",s={0}}}
 t["#% снижение скорости атаки за заряд опустошения"]={{e="{0}% reduced Attack Speed per Reave stack",s={0}}}
 t["#% снижение скорости атаки за заряд ярости"]={{e="{0}% reduced Attack Speed per Frenzy Charge",s={0}}}
 t["#% снижение скорости атаки за каждого врага вблизи"]={{e="{0}% decreased Attack Speed per Enemy in Close Range",s={0}}}
@@ -2445,6 +2443,7 @@ t["#% снижение скорости атаки за каждую Травм�
 t["#% снижение скорости атаки за каждые # духа"]={{e="{0}% reduced Attack Speed per 20 Spirit",s={0,false}}}
 t["#% снижение скорости атаки за каждые # ловкости"]={{e="{0}% reduced Attack Speed per 20 Dexterity",s={0,false}},{e="{0}% reduced Attack Speed per 10 Dexterity",s={0,false}}}
 t["#% снижение скорости атаки за каждые # меткости, вплоть до #%"]={{e="{0}% reduced Attack Speed per 400 Accuracy Rating",s={0,false,false}}}
+t["#% снижение скорости атаки за каждый избыточный шанс блока"]={{e="{0}% reduced Attack Speed per Overcapped Block chance",s={0}}}
 t["#% снижение скорости атаки и сотворения чар"]={{e="{0}% reduced Attack and Cast Speed",s={0}}}
 t["#% снижение скорости атаки и сотворения чар во время Боевого ража"]={{e="{0}% reduced Attack and Cast Speed during Onslaught",s={0}}}
 t["#% снижение скорости атаки и сотворения чар во время действия любого флакона"]={{e="{0}% reduced Attack and Cast Speed during Effect of any Flask",s={0}}}
@@ -3003,8 +3002,8 @@ t["#% снижение шанса критического удара, если 
 t["#% снижение шанса критического удара, если вы недавно не наносили критический удар"]={{e="{0}% reduced Critical Hit Chance if you haven't dealt a Critical Hit Recently",s={0}}}
 t["#% снижение шанса критического удара, если вы недавно совершали убийство"]={{e="{0}% reduced Critical Hit Chance if you have Killed Recently",s={0}}}
 t["#% снижение шанса критического удара, если недавно вы не наносили критический удар"]={{e="{0}% reduced Critical Hit Chance if you haven't Crit Recently",s={0}}}
-end)();(function()
 t["#% снижение шанса критического удара, если у вас минимум # интеллекта"]={{e="{0}% reduced Critical Hit Chance while you have at least 200 Intelligence",s={0,false}}}
+end)();(function()
 t["#% снижение шанса критического удара, пока Физическая Эгида истощена"]={{e="{0}% reduced Critical Hit Chance while Physical Aegis is depleted",s={0}}}
 t["#% снижение шанса критического удара, пока на вас действует Воплощение огня"]={{e="{0}% reduced Critical Hit Chance while you have Avatar of Fire",s={0}}}
 t["#% снижение шанса критического удара, пока область не изолирована"]={{e="{0}% reduced Critical Hit Chance while area is not in Lockdown",s={0}}}
@@ -3020,7 +3019,6 @@ t["#% стоимости усиленных умений в мане берет�
 t["#% стоимости чар в мане берется из здоровья"]={{e="{0}% of Spell Mana Cost Converted to Life Cost",s={0}}}
 t["#% текущего энергетического щита также дарует уменьшение получаемого урона от стихий"]={{e="{0}% of Current Energy Shield also grants Elemental Damage reduction",s={0}}}
 t["#% текущего энергетического щита также даруется в виде уменьшения получаемого физического урона"]={{e="{0}% of Current Energy Shield also grants Physical Damage reduction",s={0}}}
-t["#% увеличение  удержания ресурсов приспешниками"]={{e="Minions have {0}% increased Reservation",s={0}}}
 t["#% увеличение Защиты Решимости"]={{e="{0}% increased Resolve Aegis",s={0}}}
 t["#% увеличение Помощи Валако за каждый ненастный день"]={{e="{0}% increased Valako's Aid per Stormy Day",s={0}}}
 t["#% увеличение Скрытности, если вы недавно наносили удар когтями"]={{e="{0}% increased Stealth if you've Hit With a Claw Recently",s={0}}}
@@ -3269,7 +3267,7 @@ t["#% увеличение длительности кровотечения з�
 t["#% увеличение длительности кровотечения на вас"]={{e="{0}% increased Bleeding Duration on you",s={0}},{e="{0}% increased Duration of Bleeding on You",s={0}}}
 t["#% увеличение длительности кровотечения на вас во время действия эффекта"]={{e="{0}% increased Bleeding Duration on you during Effect",s={0}}}
 t["#% увеличение длительности накладываемых вами состояний, пока вы сфокусированы"]={{e="{0}% increased Duration of Ailments you inflict while Focused",s={0}}}
-t["#% увеличение длительности накладываемых вами ядов на замедленных  врагов"]={{e="{0}% increased Duration of Poisons you inflict against Slowed Enemies",s={0}}}
+t["#% увеличение длительности накладываемых вами ядов на замедленных врагов"]={{e="{0}% increased Duration of Poisons you inflict against Slowed Enemies",s={0}}}
 t["#% увеличение длительности накладываемых вами ядов, если недавно вы поглощали заряд ярости"]={{e="{0}% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently",s={0}}}
 t["#% увеличение длительности наложенных на вас состояний за заряд Укрепления"]={{e="{0}% increased Duration of Ailments inflicted on you per Fortification",s={0}}}
 t["#% увеличение длительности наносящих урон состояний за каждые # даров"]={{e="{0}% increased Duration of Damaging Ailments per 10 Tribute",s={0,false}}}
@@ -3416,7 +3414,6 @@ t["#% увеличение изначальной длительности То�
 t["#% увеличение интеллекта за каждый надетый уникальный предмет"]={{e="{0}% increased Intelligence for each Unique Item Equipped",s={0}}}
 t["#% увеличение используемого количества зарядов флакона"]={{e="{0}% increased Flask Charges used",s={0}}}
 t["#% увеличение итогового влияния, рассчитанного боевыми кличами"]={{e="{0}% increased total Power counted by Warcries",s={0}}}
-t["#% увеличение количества  предметов, находимых на ваших картах под действием свойства Удача благоволит смелым"]={{e="{0}% increased Quantity of Items found in your Maps affected by Fortune Favours the Brave",s={0}}}
 t["#% увеличение количества веризиевых реликтов в области"]={{e="Area contains {0}% increased number of Verisium Remnants",s={0}}}
 t["#% увеличение количества веризия, выпадающего из монстров веризиевых реликтов"]={{e="Monsters from Verisium Remnants drop {0}% increased Verisium",s={0}}}
 t["#% увеличение количества волшебных монстров"]={{e="{0}% increased number of Magic Monsters",s={0}}}
@@ -3556,6 +3553,7 @@ t["#% увеличение количества предметов, находи
 t["#% увеличение количества предметов, находимых в областях с травой"]={{e="{0}% increased Quantity of Items found in Grass Areas",s={0}}}
 t["#% увеличение количества предметов, находимых в пустынях"]={{e="{0}% increased Quantity of Items found in Desert Areas",s={0}}}
 t["#% увеличение количества предметов, находимых в сундуках в горах"]={{e="{0}% increased Quantity of Items found in Chests in Mountain Areas",s={0}}}
+t["#% увеличение количества предметов, находимых на ваших картах под действием свойства Удача благоволит смелым"]={{e="{0}% increased Quantity of Items found in your Maps affected by Fortune Favours the Brave",s={0}}}
 t["#% увеличение количества предметов, содержащихся в ларцах на ваших картах"]={{e="{0}% increased Quantity of Items contained in Strongboxes in your Maps",s={0}}}
 t["#% увеличение количества предметов, содержащихся в сундуках Перандусов"]={{e="{0}% increased Quantity of Items found in Perandus Chests in your Maps",s={0}}}
 t["#% увеличение количества путевых камней, выпадающих из боссов карт"]={{e="{0}% increased Quantity of Waystones dropped by Map Bosses",s={0}}}
@@ -4004,9 +4002,9 @@ t["#% увеличение получаемого физического уро�
 t["#% увеличение получаемого физического урона во время передвижения"]={{e="{0}% increased Physical Damage taken while moving",s={0}}}
 t["#% увеличение получаемого физического урона от ударов"]={{e="{0}% increased Physical damage taken from Hits",s={0}}}
 t["#% увеличение получаемого физического урона пока вы заморожены"]={{e="{0}% increased Physical Damage taken while Frozen",s={0}}}
-end)();(function()
 t["#% увеличение получаемого физического урона при максимуме зарядов выносливости"]={{e="{0}% increased Physical Damage taken while at maximum Endurance Charges",s={0}}}
 t["#% увеличение получаемой обороны"]={{e="{0}% increased Guard gained",s={0}}}
+end)();(function()
 t["#% увеличение порога Добивания"]={{e="{0}% increased Culling Strike Threshold",s={0}}}
 t["#% увеличение порога добивания обездвиженных врагов"]={{e="{0}% increased Culling Strike Threshold against Immobilised Enemies",s={0}}}
 t["#% увеличение порога добивания редких и уникальных врагов"]={{e="{0}% increased Culling Strike Threshold against Rare or Unique Enemies",s={0}}}
@@ -4201,9 +4199,9 @@ t["#% увеличение силы кровотечения, накладыва
 t["#% увеличение силы кровотечения, накладываемого вашими критическими ударами"]={{e="{0}% increased Magnitude of Bleeding you inflict with Critical Hits",s={0}}}
 t["#% увеличение силы лески"]={{e="{0}% increased Fishing Line Strength",s={0}}}
 t["#% увеличение силы накладываемого вами кровотечения"]={{e="{0}% increased Magnitude of Bleeding you inflict",s={0}}}
-t["#% увеличение силы накладываемого вами кровотечения  за каждый заряд выносливости"]={{e="{0}% increased Magnitude of Bleeding you inflict per Endurance Charge",s={0}}}
-t["#% увеличение силы накладываемого вами кровотечения  за каждый заряд ярости"]={{e="{0}% increased Magnitude of Bleeding you inflict per Frenzy Charge",s={0}}}
-t["#% увеличение силы накладываемого вами кровотечения  за каждый прокол на враге"]={{e="{0}% increased Magnitude of Bleeding you inflict per Impale on Enemy",s={0}}}
+t["#% увеличение силы накладываемого вами кровотечения за каждый заряд выносливости"]={{e="{0}% increased Magnitude of Bleeding you inflict per Endurance Charge",s={0}}}
+t["#% увеличение силы накладываемого вами кровотечения за каждый заряд ярости"]={{e="{0}% increased Magnitude of Bleeding you inflict per Frenzy Charge",s={0}}}
+t["#% увеличение силы накладываемого вами кровотечения за каждый прокол на враге"]={{e="{0}% increased Magnitude of Bleeding you inflict per Impale on Enemy",s={0}}}
 t["#% увеличение силы накладываемого вами на не отравленные цели яда"]={{e="{0}% increased Magnitude of Poison you inflict on targets that are not Poisoned",s={0}}}
 t["#% увеличение силы накладываемого вами отравления"]={{e="{0}% increased Magnitude of Poison you inflict",s={0}}}
 t["#% увеличение силы накладываемого вами отравления за каждый заряд энергии"]={{e="{0}% increased Magnitude of Poison you inflict per Frenzy Charge",s={0}}}
@@ -4310,6 +4308,7 @@ t["#% увеличение угла конуса области поражени
 t["#% увеличение удержания ресурсов для призванных призраков"]={{e="{0}% increased Reservation for summoning Spectres",s={0}}}
 t["#% увеличение удержания ресурсов компаньонами"]={{e="Companions have {0}% increased Reservation",s={0}}}
 t["#% увеличение удержания ресурсов призраками"]={{e="Spectres have {0}% increased Reservation",s={0}}}
+t["#% увеличение удержания ресурсов приспешниками"]={{e="Minions have {0}% increased Reservation",s={0}}}
 t["#% увеличение удержания ресурсов приспешниками-нежитью"]={{e="Undead Minions have {0}% increased Reservation",s={0}}}
 t["#% увеличение удержания ресурсов скелетами"]={{e="Skeletons have {0}% increased Reservation",s={0}}}
 t["#% увеличение уклонения"]={{e="{0}% increased Evasion Rating",s={0}}}
@@ -4527,7 +4526,7 @@ t["#% увеличение урона за каждого призванного
 t["#% увеличение урона за каждого приспешника"]={{e="{0}% increased Damage per Minion",s={0}}}
 t["#% увеличение урона за каждое проклятие на вас"]={{e="{0}% increased Damage per Curse on you",s={0}}}
 t["#% увеличение урона за каждую Крабью преграду"]={{e="{0}% increased Damage per Crab Barrier",s={0}}}
-t["#% увеличение урона за каждую действующую на вас вашу ауру или  Вестника"]={{e="{0}% increased Damage for each of your Aura or Herald Skills affecting you",s={0}}}
+t["#% увеличение урона за каждую действующую на вас вашу ауру или Вестника"]={{e="{0}% increased Damage for each of your Aura or Herald Skills affecting you",s={0}}}
 t["#% увеличение урона за каждую ловушку или мину"]={{e="{0}% increased Damage for each Trap and Mine you have",s={0}}}
 t["#% увеличение урона за каждую связанную цель"]={{e="{0}% increased Damage per Linked target",s={0}}}
 t["#% увеличение урона за каждую сработавшую недавно помеху, вплоть до #%"]={{e="{0}% increased Damage for each Hazard triggered Recently, up to 50%",s={0,false}}}
@@ -4713,7 +4712,7 @@ t["#% увеличение урона от стихий, пока вы нахо�
 t["#% увеличение урона от ударов"]={{e="{0}% increased Damage with Hits",s={0}}}
 t["#% увеличение урона от ударов за заморозку, шок и поджог на враге"]={{e="{0}% increased Damage with Hits per Freeze, Shock or Ignite on Enemy",s={0}}}
 t["#% увеличение урона от ударов за каждое проклятье на враге"]={{e="{0}% increased Damage with Hits per Curse on Enemy",s={0}},{e="{0}% reduced Damage with Hits per Curse on Enemy",s={0}}}
-t["#% увеличение урона от ударов за каждый уровень врага, превышающий ваш"]={{e="{0}% increased Damage with Hits  for each Level higher the Enemy is than you",s={0}}}
+t["#% увеличение урона от ударов за каждый уровень врага, превышающий ваш"]={{e="{0}% increased Damage with Hits for each Level higher the Enemy is than you",s={0}}}
 t["#% увеличение урона от ударов по волшебным врагам"]={{e="{0}% increased Damage with Hits against Magic monsters",s={0}}}
 t["#% увеличение урона от ударов по врагам под действием состояний"]={{e="{0}% increased Damage with Hits against Enemies affected by Ailments",s={0}}}
 t["#% увеличение урона от ударов по врагам с малым количестве здоровья"]={{e="{0}% increased Damage with Hits against Enemies that are on Low Life",s={0}}}
@@ -5005,8 +5004,8 @@ t["#% увеличение шанса блока за каждые # сумма�
 t["#% увеличение шанса блока пока вы окружены"]={{e="{0}% increased Block chance while Surrounded",s={0}}}
 t["#% увеличение шанса блока снарядов"]={{e="{0}% increased Block chance against Projectiles",s={0}}}
 t["#% увеличение шанса блока, если недавно вы блокировали удар с поднятым щитом"]={{e="{0}% increased Chance to Block if you've Blocked with a raised Shield Recently",s={0}}}
-end)();(function()
 t["#% увеличение шанса блока, если у вас есть как минимум # даров"]={{e="{0}% increased Block chance if you have at least 100 Tribute",s={0,false}}}
+end)();(function()
 t["#% увеличение шанса блока, пока ваш компаньон находится в вашем присутствии"]={{e="{0}% increased Block chance while your Companion is in your Presence",s={0}}}
 t["#% увеличение шанса встретить бродячих изгнанников"]={{e="{0}% increased chance of Rogue Exiles",s={0}}}
 t["#% увеличение шанса встретить определенные алтари"]={{e="{0}% increased chance to encounter certain Shrines",s={0}}}
@@ -5376,7 +5375,7 @@ t["#% уменьшение дальности ваших поисковых ба
 t["#% уменьшение дальности ваших призывающих башен"]={{e="Your Summoning Towers have {0}% reduced Range",s={0}}}
 t["#% уменьшение дальности ваших сейсмических башен"]={{e="Your Seismic Towers have {0}% reduced Range",s={0}}}
 t["#% уменьшение дальности ваших сторожевых башен"]={{e="Your Sentinel Towers have {0}% reduced Range",s={0}}}
-t["#% уменьшение дальности ваших удушающих башен"]={{e="Your Smothering Towers have  {0}% reduced Range",s={0}}}
+t["#% уменьшение дальности ваших удушающих башен"]={{e="Your Smothering Towers have {0}% reduced Range",s={0}}}
 t["#% уменьшение дальности ваших усиливающих башен"]={{e="Your Empowering Towers have {0}% reduced Range",s={0}}}
 t["#% уменьшение дальности парирования"]={{e="{0}% reduced Parry Range",s={0}}}
 t["#% уменьшение дальности полета Ледяного копья перед сменой формы"]={{e="Ice Spear travels {0}% reduced distance before changing forms",s={0}}}
@@ -5483,7 +5482,7 @@ t["#% уменьшение длительности кровотечения з�
 t["#% уменьшение длительности кровотечения на вас"]={{e="{0}% reduced Bleeding Duration on you",s={0}},{e="{0}% reduced Duration of Bleeding on You",s={0}}}
 t["#% уменьшение длительности кровотечения на вас во время действия эффекта"]={{e="{0}% reduced Bleeding Duration on you during Effect",s={0}}}
 t["#% уменьшение длительности накладываемых вами состояний, пока вы сфокусированы"]={{e="{0}% reduced Duration of Ailments you inflict while Focused",s={0}}}
-t["#% уменьшение длительности накладываемых вами ядов на замедленных  врагов"]={{e="{0}% reduced Duration of Poisons you inflict against Slowed Enemies",s={0}}}
+t["#% уменьшение длительности накладываемых вами ядов на замедленных врагов"]={{e="{0}% reduced Duration of Poisons you inflict against Slowed Enemies",s={0}}}
 t["#% уменьшение длительности накладываемых вами ядов, если недавно вы поглощали заряд ярости"]={{e="{0}% reduced Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently",s={0}}}
 t["#% уменьшение длительности наложенных на вас состояний за заряд Укрепления"]={{e="{0}% reduced Duration of Ailments inflicted on you per Fortification",s={0}}}
 t["#% уменьшение длительности наносящих урон состояний за каждые # даров"]={{e="{0}% reduced Duration of Damaging Ailments per 10 Tribute",s={0,false}}}
@@ -5982,6 +5981,7 @@ t["#% уменьшение области действия окружения"]=
 t["#% уменьшение области действия освященной земли"]={{e="{0}% reduced Consecrated Ground Area",s={0}}}
 t["#% уменьшение области действия остаточной волны"]={{e="{0}% reduced Aftershock Area of Effect",s={0}}}
 t["#% уменьшение области действия остаточной волны используемыми вами умениями мощных ударов"]={{e="Slam Skills you use yourself have {0}% reduced Aftershock Area of Effect",s={0}}}
+t["#% уменьшение области действия первоначального мощного удара"]={{e="Initial Slam has {0}% reduced Area of Effect",s={0}}}
 t["#% уменьшение области действия повторенных чар"]={{e="Echoed Spells have {0}% reduced Area of Effect",s={0}}}
 t["#% уменьшение области действия положительных эффектов, действующих на членов группы"]={{e="{0}% reduced Area of Effect of Buffs affecting Party members",s={0}}}
 t["#% уменьшение области действия помех"]={{e="{0}% reduced Hazard Area of Effect",s={0}}}
@@ -6082,7 +6082,7 @@ t["#% уменьшение получаемого урона за каждые #
 t["#% уменьшение получаемого урона за каждые # ловкости"]={{e="{0}% reduced Damage taken per 250 Dexterity",s={0,false}}}
 t["#% уменьшение получаемого урона за каждые # силы"]={{e="{0}% reduced Damage taken per 250 Strength",s={0,false}}}
 t["#% уменьшение получаемого урона на # секунды после расхода # маны"]={{e="{0}% reduced Damage Taken for 4 seconds after Spending a total of 200 Mana",s={0,false,false}}}
-t["#% уменьшение получаемого урона наэлектризованными  вами врагами"]={{e="Enemies you Electrocute have {0}% reduced Damage taken",s={0}}}
+t["#% уменьшение получаемого урона наэлектризованными вами врагами"]={{e="Enemies you Electrocute have {0}% reduced Damage taken",s={0}}}
 t["#% уменьшение получаемого урона от Нестабильности, если у вас есть как минимум # даров"]={{e="{0}% reduced Damage taken from Volatility if you have at least 100 Tribute",s={0,false}}}
 t["#% уменьшение получаемого урона от атак в ближнем бою"]={{e="{0}% reduced Damage taken from Melee Attacks",s={0}}}
 t["#% уменьшение получаемого урона от горения"]={{e="{0}% reduced Burning Damage taken",s={0}}}
@@ -6151,7 +6151,7 @@ t["#% уменьшение порога оглушения при париров
 t["#% уменьшение порога оглушения при полном здоровье"]={{e="{0}% reduced Stun Threshold while on Full Life",s={0}}}
 t["#% уменьшение порога оглушения, если вас недавно оглушали"]={{e="{0}% reduced Stun Threshold if you've been Stunned Recently",s={0}}}
 t["#% уменьшение порога оглушения, если недавно вы принимали животную форму"]={{e="{0}% reduced Stun Threshold if you have Shapeshifted to an Animal form Recently",s={0}}}
-t["#% уменьшение порога состояний и оглушения пока вы окружены"]={{e="{0}% reduced Ailment and Stun Threshold  while Surrounded",s={0}}}
+t["#% уменьшение порога состояний и оглушения пока вы окружены"]={{e="{0}% reduced Ailment and Stun Threshold while Surrounded",s={0}}}
 t["#% уменьшение порога стихийных состояний"]={{e="{0}% reduced Elemental Ailment Threshold",s={0}}}
 t["#% уменьшение порога стихийных состояний монстров"]={{e="Monsters have {0}% reduced Elemental Ailment Threshold",s={0}}}
 t["#% уменьшение постепенного урона"]={{e="{0}% reduced Damage over Time",s={0}}}
@@ -6281,9 +6281,9 @@ t["#% уменьшение силы кровотечения, накладыва
 t["#% уменьшение силы кровотечения, накладываемого вами на отравленных врагов"]={{e="{0}% reduced Magnitude of Bleeding you inflict on Poisoned targets",s={0}}}
 t["#% уменьшение силы кровотечения, накладываемого вашими критическими ударами"]={{e="{0}% reduced Magnitude of Bleeding you inflict with Critical Hits",s={0}}}
 t["#% уменьшение силы накладываемого вами кровотечения"]={{e="{0}% reduced Magnitude of Bleeding you inflict",s={0}}}
-t["#% уменьшение силы накладываемого вами кровотечения  за каждый заряд выносливости"]={{e="{0}% reduced Magnitude of Bleeding you inflict per Endurance Charge",s={0}}}
-t["#% уменьшение силы накладываемого вами кровотечения  за каждый заряд ярости"]={{e="{0}% reduced Magnitude of Bleeding you inflict per Frenzy Charge",s={0}}}
-t["#% уменьшение силы накладываемого вами кровотечения  за каждый прокол на враге"]={{e="{0}% reduced Magnitude of Bleeding you inflict per Impale on Enemy",s={0}}}
+t["#% уменьшение силы накладываемого вами кровотечения за каждый заряд выносливости"]={{e="{0}% reduced Magnitude of Bleeding you inflict per Endurance Charge",s={0}}}
+t["#% уменьшение силы накладываемого вами кровотечения за каждый заряд ярости"]={{e="{0}% reduced Magnitude of Bleeding you inflict per Frenzy Charge",s={0}}}
+t["#% уменьшение силы накладываемого вами кровотечения за каждый прокол на враге"]={{e="{0}% reduced Magnitude of Bleeding you inflict per Impale on Enemy",s={0}}}
 t["#% уменьшение силы накладываемого вами на не отравленные цели яда"]={{e="{0}% reduced Magnitude of Poison you inflict on targets that are not Poisoned",s={0}}}
 t["#% уменьшение силы накладываемого вами отравления"]={{e="{0}% reduced Magnitude of Poison you inflict",s={0}}}
 t["#% уменьшение силы накладываемого вами отравления за каждый заряд энергии"]={{e="{0}% reduced Magnitude of Poison you inflict per Frenzy Charge",s={0}}}
@@ -7265,7 +7265,7 @@ t["#% усиление бонусов, полученных от левого н
 t["#% усиление бонусов, полученных от надетых колец и амулетов"]={{e="{0}% increased bonuses gained from Equipped Rings and Amulets",s={0}}}
 t["#% усиление бонусов, полученных от правого надетого кольца"]={{e="{0}% increased bonuses gained from right Equipped Ring",s={0}}}
 t["#% усиление влияния замедления от отрицательных эффектов на вас"]={{e="{0}% increased Slowing Potency of Debuffs on You",s={0}}}
-t["#% усиление действующих на вас положительных [BuffEffect|effect|эффектов]"]={{e="{0}% increased effect of Buffs on you",s={0}}}
+t["#% усиление действующих на вас положительных эффектов"]={{e="{0}% increased effect of Buffs on you",s={0}}}
 t["#% усиление дестабилизации храма"]={{e="{0}% increased Temple Destabilisation",s={0}}}
 t["#% усиление наложения стихийных состояний"]={{e="{0}% increased Elemental Ailment Application",s={0}}}
 t["#% усиление наложения стихийных состояний у монстров"]={{e="Monster have {0}% increased Elemental Ailment Application",s={0}}}
@@ -7510,7 +7510,7 @@ t["#% усиление эффектов состояний молнии от Л�
 t["#% усиление эффектов состояний холода"]={{e="{0}% increased Effect of Cold Ailments",s={0}}}
 t["#% усиление эффектов, даруемых вашими големами стихий"]={{e="{0}% increased Effect of Buffs granted by your Elemental Golems",s={0}}}
 t["#% усилениеэффекта отравления, накладываемого этим оружием"]={{e="{0}% increased Magnitude of Poison inflicted with this Weapon",s={0}}}
-t["#% ускорение восстановления  блока"]={{e="{0}% increased Block Recovery",s={0}}}
+t["#% ускорение восстановления блока"]={{e="{0}% increased Block Recovery",s={0}}}
 t["#% ускорение восстановления после оглушения и блока за каждый заряд Укрепления"]={{e="{0}% increased Stun and Block Recovery per Fortification",s={0}}}
 t["#% ускорение начала перезарядки энергетического щита"]={{e="{0}% faster start of Energy Shield Recharge",s={0}}}
 t["#% ускорение начала перезарядки энергетического щита будучи превращенным"]={{e="{0}% faster start of Energy Shield Recharge while Shapeshifted",s={0}}}
@@ -7568,12 +7568,11 @@ t["#% физического урона усиленных умений стан
 t["#% физического урона усиленных умений становится уроном от огня"]={{e="Supported Skills Convert {0}% of Physical Damage to Fire Damage",s={0}}}
 t["#% физического урона усиленных умений становится уроном от холода"]={{e="Supported Skills Convert {0}% of Physical Damage to Cold Damage",s={0}}}
 t["#% физического урона усиленных умений становится уроном хаосом"]={{e="Supported Skills Convert {0}% of Physical Damage to Chaos Damage",s={0}}}
-t["#% шанс  отбросить истекающих кровью врагов при нанесении ударов"]={{e="{0}% chance to Knock Back Bleeding Enemies with Hits",s={0}}}
 t["#% шанс блока"]={{e="{0:+d}% Chance to Block",s={0}}}
 t["#% шанс блокировать урон от атак"]={{e="{0}% Chance to Block Attack Damage",s={0}}}
 t["#% шанс блокировать урон от атак в течение # секунд каждые # секунд"]={{e="{0:+d}% Chance to Block Attack Damage for 2 seconds every 5 seconds",s={0,false,false}}}
 t["#% шанс блокировать урон от атак во время действия эффекта"]={{e="{0:+d}% Chance to Block Attack Damage during Effect",s={0}}}
-t["#% шанс блокировать урон от атак за #% шанса  блока на щите в руках"]={{e="+{0}% Chance to Block Attack Damage per 5% Chance to Block on Equipped Shield",s={0,false}}}
+t["#% шанс блокировать урон от атак за #% шанса блока на щите в руках"]={{e="+{0}% Chance to Block Attack Damage per 5% Chance to Block on Equipped Shield",s={0,false}}}
 t["#% шанс блокировать урон от атак за заряд выносливости"]={{e="{0:+d}% Chance to Block Attack Damage per Endurance Charge",s={0}}}
 t["#% шанс блокировать урон от атак за заряд энергии"]={{e="{0:+d}% Chance to Block Attack Damage per Power Charge",s={0}}}
 t["#% шанс блокировать урон от атак за заряд ярости"]={{e="{0:+d}% Chance to Block Attack Damage per Frenzy Charge",s={0}}}
@@ -7909,9 +7908,9 @@ t["#% шанс даровать заряд ярости при смерти вр
 t["#% шанс даровать заряд ярости союзникам в вашем присутствии при нанесении удара"]={{e="{0}% chance to grant a Frenzy Charge to Allies in your Presence on Hit",s={0}}}
 t["#% шанс двойной награды"]={{e="{0}% chance for Double Rewards",s={0}}}
 t["#% шанс для Очищающго пламени также создать освященную землю и вокруг вас"]={{e="Puryfing Flame has {0}% chance to also create Consecrated Ground around you",s={0}}}
-t["#% шанс для врагов оставить горящую землю при нанесении удара по вам, но не чаще, чем раз  каждые # секунды"]={{e="{0}% chance for Enemies to drop Burning Ground when Hitting you, no more than once every 2 seconds",s={0,false}}}
-t["#% шанс для врагов оставить замерзшую землю при нанесении удара по вам, но не чаще, чем раз  каждые # секунды"]={{e="{0}% chance for Enemies to drop Chilled Ground when Hitting you, no more than once every 2 seconds",s={0,false}}}
-t["#% шанс для врагов оставить заряженную землю при нанесении удара по вам, но не чаще, чем раз  каждые # секунды"]={{e="{0}% chance for Enemies to drop Shocked Ground when Hitting you, no more than once every 2 seconds",s={0,false}}}
+t["#% шанс для врагов оставить горящую землю при нанесении удара по вам, но не чаще, чем раз каждые # секунды"]={{e="{0}% chance for Enemies to drop Burning Ground when Hitting you, no more than once every 2 seconds",s={0,false}}}
+t["#% шанс для врагов оставить замерзшую землю при нанесении удара по вам, но не чаще, чем раз каждые # секунды"]={{e="{0}% chance for Enemies to drop Chilled Ground when Hitting you, no more than once every 2 seconds",s={0,false}}}
+t["#% шанс для врагов оставить заряженную землю при нанесении удара по вам, но не чаще, чем раз каждые # секунды"]={{e="{0}% chance for Enemies to drop Shocked Ground when Hitting you, no more than once every 2 seconds",s={0,false}}}
 t["#% шанс для всплесков повлиять на ваши снаряды без поглощения"]={{e="{0}% chance for Surges to suffuse your Projectiles without being Consumed",s={0}}}
 t["#% шанс для каждого из ваших ключей улучшиться при завершении этажа"]={{e="{0}% chance for each of your Keys to upgrade on completing a Floor",s={0}}}
 t["#% шанс для обычной валюты в Кражах выпасть продублированной"]={{e="{0}% chance in Heists for Basic Currency drops to be Duplicated",s={0}}}
@@ -8008,8 +8007,8 @@ t["#% шанс иметь возможность создать дополнит
 t["#% шанс использовать Живое оружие # уровня на оружие Аниматрона, когда ваше оживлённое оружие убивает врага"]={{e="{0}% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",s={0,false}},{e="{0}% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",s={0,false}}}
 t["#% шанс испугать врагов"]={{e="{:d}% chance to Cause Monsters to Flee",s={0}}}
 t["#% шанс испугать врагов при блоке"]={{e="{0}% Chance to Cause Monster to Flee on Block",s={0}}}
-end)();(function()
 t["#% шанс испугать врагов при использовании"]={{e="{0}% chance to cause Enemies to Flee on use",s={0}}}
+end)();(function()
 t["#% шанс испугать истекающих кровью врагов при нанесении удара"]={{e="{0}% Chance to cause Bleeding Enemies to Flee on hit",s={0}}}
 t["#% шанс испугать монстров при получении удара"]={{e="{0}% chance to cause Monsters to Flee when Hit",s={0}}}
 t["#% шанс контратаковать при получении удара"]={{e="{0}% chance to Counterattack when Hit",s={0}}}
@@ -8034,8 +8033,7 @@ t["#% шанс найти дополнительную сферу ваал в л
 t["#% шанс найти дополнительную сферу ваал в ларцах в этой области"]={{e="Strongboxes in Area have {0}% chance to contain an additional Vaal Orb",s={0}}}
 t["#% шанс найти дополнительные цели Кражи в тайных комнатах с наградой"]={{e="{0}% chance to find additional Heist Targets from Secret Reward Rooms",s={0}}}
 t["#% шанс наложения оцепенения при нанесении удара"]={{e="{0}% chance to Daze on Hit",s={0}}}
-t["#% шанс наложить  Разлагающей лихорадкой дополнительный отрицательный эффект Оскверненной крови"]={{e="Corrupting Fever has {0:+d}% chance to inflict an additional Corrupted Blood Debuff",s={0}}}
-t["#% шанс наложить # заряд Волшебного огня  при нанесении удара"]={{e="{0}% chance to inflict 1 Faerie Fire on Hit",s={0,false}}}
+t["#% шанс наложить # заряд Волшебного огня при нанесении удара"]={{e="{0}% chance to inflict 1 Faerie Fire on Hit",s={0,false}}}
 t["#% шанс наложить Истощение на # секунды при нанесении удара"]={{e="{0}% chance to inflict Withered for 2 seconds on Hit",s={0,false}},{e="{0}% chance to inflict Withered for 4 seconds on Hit",s={0,false}}}
 t["#% шанс наложить Истощение на # секунды при нанесении удара этим оружием"]={{e="{0}% chance to inflict Withered for 2 seconds on Hit with this Weapon",s={0,false}}}
 t["#% шанс наложить Истощение на # секунды при нанесении удара, если на враге # или меньше зарядов Истощения"]={{e="{0}% chance to inflict Withered for two seconds on Hit if there are 5 or fewer Withered Debuffs on Enemy",s={0,false,false}}}
@@ -8050,6 +8048,7 @@ t["#% шанс наложить Прокол на врагов при нанес
 t["#% шанс наложить Прокол на врагов при нанесении удара атаками под действием Гордости"]={{e="{0}% chance to Impale Enemies on Hit with Attacks while using Pride",s={0}}}
 t["#% шанс наложить Прокол на врагов при нанесении удара двуручным оружием"]={{e="{0}% chance to Impale Enemies on Hit with Two Handed Weapons",s={0}}}
 t["#% шанс наложить Прокол на врагов при нанесении удара топорами или мечами"]={{e="{0}% chance to Impale Enemies on Hit with Axes or Swords",s={0}}}
+t["#% шанс наложить Разлагающей лихорадкой дополнительный отрицательный эффект Оскверненной крови"]={{e="Corrupting Fever has {0:+d}% chance to inflict an additional Corrupted Blood Debuff",s={0}}}
 t["#% шанс наложить Усмирение на врагов при нанесении удара"]={{e="{0}% chance to Extinguish Enemies on Hit",s={0}}}
 t["#% шанс наложить Хрупкость"]={{e="{0}% chance to inflict Brittle",s={0}}}
 t["#% шанс наложить Хрупкость на врагов когда вы блокируете их урон"]={{e="{0}% chance to inflict Brittle on Enemies when you Block their Damage",s={0}}}
@@ -8179,6 +8178,7 @@ t["#% шанс отбросить врагов при нанесении уда�
 t["#% шанс отбросить врагов при нанесении урона от чар ударами"]={{e="{0}% chance to Knock Enemies Back on Hit with Spell Damage",s={0}}}
 t["#% шанс отбросить врагов ударами вблизи"]={{e="{0}% chance to Knock Enemies Back with Hits at Close Range",s={0}}}
 t["#% шанс отбросить врагов ударами с близкого расстояния"]={{e="{0}% chance to Knock Enemies Back with Hits at Close Range",s={0}}}
+t["#% шанс отбросить истекающих кровью врагов при нанесении ударов"]={{e="{0}% chance to Knock Back Bleeding Enemies with Hits",s={0}}}
 t["#% шанс отбросить при контратаке"]={{e="{0}% chance to knockback on Counterattack",s={0}}}
 t["#% шанс ответвления трещин"]={{e="{0}% fissure branching chance",s={0}}}
 t["#% шанс ответвления трещин Тектонического удара"]={{e="Tectonic Slam has {0:+d}% fissure branching chance",s={0}}}
@@ -9122,10 +9122,8 @@ t["Башни наносят на #% меньше урона"]={{e="Towers deal 
 t["Без дополнительных свойств-префиксов"]={{e="No additional Prefix Modifiers",s={}}}
 t["Без изменений"]={{e="No Change",s={}}}
 t["Без расходов на перемещение"]={{e="No Travel Cost",s={}}}
-t["Бездны  в области с увеличенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Area have {0}% increased chance to lead to an Abyssal Depths",s={0}}}
-t["Бездны  в области с уменьшенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Area have {0}% reduced chance to lead to an Abyssal Depths",s={0}}}
-t["Бездны  на карте с увеличенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Map have {0}% increased chance to lead to an Abyssal Depths",s={0}}}
-t["Бездны  на карте с уменьшенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Map have {0}% reduced chance to lead to an Abyssal Depths",s={0}}}
+t["Бездны в области с увеличенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Area have {0}% increased chance to lead to an Abyssal Depths",s={0}}}
+t["Бездны в области с уменьшенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Area have {0}% reduced chance to lead to an Abyssal Depths",s={0}}}
 t["Бездны ведут к Глубинам Бездны"]={{e="Abysses lead to an Abyssal Depths",s={}}}
 t["Бездны ведут к боссу Бездны"]={{e="Abysses lead to an Abyssal Boss",s={}}}
 t["Бездны на ваших картах порождают увеличенное на #% количество монстров за каждый предыдущий разлом этой Бездны"]={{e="Abysses in your Maps spawn {0}% increased Monsters for each prior Pit in that Abyss",s={0}}}
@@ -9140,6 +9138,8 @@ t["Бездны на ваших картах, которые не ведут в 
 t["Бездны на ваших картах, которые не ведут в Глубины Бездны, с увеличенным на #% шансом могут привести к Тёмному шпилю"]={{e="Abysses in your Maps that do not lead to an Abyssal Depths have {0}% increased chance to lead to a Stygian Spire",s={0}}}
 t["Бездны на карте порождают увеличенное на #% количество монстров"]={{e="Abysses in Map spawn {0}% increased Monsters",s={0}}}
 t["Бездны на карте порождают уменьшенное на #% количество монстров"]={{e="Abysses in Map spawn {0}% reduced Monsters",s={0}}}
+t["Бездны на карте с увеличенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Map have {0}% increased chance to lead to an Abyssal Depths",s={0}}}
+t["Бездны на карте с уменьшенным на #% шансом могут привести к Глубинам Бездны"]={{e="Abysses in Map have {0}% reduced chance to lead to an Abyssal Depths",s={0}}}
 t["Бездны порождают увеличенное на #% количество монстров"]={{e="Abysses spawn {0}% increased Monsters",s={0}}}
 t["Бездны порождают уменьшенное на #% количество монстров"]={{e="Abysses spawn {0}% reduced Monsters",s={0}}}
 t["Бездны разбросаны по всей области"]={{e="Abysses are scattered throughout the Area",s={}}}
@@ -9283,7 +9283,7 @@ t["Боевые кличи прерывают действия врагов в �
 t["Боевые кличи произносятся моментально"]={{e="Using Warcries is Instant",s={}}}
 t["Боевые кличи произносятся моментально\nБоевые кличи имеют общее время перезарядки"]={{e="Using Warcries is Instant\nWarcries share their Cooldown",s={}}}
 t["Боевые кличи с #% шансом могут улучшить # дополнительные атаки"]={{e="Warcries have {0}% chance to Empower 3 additional Attacks",s={0,false}}}
-t["Боевые кличи улучшают  # дополнительные атаки, если у вас есть как минимум # даров"]={{e="Warcries Empower {0} additional Attacks if you have at least 100 Tribute",s={0,false}}}
+t["Боевые кличи улучшают # дополнительные атаки, если у вас есть как минимум # даров"]={{e="Warcries Empower {0} additional Attacks if you have at least 100 Tribute",s={0,false}}}
 t["Боевые кличи улучшают дополнительную атаку"]={{e="Warcries Empower an additional Attack",s={}}}
 t["Боевые кличи улучшают дополнительную атаку, если у вас есть как минимум # даров"]={{e="Warcries Empower an additional Attack if you have at least 100 Tribute",s={false}}}
 t["Боевые кличи улучшают дополнительных атак: #"]={{e="Warcries Empower {0} additional Attacks",s={0}}}
@@ -9520,8 +9520,8 @@ t["В момент получения Фокуса вы на # секунд(-ы)
 t["В момент получения Фокуса вы на # секунд(-ы) накладываете на себя шок"]={{e="Shock yourself for {0} Seconds when you Focus",s={0}}}
 t["В момент получения Фокуса охлаждает ближайших врагов, снижая скорость их действий на #%"]={{e="Chill nearby Enemies when you Focus, causing 30% reduced Action Speed",s={false}}}
 t["В момент получения Фокуса приспешники восстанавливают #% от их здоровья"]={{e="Minions Recover {0}% of maximum Life when you Focus",s={0}}}
-t["В нестабильных Разломах  с увеличенным на #% шансом может появиться Руун, маршал Ксешта"]={{e="Unstable Breaches have {0}% increased chance to contain Vruun, Marshal of Xesht",s={0}}}
 t["В нестабильных Разломах на карте с увеличенным на #% шансом может появиться Руун, маршал Ксешта"]={{e="Unstable Breaches in Map have {0}% increased chance to contain Vruun, Marshal of Xesht",s={0}}}
+t["В нестабильных Разломах с увеличенным на #% шансом может появиться Руун, маршал Ксешта"]={{e="Unstable Breaches have {0}% increased chance to contain Vruun, Marshal of Xesht",s={0}}}
 t["В области Владения Создателя Создатель раскрывает свою полную силу"]={{e="The Shaper's and The Elder's full power are unleashed in The Shaper's Realm",s={}}}
 t["В области Кора Венарий раскрывает свою полную силу"]={{e="Venarius' full power is unleashed in the Cortex",s={}}}
 t["В области Око шторма Сирус раскрывает свою полную силу"]={{e="Sirus' full power is unleashed in The Eye of the Storm",s={}}}
@@ -10154,7 +10154,6 @@ t["Валюта из ларцов на ваших картах дублируе�
 t["Валюта храма"]={{e="Temple Currency",s={}}}
 t["Варианты карт с Ритуалом Безымянных с #% шансом могут иметь дополнительное свойство"]={{e="Rite of the Nameless Map options have a {0}% chance to have an additional Modifier",s={0}}}
 t["Вас и ближайших союзников нельзя оглушить, если за последние # секунд вы блокировали удар"]={{e="If you've Blocked in the past 10 seconds, you\nand nearby Allies cannot be Stunned",s={false}}}
-t["Вас невозможно  поджечь в течение # секунд после окончания предыдущего поджога"]={{e="You cannot be Ignited for {0} second after being Ignited",s={0}},{e="You cannot be Ignited for {0} seconds after being Ignited",s={0}}}
 t["Вас невозможно заморозить в течение # секунд после окончания предыдущей заморозки"]={{e="You cannot be Frozen for {0} second after being Frozen",s={0}},{e="You cannot be Frozen for {0} seconds after being Frozen",s={0}}}
 t["Вас невозможно оглушить, если вы недавно не получали удар"]={{e="Cannot be Light Stunned if you haven't been Hit Recently",s={}}}
 t["Вас невозможно оглушить, если у вас минимум # Крабьих преград"]={{e="Cannot be Stunned if you have at least 10 Crab Barriers",s={false}}}
@@ -10162,7 +10161,7 @@ t["Вас невозможно оглушить, пока у вас как ми�
 t["Вас невозможно отравить пока на вас действует минимум # эффектов яда"]={{e="You cannot be Poisoned while there are at least {0} Poisons on you",s={0}}}
 t["Вас невозможно отравить, если на вас действует минимум # эффектов яда"]={{e="You cannot be Poisoned if there is at least {0} Poison on you",s={0}}}
 t["Вас невозможно охладить в течение # секунд после окончания предыдущего охлаждения"]={{e="You cannot be Chilled for {0} second after being Chilled",s={0}},{e="You cannot be Chilled for {0} seconds after being Chilled",s={0}}}
-t["Вас нельзя  поджечь, если недавно вы были подожжены"]={{e="You cannot be Ignited if you've been Ignited Recently",s={}}}
+t["Вас невозможно поджечь в течение # секунд после окончания предыдущего поджога"]={{e="You cannot be Ignited for {0} second after being Ignited",s={0}},{e="You cannot be Ignited for {0} seconds after being Ignited",s={0}}}
 t["Вас нельзя заморозить, если вы недавно были заморожены"]={{e="You cannot be Frozen if you've been Frozen Recently",s={}}}
 t["Вас нельзя заморозить, если недавно началась перезарядка энергетического щита"]={{e="Cannot be Frozen if Energy Shield Recharge has started Recently",s={}}}
 t["Вас нельзя изувечить"]={{e="You cannot be Maimed",s={}}}
@@ -10179,6 +10178,7 @@ t["Вас нельзя оглушить, если вы недавно были �
 t["Вас нельзя оглушить, пока у вас есть энергетический щит"]={{e="Cannot Be Stunned while you have Energy Shield",s={}}}
 t["Вас нельзя отравить во время кровотечения"]={{e="Cannot be Poisoned while Bleeding",s={}}}
 t["Вас нельзя охладить или заморозить, пока под вашим контролем находится голем льда"]={{e="You cannot be Chilled or Frozen while you have an Ice Golem Summoned",s={}}}
+t["Вас нельзя поджечь, если недавно вы были подожжены"]={{e="You cannot be Ignited if you've been Ignited Recently",s={}}}
 t["Вас нельзя поджечь, пока под вашим контролем находится голем огня"]={{e="You cannot be Ignited while you have a Flame Golem Summoned",s={}}}
 t["Вас окружает облако дыма, пока вы стоите неподвижно"]={{e="You have a Smoke Cloud around you while stationary",s={}}}
 t["Ваш интеллект равен нулю"]={{e="Your Intelligence is zero",s={}}}
@@ -10218,9 +10218,6 @@ t["Ваше здоровье считается за полное количес
 t["Ваше кровотечение не наносит дополнительного урона при перемещении цели"]={{e="Your Bleeding does not deal extra Damage while the Target is moving",s={}}}
 t["Ваше кровотечение не наносит дополнительного урона, пока цель передвигается"]={{e="Your Bleeding does not deal extra Damage while the Enemy is moving",s={}}}
 t["Ваше неполное здоровье считается за малое количество здоровья"]={{e="You count as on Low Life while not on Full Life",s={}}}
-t["Ваши  охлаждения могут замедлять цели максимум на #%"]={{e="Your Chills can Slow targets by up to a maximum of {0}%",s={0}}}
-t["Ваши  удары учитывают сопротивление молнии, как если бы оно было на #% больше текущего"]={{e="Your Hits treat Lightning Resistance as {0}% higher than actual value",s={0}}}
-t["Ваши  удары учитывают сопротивление холоду, как если бы оно было на #% больше текущего"]={{e="Your Hits treat Cold Resistance as {0}% higher than actual value",s={0}}}
 t["Ваши Башни огненного шара выпускают снаряды кольцом"]={{e="Your Fireball Towers Projectiles fire in a circle",s={}}}
 t["Ваши Критические удары] имеют эффект Добивание"]={{e="Critical Strikes have Culling Strike",s={}}}
 t["Ваши Поисковые башни призывают дополнительного приспешника"]={{e="Your Scout Towers summon an additional minion",s={}}}
@@ -10340,7 +10337,7 @@ t["Ваши контратаки наносят двойной урон"]={{e="Y
 t["Ваши красные карты даруют # дополнительного вольтаксового сульфита по завершении"]={{e="Your Red Tier Maps grant {0} additional Voltaxic Sulphite on Completion",s={0}}}
 t["Ваши критические удары атаками накладывают увечья на врагов"]={{e="Your Critical Hits with Attacks Maim Enemies",s={}}}
 t["Ваши критические удары имеют #% шанс нанести двойной урон"]={{e="Your Critical Hits have a {0}% chance to deal Double Damage",s={0}}}
-t["Ваши критические удары не могут заморозить,  поджечь или наложить шок на врагов"]={{e="Your Critical Hits cannot Freeze, Shock, or Ignite Enemies",s={}}}
+t["Ваши критические удары не могут заморозить, поджечь или наложить шок на врагов"]={{e="Your Critical Hits cannot Freeze, Shock, or Ignite Enemies",s={}}}
 t["Ваши критические удары не наносят дополнительного урона"]={{e="Your Critical Hits do not deal extra Damage",s={}}}
 t["Ваши критические удары отбрасывают врагов, пораженных шоком"]={{e="Your Critical Hits Knock Back Shocked Enemies",s={}}}
 t["Ваши метеоритные башни всегда оглушают врагов"]={{e="Your Meteor Towers always Stun",s={}}}
@@ -10369,6 +10366,7 @@ t["Ваши охлаждающие башни накладывают ослаб�
 t["Ваши охлаждающие башни накладывают усиленный на #% эффект охлаждения"]={{e="Your Chilling Towers have {0}% increased effect of Chill",s={0}}}
 t["Ваши охлаждающие башни наносят увеличенный на #% урон"]={{e="Your Chilling Towers deal {0}% increased Damage",s={0}}}
 t["Ваши охлаждающие башни наносят уменьшенный на #% урон"]={{e="Your Chilling Towers deal {0}% reduced Damage",s={0}}}
+t["Ваши охлаждения могут замедлять цели максимум на #%"]={{e="Your Chills can Slow targets by up to a maximum of {0}%",s={0}}}
 t["Ваши плитки могут быть улучшены до редких и иметь # к максимуму свойств"]={{e="Your Tablets may be upgraded to Rare and have +1 Maximum Modifier",s={false}}}
 t["Ваши подношения влияют на вас вместо приспешников"]={{e="Your Offerings affect you instead of your Minions",s={}}}
 t["Ваши подношения могут выбирать врагов в радиусе добивания"]={{e="Your Offerings can target Enemies in Culling range",s={}}}
@@ -10407,8 +10405,10 @@ t["Ваши удары не могут оглушать врагов"]={{e="Your
 t["Ваши удары не могут пробивать или игнорировать сопротивления стихиям"]={{e="Your Hits cannot Penetrate or ignore Elemental Resistances",s={}}}
 t["Ваши удары становятся сокрушающими"]={{e="Your Hits are Crushing Blows",s={}}}
 t["Ваши удары устрашают врагов на # секунды под действием Гордости"]={{e="Your Hits Intimidate Enemies for 4 seconds while you are using Pride",s={false}}}
+t["Ваши удары учитывают сопротивление молнии, как если бы оно было на #% больше текущего"]={{e="Your Hits treat Lightning Resistance as {0}% higher than actual value",s={0}}}
 t["Ваши удары учитывают сопротивление огню, как если бы оно было на #% больше текущего"]={{e="Your Hits treat Fire Resistance as {0}% higher than actual value",s={0}}}
 t["Ваши удары учитывают сопротивление хаосу, как если бы оно было на #% больше текущего"]={{e="Your Hits treat Chaos Resistance as {0}% higher than actual value",s={0}}}
+t["Ваши удары учитывают сопротивление холоду, как если бы оно было на #% больше текущего"]={{e="Your Hits treat Cold Resistance as {0}% higher than actual value",s={0}}}
 t["Ваши удушающие башни также даруют #% повышение скорости передвижения"]={{e="Your Smothering Towers also grant {0}% increased Movement Speed",s={0}}}
 t["Ваши удушающие башни также даруют #% снижение скорости передвижения"]={{e="Your Smothering Towers also grant {0}% reduced Movement Speed",s={0}}}
 t["Ваши удушающие башни также даруют #% увеличение урона"]={{e="Your Smothering Towers also grant {0}% increased Damage",s={0}}}
@@ -10810,8 +10810,8 @@ t["Восстановление маны от регенерации также 
 t["Восстановление маны от флаконов может переполнять максимум маны во время действия эффекта"]={{e="Mana Recovery from Flasks can Overflow maximum Mana during Effect",s={}}}
 t["Восстановление маны помимо регенерации не восстанавливает ману"]={{e="Mana Recovery other than Regeneration cannot Recover Mana",s={}}}
 t["Восстановление от ваших флаконов здоровья не может применяться на кого-либо кроме вас"]={{e="Recovery from your Life Flasks cannot be applied to anything other than you",s={}}}
-t["Восстановление от похищения здоровья  зависит от нанесенного стихийного урона этого умения как и от физического"]={{e="Life Leech recovers based on this Skill's Elemental damage as well as Physical damage",s={}}}
 t["Восстановление от похищения здоровья зависит от вашего урона хаосом вместо физического урона"]={{e="Life Leech recovers based on your Chaos damage instead of Physical damage",s={}}}
+t["Восстановление от похищения здоровья зависит от нанесенного стихийного урона этого умения как и от физического"]={{e="Life Leech recovers based on this Skill's Elemental damage as well as Physical damage",s={}}}
 t["Восстановление от похищения здоровья основывается на прочих типах урона помимо физического урона"]={{e="Life Leech recovers based on your Elemental damage as well as Physical damage",s={}}}
 t["Восстановление от похищения маны основывается на прочих типах урона помимо физического урона"]={{e="Mana Leech recovers based on other Damage Types damage as well as Physical damage",s={}}}
 t["Восстановление от похищения маны от усиленных умений зависит от нанесенного стихийного урона вместо физического"]={{e="Mana Leech from Supported Skills recovers based on Elemental Damage Types instead of Physical Damage",s={}}}
@@ -10821,8 +10821,8 @@ t["Восстановление рунического барьера может
 t["Восстановление: # секунд"]={{e="{0:+d} seconds of Recovery",s={0}}}
 t["Вплоть до # Предвестника сопровождает подкрепление"]={{e="Up to 1 Harbinger in your Maps is joined by reinforcements",s={false}},{e="Up to {0} Harbingers in your Maps are joined by reinforcements",s={0}}}
 t["Вплоть до # редких монстров на каждой из ваших карт одержимы, а их приспешники находятся под эффектом касания"]={{e="Up to {1} Rare Monsters in each of your Maps are Possessed and their Minions are Touched",s={1}}}
-t["Враги в вашем присутствии  замедляются на #%"]={{e="Enemies in your Presence are Slowed by {0}%",s={0}}}
-t["Враги в вашем присутствии  имеют #% к сопротивлению огню"]={{e="Enemies in your Presence have {0:+d}% to Fire Resistance",s={0}}}
+t["Враги в вашем присутствии замедляются на #%"]={{e="Enemies in your Presence are Slowed by {0}%",s={0}}}
+t["Враги в вашем присутствии имеют #% к сопротивлению огню"]={{e="Enemies in your Presence have {0:+d}% to Fire Resistance",s={0}}}
 t["Враги в вашем присутствии имеют #% повышение скорости регенерации здоровья"]={{e="Enemies in your Presence have {0}% increased Life Regeneration rate",s={0}}}
 t["Враги в вашем присутствии имеют #% снижение скорости регенерации здоровья"]={{e="Enemies in your Presence have {0}% reduced Life Regeneration rate",s={0}}}
 t["Враги в вашем присутствии имеют #% увеличение порога оглушения"]={{e="Enemies in your Presence have {0}% increased Stun Threshold",s={0}}}
@@ -10872,9 +10872,9 @@ t["Враги не могут похищать у вас ману"]={{e="Enemies
 t["Враги не могут похищать у вас энергетический щит"]={{e="Enemies Cannot Leech Energy Shield From you",s={}}}
 t["Враги неудачливы при нанесении вам урона от ударов, пока у вас мало здоровья"]={{e="Damage of Enemies Hitting you is Unlucky while you are on Low Life",s={}}}
 t["Враги неудачливы при нанесении вам урона от ударов, пока у вас полное здоровье"]={{e="Damage of Enemies Hitting you is Unlucky while you are on Full Life",s={}}}
-t["Враги оставляют горящую землю при нанесении удара по вам, но не чаще, чем раз  каждые # секунды"]={{e="Enemies drop Burning Ground when Hitting you, no more than once every 2 seconds",s={false}}}
-t["Враги оставляют замерзшую землю при нанесении удара по вам, но не чаще, чем раз  каждые # секунды"]={{e="Enemies drop Chilled Ground when Hitting you, no more than once every 2 seconds",s={false}}}
-t["Враги оставляют заряженную землю при нанесении удара по вам, но не чаще, чем раз  каждые # секунды"]={{e="Enemies drop Shocked Ground when Hitting you, no more than once every 2 seconds",s={false}}}
+t["Враги оставляют горящую землю при нанесении удара по вам, но не чаще, чем раз каждые # секунды"]={{e="Enemies drop Burning Ground when Hitting you, no more than once every 2 seconds",s={false}}}
+t["Враги оставляют замерзшую землю при нанесении удара по вам, но не чаще, чем раз каждые # секунды"]={{e="Enemies drop Chilled Ground when Hitting you, no more than once every 2 seconds",s={false}}}
+t["Враги оставляют заряженную землю при нанесении удара по вам, но не чаще, чем раз каждые # секунды"]={{e="Enemies drop Shocked Ground when Hitting you, no more than once every 2 seconds",s={false}}}
 t["Враги под действием Медвежьего капкана получают увеличенный на #% урон от ударов ловушками и минами"]={{e="Enemies affected by Bear Trap take {0}% increased Damage from Trap or Mine Hits",s={0}}}
 t["Враги под действием Медвежьего капкана получают уменьшенный на #% урон от ударов ловушками и минами"]={{e="Enemies affected by Bear Trap take {0}% reduced Damage from Trap or Mine Hits",s={0}}}
 t["Враги под действием Погибели или Инфекции охлаждаются"]={{e="Enemies inflicted with Bane or Contagion are Chilled",s={}}}
@@ -11657,7 +11657,7 @@ t["Вызывает срабатывание кусков льда при нан
 t["Вызывает срабатывание кусков льда при нанесении удара по\nзамороженным врагам, но не чаще одного раза за использование"]={{e="Triggers Ice Fragments on Hit against\nFrozen enemies, no more than once per use",s={}}}
 t["Вызывает срабатывание либо Огней Правосудия либо Шторма Правосудия,"]={{e="Triggers either Flames of Judgement or Storm of Judgement,",s={}}}
 t["Вызывает срабатывание либо Огней Правосудия либо Шторма Правосудия,\nчередуя их между собой"]={{e="Triggers either Flames of Judgement or Storm of Judgement,\nalternating between the two",s={}}}
-t["Вызывает срабатывание огненного взрыва, дугового заряда или морозной волны при критическом ударе в [Melee|ближнем бою"]={{e="Triggers Fiery Explosion, Arcing Bolt, or Icy Wave on Melee Critical Hit",s={}}}
+t["Вызывает срабатывание огненного взрыва, дугового заряда или морозной волны при критическом ударе в ближнем бою"]={{e="Triggers Fiery Explosion, Arcing Bolt, or Icy Wave on Melee Critical Hit",s={}}}
 t["Вызывает срабатывание одного из трех ненастий каждую # секунду"]={{e="Triggers one of three disasters every {0} second",s={0}}}
 t["Вызывает срабатывание одного из трех ненастий каждые # секунд(-ы)"]={{e="{0:-d} seconds between Triggers",s={0}}}
 t["Вызывает срабатывание размещенного боевого клича вместо эффектов Свирепого рева"]={{e="Triggers Socketed Warcry instead of Ferocious Roar's effects",s={}}}
@@ -12170,7 +12170,7 @@ t["Дарует #% от максимума здоровья в виде допо
 t["Дарует #% от максимума здоровья в виде дополнительного максимума рунического барьера"]={{e="Gain {0}% of maximum Life as Extra maximum Runic Ward",s={0}}}
 t["Дарует #% от максимума маны в виде дополнительного максимума энергетического щита"]={{e="Gain {0}% of maximum Mana as Extra maximum Energy Shield",s={0}}}
 t["Дарует #% от максимума маны в виде дополнительного максимума энергетического щита, пока у вас как минимум # набожности"]={{e="Gain {0}% of maximum Mana as Extra maximum Energy Shield while you have at least 150 Devotion",s={0,false}}}
-t["Дарует #% от максимума энергетического щита  в виде дополнительного порога заморозки"]={{e="Gain {0}% of maximum Energy Shield as additional Freeze Threshold",s={0}}}
+t["Дарует #% от максимума энергетического щита в виде дополнительного порога заморозки"]={{e="Gain {0}% of maximum Energy Shield as additional Freeze Threshold",s={0}}}
 t["Дарует #% от ожидаемого восстановления вашего здоровья от флакона за # секунду в виде обороны на # секунды при использовании"]={{e="Life Flasks applied to you grant Guard for 4 seconds equal to {0}% of the Life Recovery per Second they apply",s={0,false,false}}}
 t["Дарует #% от уклонения в виде дополнительного порога состояний"]={{e="Gain {0}% of Evasion Rating as extra Ailment Threshold",s={0}}}
 t["Дарует #% от урона в виде дополнительного урона молнии, пока у вас неполный рунический барьер"]={{e="Gain {0}% of Damage as Extra Lightning Damage while you are missing Runic Ward",s={0}}}
@@ -12874,10 +12874,8 @@ t["Длительность смерча - # секунда"]={{e="Twister durat
 t["Длительность сокрушения при нанесении удара@# с"]={{e="Crush duration on Hit@{0}s",s={0}}}
 t["Длительность стадии - # секунд(-ы)"]={{e="Stage duration is {0} seconds",s={0}}}
 t["Длительность стадии - # секунда"]={{e="Stage duration is {0} second",s={0}}}
-t["Длительность стены # - # секунд(-ы)"]={{e="Wall lasts {0} seconds",s={0,false}}}
-t["Длительность стены # - # секунда"]={{e="Wall lasts {0} second",s={0,false}}}
-t["Длительность стены - # секунд(-ы)"]={{e="Wall duration is {0} seconds",s={0}}}
-t["Длительность стены - # секунда"]={{e="Wall duration is {0} second",s={0}}}
+t["Длительность стены - # секунд(-ы)"]={{e="Wall duration is {0} seconds",s={0}},{e="Wall lasts {0} seconds",s={0}}}
+t["Длительность стены - # секунда"]={{e="Wall duration is {0} second",s={0}},{e="Wall lasts {0} second",s={0}}}
 t["Длительность страдающих духов увеличена на #%"]={{e="Tormented Spirits have {0}% increased Duration",s={0}}}
 t["Длительность страдающих духов уменьшена на #%"]={{e="Tormented Spirits have {0}% reduced Duration",s={0}}}
 t["Длительность стрелы - # секунд(-ы)"]={{e="Arrow duration is {0} seconds",s={0}}}
@@ -13013,9 +13011,9 @@ t["Добавляет от # до # урона от молнии, если вы 
 t["Добавляет от # до # урона от молнии, пока на вас действует Птичья сила"]={{e="Adds {0} to {1} Lightning Damage while you have Avian's Might",s={0,1}}}
 t["Добавляет от # до # урона от огня"]={{e="Adds {0} to {1} Fire Damage",s={0,1}},{e="{0} to {1} Added Fire damage",s={0,1}},{e="{0} to {1} added Fire Damage",s={0,1}}}
 t["Добавляет от # до # урона от огня\nИгроки и их приспешники имеют от # до # добавленного урона от огня"]={{e="{0} to {1} added Fire Damage\nPlayers and their Minions have {0} to {1} added Fire Damage",s={0,1,0,1}}}
-end)();(function()
 t["Добавляет от # до # урона от огня атакам кистенями"]={{e="{0} to {1} Added Fire Damage with Flail Attacks",s={0,1}}}
 t["Добавляет от # до # урона от огня атакам самострелами"]={{e="{0} to {1} Added Fire Damage with Crossbow Attacks",s={0,1}}}
+end)();(function()
 t["Добавляет от # до # урона от огня в правой руке"]={{e="Adds {0} to {1} Fire Damage in Main Hand",s={0,1}}}
 t["Добавляет от # до # урона от огня за # максимума здоровья или максимума маны, смотря что ниже"]={{e="{0} to {1} added Fire Damage per 100 of Maximum Life or Maximum Mana, whichever is lower",s={0,1,false}}}
 t["Добавляет от # до # урона от огня за каждые # брони на щите"]={{e="{0} to {1} Added Fire damage per 15 Armour on Shield",s={0,1,false}}}
@@ -13219,9 +13217,9 @@ t["Дополнительных стадий к максимуму стадий 
 t["Доспехи поглощают на #% больше Осквернения"]={{e="Armour Items absorb {0}% more Corruption",s={0}}}
 t["Древнее соцветие появляется в радиусе # м от вас каждую секунду"]={{e="An Ancient Bloom manifests within 8.5m of\n you every second",s={false}}}
 t["Древнее соцветие появляется в радиусе # м от вас каждые # секунд(-ы)"]={{e="An Ancient Bloom manifests within 8.5m of\n you every {0} seconds",s={false,0}}}
-t["Древние соцветия  пропадают через # секунд(-ы), если их не подобрать"]={{e="Ancient Blooms fade after {0} seconds if not picked up",s={0}}}
-t["Древние соцветия  пропадают через # секунду, если их не подобрать"]={{e="Ancient Blooms fade after {0} second if not picked up",s={0}}}
 t["Древние соцветия появляются в радиусе # м от вас"]={{e="Ancient Blooms within 5m of you are revealed",s={false}}}
+t["Древние соцветия пропадают через # секунд(-ы), если их не подобрать"]={{e="Ancient Blooms fade after {0} seconds if not picked up",s={0}}}
+t["Древние соцветия пропадают через # секунду, если их не подобрать"]={{e="Ancient Blooms fade after {0} second if not picked up",s={0}}}
 t["Древние щупальца"]={{e="Eldritch Tentacles",s={}}}
 t["Дробление костей с #% шансом может даровать # Травму"]={{e="Boneshatter has {0}% chance to grant +1 Trauma",s={0,false}}}
 t["Дробящая сталь выпускает # дополнительных снаряда"]={{e="Shattering Steel fires {0} additional Projectiles",s={0}}}
@@ -13409,7 +13407,7 @@ t["Если в радиусе есть минимум # силы, урон от 
 t["Если в радиусе есть минимум # силы, ширина действия"]={{e="With at least 40 Strength in Radius, Ground Slam",s={false}}}
 t["Если в радиусе есть минимум # силы, ширина действия\nСотрясения увеличена на #%"]={{e="With at least 40 Strength in Radius, Ground Slam\nhas a {0}% increased angle",s={false,0}}}
 t["Если в радиусе есть минимум # силы, ширина действия\nСотрясения уменьшена на #%"]={{e="With at least 40 Strength in Radius, Ground Slam\nhas a {0}% reduced angle",s={false,0}}}
-t["Если в радиусе минимум # интеллекта, Огненный шар не может  поджечь"]={{e="With at least 40 Intelligence in Radius, Fireball cannot ignite",s={false}}}
+t["Если в радиусе минимум # интеллекта, Огненный шар не может поджечь"]={{e="With at least 40 Intelligence in Radius, Fireball cannot ignite",s={false}}}
 t["Если в радиусе минимум # интеллекта, Огненный шар получает #% шанс наложить Опаление"]={{e="With at least 40 Intelligence in Radius, Fireball has {0:+d}% chance to inflict scorch",s={false,0}}}
 t["Если в радиусе минимум # интеллекта, Разряд имеет на #% больше области действия"]={{e="With at least 40 Intelligence in Radius, Discharge has {0}% more Area of Effect",s={false,0}}}
 t["Если в радиусе минимум # интеллекта, Разряд имеет на #% меньше области действия"]={{e="With at least 40 Intelligence in Radius, Discharge has {0}% less Area of Effect",s={false,0}}}
@@ -13695,8 +13693,8 @@ t["Зов стали вызывает #% увеличение отраженно
 t["Зов стали вызывает #% уменьшение отраженного урона"]={{e="Call of Steel causes {0}% reduced Reflected Damage",s={0}}}
 t["Зов стали имеет #% повышение скорости использования"]={{e="Call of Steel has {0}% increased Use Speed",s={0}}}
 t["Зов стали имеет #% снижение скорости использования"]={{e="Call of Steel {0}% reduced Use Speed",s={0}}}
-t["Зов стали наносит отраженный урон в увеличенной на #%  области действия"]={{e="Call of Steel deals Reflected Damage with {0}% increased Area of Effect",s={0}}}
-t["Зов стали наносит отраженный урон в уменьшенной на #%  области действия"]={{e="Call of Steel deals Reflected Damage with {0}% reduced Area of Effect",s={0}}}
+t["Зов стали наносит отраженный урон в увеличенной на #% области действия"]={{e="Call of Steel deals Reflected Damage with {0}% increased Area of Effect",s={0}}}
+t["Зов стали наносит отраженный урон в уменьшенной на #% области действия"]={{e="Call of Steel deals Reflected Damage with {0}% reduced Area of Effect",s={0}}}
 t["Золотая тропа"]={{e="Demigod Footprints",s={}}}
 t["Золотое свечение"]={{e="Golden Radiance",s={}}}
 t["Золотые амулеты"]={{e="Gold Amulets",s={}}}
@@ -13953,8 +13951,8 @@ t["Из боссов Вторжения выпадает дополнитель�
 t["Из боссов Вторжения выпадают предметы с # дополнительными гнёздами"]={{e="Items dropped by Invasion Bosses have {0} additional Sockets",s={0}}}
 t["Из боссов Вторжения выпадают предметы с дополнительным гнездом"]={{e="Items dropped by Invasion Bosses have an additional Socket",s={}}}
 t["Из боссов Вторжения выпадают предметы со всеми соединёнными гнёздами"]={{e="Items dropped by Invasion Bosses are fully Linked",s={}}}
-t["Из боссов Делириума  с уменьшенным на #% шансом могут выпасть уникальные кластерные самоцветы"]={{e="Delirium Bosses in your Maps have {0}% reduced chance to drop Unique Cluster Jewels",s={0}}}
 t["Из боссов Делириума с увеличенным на #% шансом могут выпасть уникальные кластерные самоцветы"]={{e="Delirium Bosses in your Maps have {0}% increased chance to drop Unique Cluster Jewels",s={0}}}
+t["Из боссов Делириума с уменьшенным на #% шансом могут выпасть уникальные кластерные самоцветы"]={{e="Delirium Bosses in your Maps have {0}% reduced chance to drop Unique Cluster Jewels",s={0}}}
 t["Из боссов Жатвы на ваших картах всегда выпадает Священное соцветие"]={{e="Harvest Bosses in your Maps always drop a Sacred Blossom",s={}}}
 t["Из боссов Разлома может выпасть камень Разлома"]={{e="Breach Bosses have a chance to drop a Breachstone",s={}}}
 t["Из боссов Разлома на ваших картах выпадает удвоенное количество осколков Разлома"]={{e="Breach Bosses in your Maps drop double Breach Splinters",s={}}}
@@ -14014,9 +14012,9 @@ t["Из ларцов на ваших картах с уменьшенным на
 t["Из ларцов появляются уникальные боссы карт"]={{e="Strongboxes contain Unique Map Bosses",s={}}}
 t["Из лидеров Бессмертного Синдиката На ваших картах выпадает дополнительный завуалированный предмет"]={{e="Immortal Syndicate Leaders in your Maps drop an additional Veiled Item",s={}}}
 t["Из магматических рыбных лунок ловится уже приготовленная рыба"]={{e="Fish caught from Magmatic Fishing Holes are already Cooked",s={}}}
-end)();(function()
 t["Из могучих боссов карт выпадает дополнительный уникальный предмет"]={{e="Powerful Map Bosses drop an additional unique item",s={}}}
 t["Из монстров Делириума с увеличенным на #% шансом могут выпасть кластерные самоцветы"]={{e="Delirium Monsters in your Maps have {0}% increased chance to drop Cluster Jewels",s={0}}}
+end)();(function()
 t["Из монстров Делириума с уменьшенным на #% шансом могут выпасть кластерные самоцветы"]={{e="Delirium Monsters in your Maps have {0}% reduced chance to drop Cluster Jewels",s={0}}}
 t["Из монстров Легиона на ваших картах с #% шансом может выпасть дополнительный вневременной осколок"]={{e="Legion Monsters in your Maps have {0}% chance to drop an additional Timeless Splinter",s={0}}}
 t["Из монстров Легиона на ваших картах с #% шансом может выпасть дополнительный вневременной осколок\nCундуки Легиона на ваших картах с #% шансом могут содержать дополнительный вневременной осколок"]={{e="Legion Monsters in your Maps have {0}% chance to drop an additional Timeless Splinter\nLegion Chests in your Maps have {0}% chance to contain an additional Timeless Splinter",s={0,0}}}
@@ -14853,7 +14851,7 @@ t["Когда ваши метки поглощаются, они с #% шанс�
 t["Когда ваши удары накладывают Прокол на врагов, другие враги возле них также получают Прокол"]={{e="When your Hits Impale Enemies, also Impale other Enemies near them",s={}}}
 t["Когда ваши удары накладывают Прокол на врагов, другие враги возле них также получают Прокол\nНакладывает # дополнительных Прокола на врагов, которых вы прокалываете\nУже проколотые вами враги не могут получить Прокол в течение # секунд и Зов стали не может удалить с них Проколы"]={{e="When your Hits Impale Enemies, also Impale other Enemies near them\nInflict 4 additional Impales on Enemies you Impale\nFor 4 seconds after you Impale Enemies, they cannot be Impaled again, and Impales cannot be Called from them",s={false,false}}}
 t["Когда вы атакуете, вы получаете #% от здоровья в виде физического урона за"]={{e="When you Attack, take {0}% of Life as Physical Damage for",s={0}}}
-t["Когда вы атакуете, вы получаете #% от здоровья в виде физического урона за\nкаждый  боевой клич, улучшающий атаку"]={{e="When you Attack, take {0}% of Life as Physical Damage for\neach Warcry Empowering the Attack",s={0}}}
+t["Когда вы атакуете, вы получаете #% от здоровья в виде физического урона за\nкаждый боевой клич, улучшающий атаку"]={{e="When you Attack, take {0}% of Life as Physical Damage for\neach Warcry Empowering the Attack",s={0}}}
 t["Когда вы атакуете, жертвует #% от максимума здоровья и дарует рунический барьер в размере половины от этого значения"]={{e="Sacrifice {0}% of maximum Life to gain half that much Runic Ward when you Attack",s={0}}}
 t["Когда вы замораживаете цель усиленными умениями, вы и союзники in your присутствии в течение # секунд(-ы) наносите #% урона в виде урона от холода за каждые # единицы свирепости у вас"]={{e="When you Freeze a target with Supported Skills, for each 2 Rage you have, you and Allies in your Presence gain 1% of Damage as Cold Damage for {0} seconds",s={0,false,false}}}
 t["Когда вы замораживаете цель усиленными умениями, вы и союзники in your присутствии в течение # секунды наносите #% урона в виде урона от холода за каждые # единицы свирепости у вас"]={{e="When you Freeze a target with Supported Skills, for each 2 Rage you have, you and Allies in your Presence gain 1% of Damage as Cold Damage for {0} second",s={0,false,false}}}
@@ -14913,8 +14911,8 @@ t["Колокол разрушается после # ударов"]={{e="Bell i
 t["Колокола бури уничтожаются после # дополнительных ударов"]={{e="Tempest Bells are destroyed after an additional {0} Hits",s={0}}}
 t["Колокола появляются в радиусе # м от вас"]={{e="{0:+d} metres to bell appearance radius",s={0}}}
 t["Колчаны поглощают на #% больше порчи"]={{e="Quivers absorb {0}% more Corruption",s={0}}}
-t["Кольца наносят на  #% меньше урона"]={{e="Ring deals {0}% less Damage",s={0}}}
 t["Кольца наносят на #% больше урона"]={{e="Ring deals {0}% more Damage",s={0}}}
+t["Кольца наносят на #% меньше урона"]={{e="Ring deals {0}% less Damage",s={0}}}
 t["Кольцевые чары наносят на #% меньше урона ударами по игрокам"]={{e="Nova Spells deal 30% less Damage with Hits against Players",s={false}}}
 t["Кольцевые чары наносят на #% меньше урона ударами по игрокам\nКольцевые чары сотворяются в указанной области вместо области вокруг вас"]={{e="Nova Spells deal 30% less Damage with Hits against Players\nNova Spells Cast at the targeted location instead of around you",s={false}}}
 t["Кольцевые чары сотворяются в указанной области вместо области вокруг вас"]={{e="Nova Spells Cast at the targeted location instead of around you",s={}}}
@@ -14974,8 +14972,8 @@ t["Кольцо с #% шансом накладывает шок"]={{e="Ring has
 t["Кольцо чар священной реликвии дарует приспешникам # регенерации здоровья в секунду"]={{e="Holy Relic's Nova Skill grants {0} Life regenerated per second to Minions",s={0}}}
 t["Кольцо чар священной реликвии дарует союзникам # регенерации здоровья в секунду"]={{e="Holy Relic's Nova Skill grants {0} Life regenerated per second to Allies",s={0}}}
 t["Комнаты храма теперь можно улучшить до # уровня"]={{e="Temple Rooms may now be upgraded to Tier 4",s={false}}}
-t["Компаньоны в вашем присутствии  имеют #% к стихийным сопротивлениям"]={{e="Companions in your Presence have {0:+d}% to all Elemental Resistances",s={0}}}
 t["Компаньоны в вашем присутствии имеют #% к сопротивлению хаосу"]={{e="Companions in your Presence have {0:+d}% to Chaos Resistance",s={0}}}
+t["Компаньоны в вашем присутствии имеют #% к стихийным сопротивлениям"]={{e="Companions in your Presence have {0:+d}% to all Elemental Resistances",s={0}}}
 t["Компаньоны в вашем присутствии наносят #% от урона в виде дополнительного урона от случайной стихии"]={{e="Companions in your Presence Gain {0}% of Damage as Extra Damage of a random Element",s={0}}}
 t["Компаньоны в вашем присутствии наносят #% от урона в виде дополнительного урона хаосом"]={{e="Companions in your Presence Gain {0}% of Damage as Extra Chaos Damage",s={0}}}
 t["Компаньоны в вашем присутствии наносят увеличенный на #% урон пока вы превращены"]={{e="Companions in your Presence deal {0}% increased Damage while you are Shapeshifted",s={0}}}
@@ -15015,9 +15013,9 @@ t["Контракты Кражи, найденные на ваших карта�
 t["Контракты Кражи, найденные на ваших картах, с на #% меньшим шансом будут вести к драгоценным целям"]={{e="Heist Contracts found in your Maps are {0}% less likely to target Precious Targets",s={0}}}
 t["Контракты Кражи, найденные на ваших картах, с на #% меньшим шансом будут вести к ценным целям"]={{e="Heist Contracts found in your Maps are {0}% less likely to target High Value Targets",s={0}}}
 t["Контракты Кражи, найденные на ваших картах, с на #% меньшим шансом будут требовать взлом, грубую силу или восприятие"]={{e="Heist Contracts found in your Maps are {0}% less likely to require Lockpicking, Brute Force or Perception",s={0}}}
-end)();(function()
 t["Контракты Кражи, найденные на ваших картах, с на #% меньшим шансом будут требовать взрывное дело, контрмагию или разминирование"]={{e="Heist Contracts found in your Maps are {0}% less likely to require Demolition, Counter-Thaumaturgy or Trap Disarmament",s={0}}}
 t["Контракты Кражи, найденные на ваших картах, с на #% меньшим шансом будут требовать навык # уровня"]={{e="Heist Contracts found in your Maps are {0}% less likely to require level 3 Jobs",s={0,false}},{e="Heist Contracts found in your Maps are {0}% less likely to require level 4 Jobs",s={0,false}},{e="Heist Contracts found in your Maps are {0}% less likely to require level 5 Jobs",s={0,false}}}
+end)();(function()
 t["Контракты Кражи, найденные на ваших картах, с на #% меньшим шансом будут требовать проворство, маскировку или инженерное дело"]={{e="Heist Contracts found in your Maps are {0}% less likely to require Agility, Deception or Engineering",s={0}}}
 t["Контратаки изнуряют врагов на # секунду при нанесении удара"]={{e="Counterattacks Debilitate Enemies for 1 second on Hit",s={false}}}
 t["Контратаки имеют #% шанс изнурить врагов на # секунду при нанесении удара"]={{e="Counterattacks have a {0}% chance to Debilitate on Hit for 1 second",s={0,false}}}
@@ -15650,7 +15648,7 @@ t["Модификаторы урона снарядами действуют н�
 t["Модификаторы характеристик применяются к Всезнанию"]={{e="Modifiers to Attributes instead apply to Omniscience",s={}}}
 t["Модификаторы шанса критического удара когтями также действуют на шанс критического удара умениями ближнего боя без оружия"]={{e="Modifiers to Claw Critical Hit Chance also apply to Unarmed Critical Hit Chance with Melee Skills",s={}}}
 t["Может атаковать как с боевым посохом в руках, пока обе ваши руки свободны"]={{e="Can Attack as though using a Quarterstaff while both of your hand slots are empty",s={}}}
-t["Может атаковать как с боевым посохом в руках, пока обе ваши руки свободны\nАтаки без оружия, которые использовали бы урон взятого в руки боевого посоха имеют:\n• Базовый физический урон без оружия заменяется на урон, основанный на уровне умения\n • На #% больше скорости атаки за каждые # уклонения на надетых доспехах\n•  #% к шансу критического удара за каждые # энергетического щита на надетых доспехах"]={{e="Can Attack as though using a Quarterstaff while both of your hand slots are empty\nUnarmed Attacks that would use an Equipped Quarterstaff's damage have:\n• Base Unarmed Physical damage replaced with damage based on their Skill Level\n• 1% more Attack Speed per 75 Item Evasion on Equipped Armour Items\n• +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items",s={false,false,false,false}}}
+t["Может атаковать как с боевым посохом в руках, пока обе ваши руки свободны\nАтаки без оружия, которые использовали бы урон взятого в руки боевого посоха имеют:\n• Базовый физический урон без оружия заменяется на урон, основанный на уровне умения\n • На #% больше скорости атаки за каждые # уклонения на надетых доспехах\n• #% к шансу критического удара за каждые # энергетического щита на надетых доспехах"]={{e="Can Attack as though using a Quarterstaff while both of your hand slots are empty\nUnarmed Attacks that would use an Equipped Quarterstaff's damage have:\n• Base Unarmed Physical damage replaced with damage based on their Skill Level\n• 1% more Attack Speed per 75 Item Evasion on Equipped Armour Items\n• +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items",s={false,false,false,false}}}
 t["Может атаковать как с одноручной булавой в руках, пока обе ваши руки свободны"]={{e="Can Attack as though using a One Handed Mace while both of your hand slots are empty",s={}}}
 t["Может атаковать как с одноручной булавой в руках, пока обе ваши руки свободны\nАтаки без оружия, которые использовали бы урон взятой в руки одноручной булавы используют урон этого предмета"]={{e="Can Attack as though using a One Handed Mace while both of your hand slots are empty\nUnarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage",s={}}}
 t["Может блокировать удары со всех сторон, пока поднят щит"]={{e="Can Block from all Directions while Shield is Raised",s={}}}
@@ -15764,7 +15762,7 @@ t["Можно установить на # ловушку меньше"]={{e="Can
 t["Молния"]={{e="Lightning",s={}}}
 t["Молния ударяет по # врагам"]={{e="Lightning strikes {0} targets",s={0}}}
 t["Молния ударяет по # врагу"]={{e="Lightning strikes {0} target",s={0}}}
-t["Моментальное восстановление при [LowLife|малом количестве здоровья]"]={{e="Instant Recovery when on Low Life",s={}}}
+t["Моментальное восстановление при малом количестве здоровья]"]={{e="Instant Recovery when on Low Life",s={}}}
 t["Монстров нельзя спровоцировать"]={{e="Monsters cannot be Taunted",s={}}}
 t["Монстров охраняет ларец: #"]={{e="Guarded by {1} Monsters",s={1}}}
 t["Монстры Бездны верны Аманаму"]={{e="Abyssal monsters are loyal to Amanamu",s={}}}
@@ -16016,9 +16014,9 @@ t["Монстры, принесенные в жертву на алтарях Р
 t["Монстры, принесенные в жертву на алтарях Ритуала в области, даруют уменьшенную на #% дань"]={{e="Monsters Sacrificed at Ritual Altars in Area grant {0}% reduced Tribute",s={0}}}
 t["Монстры, принесенные в жертву на алтарях Ритуала на ваших картах, даруют на #% больше дани"]={{e="Monsters Sacrificed at Ritual Altars in your Maps grant {0}% more Tribute",s={0}}}
 t["Монстры, принесенные в жертву на алтарях Ритуала на ваших картах, даруют на #% меньше дани"]={{e="Monsters Sacrificed at Ritual Altars in your Maps grant {0}% less Tribute",s={0}}}
-end)();(function()
 t["Монстры, принесенные в жертву на алтарях Ритуала на карте, даруют увеличенное на #% количество дани"]={{e="Monsters Sacrificed at Ritual Altars in Map grant {0}% increased Tribute",s={0}}}
 t["Монстры, принесенные в жертву на алтарях Ритуала на карте, даруют уменьшенное на #% количество дани"]={{e="Monsters Sacrificed at Ritual Altars in Map grant {0}% reduced Tribute",s={0}}}
+end)();(function()
 t["Монстры, убитые в размещенных в этом участке памяти воспоминаниях, не оставляют после себя предметы"]={{e="Monsters Slain within Memories placed on this location drop no Items",s={}}}
 t["Мор накладывает Истощение на # секунд(-ы)"]={{e="Blight inflicts Withered for {0} seconds",s={0}}}
 t["Мор получает #% увеличение области действия за каждую секунду поддержания умения вами, вплоть до максимума в #%"]={{e="Blight has {0}% increased Area of Effect per second you have been Channelling, up to a maximum of 200%",s={0,false}}}
@@ -16095,7 +16093,7 @@ t["На #% больше здоровья ледяных кристаллов, с
 t["На #% больше здоровья монстров"]={{e="{0}% more Monster Life",s={0}},{e="Monsters have {0}% more Life",s={0}}}
 t["На #% больше здоровья созданных усиленными умениями тотемов"]={{e="Totems created by Supported Skills have {0}% more Life",s={0}}}
 t["На #% больше здоровья тотема за каждый поглощенный заряд выносливости"]={{e="{0}% more Totem life per Endurance Charge Consumed",s={0}}}
-t["На #% больше здоровья у Метаморфов  на ваших картах"]={{e="Metamorphs in your Maps have {0}% more Life",s={0}}}
+t["На #% больше здоровья у Метаморфов на ваших картах"]={{e="Metamorphs in your Maps have {0}% more Life",s={0}}}
 t["На #% больше здоровья у бродячих изгнанников на ваших картах"]={{e="Rogue Exiles in your Maps have {0}% more Life",s={0}}}
 t["На #% больше количества и редкости предметов, выпадающих из боссов Вторжения"]={{e="Invasion Bosses have {0}% more Quantity and Rarity of dropped Items",s={0}}}
 t["На #% больше количества и редкости предметов, выпадающих из боссов Вторжения в следующей области"]={{e="Invasion Bosses in next Area will have {0}% more Quantity and Rarity of dropped Items",s={0}}}
@@ -16536,7 +16534,7 @@ t["На #% меньше здоровья"]={{e="{0}% less Life",s={0}}}
 t["На #% меньше здоровья ледяных кристаллов, созданных усиленными умениями"]={{e="Ice Crystals created by Supported Skills have {0}% less Life",s={0}}}
 t["На #% меньше здоровья монстров"]={{e="{0}% less Monster Life",s={0}},{e="Monsters have {0}% less Life",s={0}}}
 t["На #% меньше здоровья созданных усиленными умениями тотемов"]={{e="Totems created by Supported Skills have {0}% less Life",s={0}}}
-t["На #% меньше здоровья у Метаморфов  на ваших картах"]={{e="Metamorphs in your Maps have {0}% less Life",s={0}}}
+t["На #% меньше здоровья у Метаморфов на ваших картах"]={{e="Metamorphs in your Maps have {0}% less Life",s={0}}}
 t["На #% меньше здоровья у бродячих изгнанников на ваших картах"]={{e="Rogue Exiles in your Maps have {0}% less Life",s={0}}}
 t["На #% меньше количества и редкости предметов, выпадающих из боссов Вторжения"]={{e="Invasion Bosses have {0}% less Quantity and Rarity of dropped Items",s={0}}}
 t["На #% меньше количества и редкости предметов, выпадающих из боссов Вторжения в следующей области"]={{e="Invasion Bosses in next Area will have {0}% less Quantity and Rarity of dropped Items",s={0}}}
@@ -17017,9 +17015,9 @@ t["На ваших картах с #% шансом можно встретить
 t["На ваших картах с #% шансом можно встретить дополнительных бродячих изгнанников: #"]={{e="Your Maps have a {0}% chance to contain {1} additional Rogue Exiles",s={0,1}}}
 t["На ваших картах с #% шансом можно встретить испытание Восхождения"]={{e="Your Maps have {0:+d}% chance to contain a Trial of Ascendancy",s={0}}}
 t["На ваших картах с #% шансом можно встретить ларец"]={{e="Your Maps have {0:+d}% chance to contain a Strongbox",s={0}}}
-end)();(function()
 t["На ваших картах с #% шансом можно встретить схватку с Легионом"]={{e="Your Maps have {0:+d}% chance to contain a Legion Encounter",s={0}}}
 t["На ваших картах с #% шансом можно встретить схватку с Метаморфом"]={{e="Your Maps have {0:+d}% chance to contain a Metamorph Encounter",s={0}}}
+end)();(function()
 t["На ваших картах с #% шансом можно встретить схватку со Скверной"]={{e="Your Maps have {0:+d}% chance to contain a Blight Encounter",s={0}}}
 t["На ваших картах с #% шансом можно встретить экспедицию"]={{e="Your Maps have {0:+d}% chance to contain an Expedition Encounter",s={0}}}
 t["На ваших картах с #% шансом можно найти Священную рощу"]={{e="Your Maps have {0:+d}% chance to contain The Sacred Grove",s={0}}}
@@ -17446,7 +17444,7 @@ t["Накладывает размещенную метку на # врага к
 t["Накладывает размещенную метку на # врагов каждые пять секунд"]={{e="Applies a socketed Mark to {0} Enemies every five seconds",s={0}}}
 t["Накладывает размещенные метки на врагов в радиусе # м"]={{e="Applies socketed Marks to Enemies within {0} metre",s={0}},{e="Applies socketed Marks to Enemies within {0} metres",s={0}}}
 t["Накладывает расколотую броню при нанесении удара по целям с полностью разрушенной броней, заставляя их получать увеличенный на #% физический урон"]={{e="Inflicts Sundered Armour on hitting\nFully Armour Broken targets, causing {0}% additional\nincreased Physical damage taken",s={0}}}
-t["Накладывает расщепление брони при нанесении удара\nДлительность расщепления брони - # секунд(-ы) или до удаления  полностью разрушенной брони"]={{e="Applies Riven Armour on Hit\nRiven Armour has {0} second duration, or until Fully\nBroken Armour is removed",s={0}}}
+t["Накладывает расщепление брони при нанесении удара\nДлительность расщепления брони - # секунд(-ы) или до удаления полностью разрушенной брони"]={{e="Applies Riven Armour on Hit\nRiven Armour has {0} second duration, or until Fully\nBroken Armour is removed",s={0}}}
 t["Накладывает связанные проклятия порчи при нанесении удара"]={{e="Applies linked Hex Curses on Hit",s={}}}
 t["Накладывает сильное оглушение на врагов с полным здоровьем"]={{e="Heavy Stuns Enemies that are on Full Life",s={}}}
 t["Накладывает случайное проклятие на вас, когда ваши тотемы умирают, игнорируя предел проклятий"]={{e="Inflicts a random Curse on you when your Totems die, ignoring Curse limit",s={}}}
@@ -17529,7 +17527,7 @@ t["Наносит #% от урона в виде дополнительного 
 t["Наносит #% от урона в виде доролнительного урона от случайной стихии будучи превращенным"]={{e="Gain {0}% of Damage as Extra Damage of a random Element while Shapeshifted",s={0}}}
 t["Наносит #% от урона в виде урона от молнии в течение # секунд(-ы) при убийстве врага под действием шока усиленными умениями"]={{e="Gain {0}% of Damage as Lightning Damage for {1} seconds on killing a Shocked enemy with Supported Skills",s={0,1}}}
 t["Наносит #% от урона в виде урона от огня за #% шанса блока"]={{e="Gain {0}% of damage as Fire damage per 1% Chance to Block",s={0,false}},{e="Gain {0}% of damage as Fire damage per 2% Chance to Block",s={0,false}}}
-t["Наносит #% от урона в виде урона от соответствующей стихии при прохождении через  стихийный наземный эффект или сферу"]={{e="Gains {0}% of damage as damage of the corresponding\nType when passing over an Elemental Ground Effect or Orb",s={0}}}
+t["Наносит #% от урона в виде урона от соответствующей стихии при прохождении через стихийный наземный эффект или сферу"]={{e="Gains {0}% of damage as damage of the corresponding\nType when passing over an Elemental Ground Effect or Orb",s={0}}}
 t["Наносит #% от урона в виде урона от холода"]={{e="Gains {0}% of damage as Cold damage",s={0}}}
 t["Наносит #% от урона в виде урона от холода в течение # секунд(-ы) при заморозке врага усиленными умениями"]={{e="Gain {0}% of Damage as Cold Damage for {1} seconds on Freezing an enemy with Supported Skills",s={0,1}}}
 t["Наносит #% от урона в виде физического урона"]={{e="Gains {0}% of damage as Physical damage",s={0}}}
@@ -18018,9 +18016,9 @@ t["Некоторые монстры, охраняющие алтари - ред
 t["Некритические удары наносят на #% больше урона"]={{e="Non-Critical Hits deal {0}% more Damage",s={0}}}
 t["Некритические удары наносят на #% меньше урона"]={{e="Non-Critical Hits deal {0}% less Damage",s={0}}}
 t["Некритические удары не наносят урона"]={{e="Non-Critical Hits deal no Damage",s={}}}
-end)();(function()
 t["Некритические удары пробивают #% вражеского сопротивления стихиям"]={{e="Non-Critical Hits Penetrate {0}% of Enemy Elemental Resistances",s={0}}}
 t["Некротические катализаторы"]={{e="Necrotic Catalysts",s={}}}
+end)();(function()
 t["Некротические следы"]={{e="Necrotic Footprints",s={}}}
 t["Нельзя блокировать"]={{e="Cannot Block",s={}}}
 t["Нельзя восстановить энергетический щит выше брони"]={{e="Cannot Recover Energy Shield to above Armour",s={}}}
@@ -18429,7 +18427,6 @@ t["Остаточные волны от улучшенных атак нанос
 t["Остаточный клинок остается в земле через каждых волн: #"]={{e="Every {0} Volleys leave a Lingering Blade in the ground",s={0}}}
 t["Остаточный урон от поджога в секунду@#"]={{e="Lingering Ignite damage per second@{0}",s={0}}}
 t["Осушающая"]={{e="Sapping",s={}}}
-t["От #  до # базового физического урона от чар за #% качества щита"]={{e="{0} to {1} Base Spell Physical Damage per 1% Shield Quality",s={0,1,false}}}
 t["От # до # базового урона от молнии"]={{e="{0} to {1} base Lightning damage",s={0,1}},{e="{0} to {1} base Lightning Damage",s={0,1}}}
 t["От # до # базового урона от огня"]={{e="{0} to {1} base Fire Damage",s={0,1}}}
 t["От # до # базового урона от огня левой рукой"]={{e="{0} to {1} Base Off Hand Fire Damage",s={0,1}}}
@@ -18438,6 +18435,7 @@ t["От # до # базового урона от холода левой рук
 t["От # до # базового урона хаосом"]={{e="{0} to {1} base Chaos Damage",s={0,1}}}
 t["От # до # базового физического урона"]={{e="{0} to {1} base Physical Damage",s={0,1}},{e="{0} to {1} Base Physical Damage",s={0,1}}}
 t["От # до # базового физического урона левой рукой"]={{e="{0} to {1} Base Off Hand Physical Damage",s={0,1}}}
+t["От # до # базового физического урона от чар за #% качества щита"]={{e="{0} to {1} Base Spell Physical Damage per 1% Shield Quality",s={0,1,false}}}
 t["От # до # дополнительного урона от огня по горящим врагам"]={{e="{0} to {1} added Fire Damage against Burning Enemies",s={0,1}}}
 t["От # до # дополнительного физического урона за каждые # брони или уклонения на щите"]={{e="{0} to {1} Added Physical damage per 15 Armour or Evasion Rating on Shield",s={0,1,false}}}
 t["От # до # урона от молнии за заряд энергии"]={{e="{0} to {1} Lightning Damage per Power Charge",s={0,1}}}
@@ -18509,7 +18507,7 @@ t["Отравление от усиленных умений также доба
 t["Отравление растения заставляет его наносить дополнительный постепенный урон хаосом, равный #% постепенного урона от отравления"]={{e="Poisoning the plant causes it to deal additional Chaos Damage per second equal to {0}% of Poison Damage per second",s={0}}}
 t["Отравления с #% шансом может иметь на #% сильнее эффект"]={{e="{0}% chance for Poisons to have 100% more Effect",s={0,false}}}
 t["Отравленные враги, убиваемые вашими ударами, разбиваются"]={{e="Poisoned Enemies you Kill with Hits Shatter",s={}}}
-t["Отравляет врагов как при нанесении урона хаосом в размере#% от максимума здоровья трупа"]={{e="Poisons enemies as though dealing Chaos damage equal to {0}% of Corpse's maximum Life",s={0}}}
+t["Отравляет врагов как при нанесении урона хаосом в размере #% от максимума здоровья трупа"]={{e="Poisons enemies as though dealing Chaos damage equal to {0}% of Corpse's maximum Life",s={0}}}
 t["Отравляет врагов при нанесении удара"]={{e="Poisons Enemies on Hit",s={}}}
 t["Отравляет при критическом ударе"]={{e="Cause Poison on Critical Hit",s={}}}
 t["Отравляет при нанесении удара"]={{e="Poison on Hit",s={}}}
@@ -18577,7 +18575,7 @@ t["Отсутствуют требования к характеристикам
 t["Отталкивает врагов если вы наносите критический удар от урона снарядами"]={{e="Knock Back Enemies if you get a Critical Hit with Projectile Damage",s={}}}
 t["Отчаяние в виде ауры не удерживает ресурсы"]={{e="Despair has no Reservation if Cast as an Aura",s={}}}
 t["Отчаяние может влиять на врагов со свойством Заговорённый"]={{e="Despair can affect Hexproof Enemies",s={}}}
-t["Охлаждает врагов в вашем присутствии как при нанесении от # до# урона от холода"]={{e="Chills enemies in your Presence as though dealing {0} to {1} Cold damage",s={0,1}}}
+t["Охлаждает врагов в вашем присутствии как при нанесении от # до # урона от холода"]={{e="Chills enemies in your Presence as though dealing {0} to {1} Cold damage",s={0,1}}}
 t["Охлаждает врагов в радиусе # м"]={{e="Chills enemies within {0} metre radius",s={0}}}
 t["Охлаждает врагов как если бы по ним нанесли на #% больше урона"]={{e="Chills Enemies as though dealing {0}% more damage",s={0}}}
 t["Охлаждает врагов как если бы по ним нанесли на #% меньше урона"]={{e="Chills Enemies as though dealing {0}% less damage",s={0}}}
@@ -18708,7 +18706,7 @@ t["Первый раскопанный рунический монстр на к
 t["Первый удар имеет на #% больше области действия"]={{e="First Impact has {0}% more Area of Effect",s={0}}}
 t["Первый удар имеет на #% меньше области действия"]={{e="First Impact has {0}% less Area of Effect",s={0}}}
 t["Первый удар наносит на #% больше урона от удара"]={{e="First Impact deals {0}% more Damage with Hits",s={0}}}
-t["Первый удар наносит на #% меньше урона от удара"]={{e="First Impact deals {0}% less  Damage with Hits",s={0}}}
+t["Первый удар наносит на #% меньше урона от удара"]={{e="First Impact deals {0}% less Damage with Hits",s={0}}}
 t["Перебрасывание наград на алтарях Ритуала с #% шансом может оказаться бесплатным"]={{e="Rerolling Favours at Ritual Altars has {0}% chance to be a Free Reroll",s={0}}}
 t["Перегруженные клейма активируются на #% быстрее, #% каждые # секунды"]={{e="Overcharged Brands Activate {0}% faster, +{0}% every 0.5 seconds",s={0,0,false}}}
 t["Перед срабатыванием требует расхода #% стоимости маны"]={{e="{1:+d}% of Mana Cost required to be Spent before Triggering",s={1}}}
@@ -19019,9 +19017,9 @@ t["Поднятые зомби имеют эффект Воплощение ог
 t["Поднятые зомби покрывают врагов пеплом при нанесении удара"]={{e="Raised Zombies Cover Enemies in Ash on Hit",s={}}}
 t["Поднятые зомби получают #% от их максимума здоровья в секунду в виде урона от огня"]={{e="Raised Zombies take {0}% of their Maximum Life per second as Fire Damage",s={0}}}
 t["Подожженная земля поджигает врагов как при нанесении урона от взрыва"]={{e="Ignited Ground Ignites enemies as though dealing the explosion's damage",s={}}}
-end)();(function()
 t["Подожженные вами враги имеют #% к сопротивлению огню"]={{e="Enemies Ignited by you have {0:+d}% to Fire Resistance",s={0}}}
 t["Подожженные вами враги навсегда получают увеличенный на #% урон от огня за каждую секунду пока они находились под действием вашего поджога, вплоть до максимума в #%"]={{e="Enemies Ignited by you permanently take {0}% increased Fire Damage for each second they have ever been Ignited by you, up to a maximum of 10%",s={0,false}}}
+end)();(function()
 t["Подожженные враги горят на #% медленнее"]={{e="Ignited Enemies Burn {0}% slower",s={0}}}
 t["Подожженные или охлажденные вами враги имеют #% к стихийным сопротивлениям"]={{e="Enemies Ignited or Chilled by you have {:+d}% to Elemental Resistances",s={0}}}
 t["Подожженные усиленными умениями враги взрываются при смерти"]={{e="Enemies Ignited by Supported Skills explode on death",s={}}}
@@ -19220,8 +19218,8 @@ t["Получаемый урон от ударов берется сначала
 t["Получаемый урон от холода лечит вас"]={{e="Taking Cold Damage instead heals you",s={}}}
 t["Получаемый урон сначала удерживается из тьмы, прежде чем будет взят из здоровья или энергетического щита"]={{e="Damage taken is Reserved from Darkness before being taken from Life or Energy Shield",s={}}}
 t["Получаемый урон хаосом не вызывает двойную потерю энергетического щита"]={{e="Chaos Damage taken does not cause double loss of Energy Shield",s={}}}
-t["Получаемый урон хаосом не вызывает двойную потерю энергетического щита  не при малом количестве здоровья"]={{e="Chaos Damage taken does not cause double loss of Energy Shield while not on Low Life",s={}}}
 t["Получаемый урон хаосом не вызывает двойную потерю энергетического щита во время действия эффекта"]={{e="Chaos Damage taken does not cause double loss of Energy Shield during effect",s={}}}
+t["Получаемый урон хаосом не вызывает двойную потерю энергетического щита не при малом количестве здоровья"]={{e="Chaos Damage taken does not cause double loss of Energy Shield while not on Low Life",s={}}}
 t["Получаемый урон хаосом не вызывает двойную потерю энергетического щита у приспешников"]={{e="Chaos Damage taken does not cause double loss of Minions' Energy Shield",s={}}}
 t["Получаемый физический урон обходит энергетический щит"]={{e="Physical Damage taken bypasses Energy Shield",s={}}}
 t["Получает # душ для умений ваал при Буйстве"]={{e="Gain {0} Souls for Vaal Skills on Rampage",s={0}}}
@@ -19260,11 +19258,11 @@ t["Получает # энергии за каждый уровень угроз
 t["Получает # энергии за каждый уровень угрозы врагов, по которым вы наносите критический умениями\nКоличество полученной энергии зависит от процентного соотношения наносимого критическим ударом урона к порогу состояния врага"]={{e="Gains {0} Energy per Power of enemies you\nCritically Hit with Skills, modified by the percentage of the enemy's Ailment Threshold the Critical Hit will deal",s={0}}}
 t["Получает # энергии за каждый уровень угрозы врагов, по которым вы наносите удар атаками в ближнем бою. Количество полученной энергии зависит от процентного соотношения наносимого ударом урона к порогу состояния врага."]={{e="Gains {0} Energy per Power of enemies you Hit with Melee Attacks, modified by the percentage of the enemy's Ailment Threshold the Hit will deal",s={0}}}
 t["Получает # энергии за каждый уровень угрозы монстров, когда вы накладываете сильное оглушение на врага при нанесении удара в ближнем бою"]={{e="Gains {0} Energy per enemy Power when you Heavy Stun an enemy with a Melee Hit",s={0}}}
-t["Получает # энергии за уровень угрозы врага, когда вы Stun|оглушаете] врага ударом в ближнем бою"]={{e="Gains {0} Energy per enemy Power when you Stun an enemy with a Melee Hit",s={0}}}
+t["Получает # энергии за уровень угрозы врага, когда вы оглушаете врага ударом в ближнем бою"]={{e="Gains {0} Energy per enemy Power when you Stun an enemy with a Melee Hit",s={0}}}
 t["Получает # энергии когда вы блокируете удар"]={{e="Gains {0} Energy when you Block",s={0}}}
 t["Получает # энергии когда вы получаете урон от удара"]={{e="Gains {0} Energy when you take Damage from a Hit",s={0}}}
 t["Получает # энергии когда вы убиваете врага ударом в ближнем бою"]={{e="Gains {0} Energy when you kill an enemy with a Melee Hit",s={0}}}
-t["Получает # энергии при [Stun|Stunned|вашем оглушении]"]={{e="Gains {0} Energy when you are Stunned",s={0}}}
+t["Получает # энергии при вашем оглушении"]={{e="Gains {0} Energy when you are Stunned",s={0}}}
 t["Получает #% базового шанса блока от щита в руках вместо значения на щите"]={{e="Gain {0}% Base Chance to Block from Equipped Shield instead of the Shield's value",s={0}}}
 t["Получает #% от адского пламени в виде урона от огня, когда Адское пламя достигает своего максимума"]={{e="Take {0}% of Infernal Flame as Fire Damage when Infernal Flame reaches maximum",s={0}}}
 t["Получает #% от расходуемой вашими умениями маны в виде физического урона"]={{e="Take {0}% of Mana Costs you pay for Skills as Physical Damage",s={0}}}
@@ -19283,7 +19281,7 @@ t["Получает Совиные перья на #% быстрее"]={{e="Gain
 t["Получает Совиные перья на #% медленнее"]={{e="Gain Owl Feathers {0}% slower",s={0}}}
 t["Получает дополнительно # обороны за каждые # силы, когда вы сильно оглушаете врага"]={{e="Gain an additional {0} Guard per ten Strength if Heavily Stunning",s={0,false}}}
 t["Получает дополнительную стадию при нанесении удара по редкому или уникальному врагу"]={{e="Gains an additional Stage when Hitting a Rare or Unique Enemy",s={}}}
-t["Получает дополнительный максимум здоровья в размере #% от  энергетического щита на надетом нательном доспехе"]={{e="Gain additional maximum Life equal to {0}% of the Item Energy Shield on Equipped Body Armour",s={0}}}
+t["Получает дополнительный максимум здоровья в размере #% от энергетического щита на надетом нательном доспехе"]={{e="Gain additional maximum Life equal to {0}% of the Item Energy Shield on Equipped Body Armour",s={0}}}
 t["Получает дополнительный порог оглушения в размере #% от брони на надетых доспехах"]={{e="Gain additional Stun Threshold equal to {0}% of Item Armour on Equipped Armour Items",s={0}}}
 t["Получает заряд выносливости при убийстве левой рукой"]={{e="Gain an Endurance Charge on Kill with Off Hand",s={}}}
 t["Получает заряд выносливости, если враг вызвал срабатывание вашей ловушки"]={{e="Gain a Endurance Charge when your Trap is triggered by an Enemy",s={}}}
@@ -19391,12 +19389,12 @@ t["Порог стихийных состояний увеличивается �
 t["Порождает новый рой каждую секунду"]={{e="Spawn a new Swarm once every second",s={}}}
 t["Порождает новый рой каждые # секунд(-ы)"]={{e="Spawn a new Swarm once every {0} seconds",s={0}}}
 t["Порождает сгустка при убийстве врага"]={{e="Spawn a Remnant on killing an enemy",s={}}}
-t["Порождает сгусток  при нанесении удара по истекающим кровью врагам, но не чаще одного раза в # секунд(-ы)"]={{e="Spawn a Remnant on Hitting a Bleeding enemy, no more than once every {0} seconds",s={0}}}
-t["Порождает сгусток  при нанесении удара по истекающим кровью врагам, но не чаще одного раза в секунду"]={{e="Spawn a Remnant on Hitting a Bleeding enemy, no more than once per second",s={}}}
 t["Порождает сгусток при нанесении критического удара по пораженному шоком врагу, но не чаще одного раза в # секунд(-ы)"]={{e="Spawn a Remnant on Critically Hitting a target, no more than once every {0} seconds",s={0}}}
 t["Порождает сгусток при нанесении критического удара по пораженному шоком врагу, но не чаще одного раза в секунду"]={{e="Spawn a Remnant on Critically Hitting a target, no more than once per second",s={}}}
 t["Порождает сгусток при нанесении критического удара по цели под действием стихийного состояния, но не чаще одного раза в секунду"]={{e="Spawn a Remnant on Critically Hitting target affected by an Elemental Ailment, no more than once per second",s={}}}
 t["Порождает сгусток при нанесении критического удара по цели под действием стихийного состояния, но не чаще одного раза каждые # секунд(-ы)"]={{e="Spawn a Remnant on Critically Hitting a target affected by an Elemental Ailment, no more than once every {0} seconds",s={0}}}
+t["Порождает сгусток при нанесении удара по истекающим кровью врагам, но не чаще одного раза в # секунд(-ы)"]={{e="Spawn a Remnant on Hitting a Bleeding enemy, no more than once every {0} seconds",s={0}}}
+t["Порождает сгусток при нанесении удара по истекающим кровью врагам, но не чаще одного раза в секунду"]={{e="Spawn a Remnant on Hitting a Bleeding enemy, no more than once per second",s={}}}
 t["Порождает сгусток при нанесении удара по цели, но не чаще одного раза в секунду"]={{e="Spawn a Remnant on Hitting a target, no more than once per second",s={}}}
 t["Порождает сгусток при нанесении удара по цели, но не чаще одного раза каждые # секунд(-ы)"]={{e="Spawn a Remnant on Hitting a target, no more than once every {0} seconds",s={0}}}
 t["Порождает сгусток при оглушении врага, но не чаще одного раза в # секунд(-ы)"]={{e="Spawn a Remnant on Stunning an Enemy, no more than once every {1} seconds",s={1}}}
@@ -19480,6 +19478,7 @@ t["Порожденные предметы с #% шансом будут име�
 t["Порожденные предметы с #% шансом будут иметь свойство ''Подпитываемый''"]={{e="Birthed Items have {0}% chance to be crafted with ''Energising''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''Тул''"]={{e="Birthed Items have {0}% chance to be crafted with ''Tul's''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''Утомляющий''"]={{e="Birthed Items have {0}% chance to be crafted with ''Burdensome''",s={0}}}
+t["Порожденные предметы с #% шансом будут иметь свойство ''Уул-Нетола''"]={{e="Birthed Items have {0}% chance to be crafted with ''Uul-Netol's''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''Царапающий''"]={{e="Birthed Items have an {0}% chance to be crafted with ''Scratching''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''бесконечности''"]={{e="Birthed Items have {0}% chance to have a ''of Unending''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''бодрости''"]={{e="Birthed Items have an {0}% chance to be crafted with ''of Invigoration''",s={0}}}
@@ -19496,7 +19495,6 @@ t["Порожденные предметы с #% шансом будут име�
 t["Порожденные предметы с #% шансом будут иметь свойство ''слаженности''"]={{e="Birthed Items have {0}% chance to be crafted with ''of Coherence''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''сплетения''"]={{e="Birthed Items have {0}% chance to be crafted with ''of Binding''",s={0}}}
 t["Порожденные предметы с #% шансом будут иметь свойство ''усилия''"]={{e="Birthed Items have {0}% chance to be crafted with ''of Exertion''",s={0}}}
-t["Порожденные предметы с #% шансом будут иметь свойство [GenesisTreeAmuletAnaemiaOnHitCrafted||''Уул-Нетола'']"]={{e="Birthed Items have {0}% chance to be crafted with ''Uul-Netol's''",s={0}}}
 t["Порожденные предметы с #% шансом будут обладать ремесленным свойством"]={{e="{0}% chance for Birthed Items to have a Crafted Modifier",s={0}}}
 t["Порожденные предметы с #% шансом будут созданы со свойством ''ожидания''"]={{e="Birthed Items have an {0}% chance to be crafted with ''of Expectation''",s={0}}}
 t["Порожденные предметы с #% шансом будут созданы со свойством ''усиления''"]={{e="Birthed Items have an {0}% chance to be crafted with ''of Amplification''",s={0}}}
@@ -19548,7 +19546,7 @@ t["После убийства синтезированные редкие мо�
 t["Последний порыв имеет #% увеличение области действия"]={{e="Final Flurry has {0}% increased Area of Effect",s={0}}}
 t["Последний порыв имеет #% уменьшение области действия"]={{e="Final Flurry has {0}% reduced Area of Effect",s={0}}}
 t["Последний удар наносит на #% больше урона от удара"]={{e="Final Impact deals {0}% more Damage with Hits",s={0}}}
-t["Последний удар наносит на #% меньшеурона от удара"]={{e="Final Impact deals {0}% less  Damage with Hits",s={0}}}
+t["Последний удар наносит на #% меньшеурона от удара"]={{e="Final Impact deals {0}% less Damage with Hits",s={0}}}
 t["Последний удар происходит через # секунд(-ы)"]={{e="Final strike occurs after {0} seconds",s={0}}}
 t["Последний удар происходит через # секунду"]={{e="Final strike occurs after {0} second",s={0}}}
 t["Последняя волна всегда поджигает"]={{e="Final wave always Ignites",s={}}}
@@ -19853,7 +19851,7 @@ t["При получении удара отражает физический у
 t["При получении удара охлаждает врага на # секунд(-ы), снижая скорость его действий на #%"]={{e="Chill Enemy for {0:d} seconds when Hit, reducing their Action Speed by 30%",s={0,false}},{e="Chill Enemy for {0} seconds when Hit, reducing their Action Speed by 30%",s={0,false}}}
 t["При получении удара охлаждает врага на # секунду, снижая скорость его действий на #%"]={{e="Chill Enemy for {0:d} second when Hit, reducing their Action Speed by 30%",s={0,false}}}
 t["При получении удара покрывает врагов пеплом"]={{e="Cover Enemies in Ash when they Hit you",s={}}}
-t["При получении удара предотвращает потерю #% здоровья, это здоровье  теряется в течение # секунд"]={{e="{0}% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",s={0,false}}}
+t["При получении удара предотвращает потерю #% здоровья, это здоровье теряется в течение # секунд"]={{e="{0}% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",s={0,false}}}
 t["При получении удара теряет Призрачный покров"]={{e="When Hit, lose a Ghost Shroud ",s={}}}
 t["При получении удара теряет Призрачный покров\nРегенерирует энергетический щит в размере #% от вашего уклонения в секунду, если недавно вы теряли Призрачный покров"]={{e="When Hit, lose a Ghost Shroud \nRegenerate Energy Shield equal to {0}% of your Evasion Rating per second if you have lost a Ghost Shroud Recently",s={0}}}
 t["При получении урона от ударов предотвращает #% потери здоровья, затем #% предотвращенной потери здоровья теряется за # секунды"]={{e="When taking damage from Hits, 20% of Life Loss is prevented, then 150% of Life Loss prevented this way is Lost over 4 seconds",s={false,false,false}}}
@@ -20020,9 +20018,9 @@ t["Призрачный бросок наносит на #% увеличенны
 t["Призрачный лучник выпускает дополнительных снарядов усиленными умениями: #"]={{e="Mirage Archer fires {0} additional Projectiles with Supported Skills",s={0}}}
 t["Призрачный лучник выпускает дополнительных снарядов: #"]={{e="Mirage Archer fires {0} additional Projectiles",s={0}}}
 t["Призрачный лучник использует усиленное умение, при этом скорость его атаки на #% больше"]={{e="Mirage Archer uses Supported Skill with {0}% more Attack Speed",s={0}},{e="Mirage Archer uses this Skill with {0}% more Attack Speed",s={0}}}
-end)();(function()
 t["Призрачный лучник использует усиленное умение, при этом скорость его атаки на #% меньше"]={{e="Mirage Archer uses Supported Skill with {0}% less Attack Speed",s={0}},{e="Mirage Archer uses this Skill with {0}% less Attack Speed",s={0}}}
 t["Призрачный лучник наносит на #% больше урона от усиленных умений"]={{e="Mirage Archer deals {0}% more Damage with Supported Skills",s={0}}}
+end)();(function()
 t["Призрачный лучник наносит на #% меньше урона от усиленных умений"]={{e="Mirage Archer deals {0}% less Damage with Supported Skills",s={0}}}
 t["Призрачный лучник существуют # секунд(-ы)"]={{e="Mirage Archer lasts {0} seconds",s={0}}}
 t["Призрачный рыбак всегда появляется позади вас"]={{e="The Ghastly Fisherman always appears behind you",s={}}}
@@ -20117,8 +20115,6 @@ t["Приспешники имеют # к меткости, если разме�
 t["Приспешники имеют # к минимуму зарядов энергии"]={{e="Minions have +{0} to Minimum Power Charges",s={0}}}
 t["Приспешники имеют # максимума здоровья"]={{e="Minions have {0} maximum Life",s={0}}}
 t["Приспешники имеют # от базового максимума здоровья"]={{e="Minions have {0} base maximum Life",s={0}}}
-t["Приспешники имеют #%  повышение скорости перезарядки"]={{e="Minions have {0}% increased Cooldown Recovery Rate",s={0}}}
-t["Приспешники имеют #%  снижение скорости перезарядки"]={{e="Minions have {0}% reduced Cooldown Recovery Rate",s={0}}}
 t["Приспешники имеют #% дополнительного уменьшения получаемого физического урона"]={{e="Minions have {0}% additional Physical Damage Reduction",s={0}}}
 t["Приспешники имеют #% замедление начала перезарядки энергетического щита"]={{e="Minions have {0}% slower start of Energy Shield Recharge",s={0}}}
 t["Приспешники имеют #% к бонусу критического урона за каждый Великий образ"]={{e="Minions have {0:+d}% to Critical Damage Bonus per Grand Spectrum",s={0}}}
@@ -20142,6 +20138,7 @@ t["Приспешники имеют #% повышение скорости ат
 t["Приспешники имеют #% повышение скорости восстановления здоровья"]={{e="Minions have {0}% increased Life Recovery rate",s={0}}}
 t["Приспешники имеют #% повышение скорости передвижения"]={{e="Minions have {0}% increased Movement Speed",s={0}},{e="instead grant: Minions have {0}% increased Movement Speed",s={0}}}
 t["Приспешники имеют #% повышение скорости передвижения за каждый действующий на вас Вестник"]={{e="Minions have {0}% increased Movement Speed for each Herald affecting you",s={0}}}
+t["Приспешники имеют #% повышение скорости перезарядки"]={{e="Minions have {0}% increased Cooldown Recovery Rate",s={0}}}
 t["Приспешники имеют #% повышение скорости перезарядки умений за каждые # даров"]={{e="Minions have {0}% increased Cooldown Recovery Rate per 10 Tribute",s={0,false}}}
 t["Приспешники имеют #% повышение скорости перезарядки умений приказов"]={{e="Minions have {0}% increased Cooldown Recovery Rate for Command Skills",s={0}}}
 t["Приспешники имеют #% повышение скорости снарядов"]={{e="Minions have {0}% increased Projectile Speed",s={0}}}
@@ -20157,6 +20154,7 @@ t["Приспешники имеют #% снижение скорости ата
 t["Приспешники имеют #% снижение скорости восстановления здоровья"]={{e="Minions have {0}% reduced Life Recovery rate",s={0}}}
 t["Приспешники имеют #% снижение скорости передвижения"]={{e="Minions have {0}% reduced Movement Speed",s={0}},{e="instead grant: Minions have {0}% reduced Movement Speed",s={0}}}
 t["Приспешники имеют #% снижение скорости передвижения за каждый действующий на вас Вестник"]={{e="Minions have {0}% reduced Movement Speed for each Herald affecting you",s={0}}}
+t["Приспешники имеют #% снижение скорости перезарядки"]={{e="Minions have {0}% reduced Cooldown Recovery Rate",s={0}}}
 t["Приспешники имеют #% снижение скорости перезарядки умений за каждые # даров"]={{e="Minions have {0}% reduced Cooldown Recovery Rate per 10 Tribute",s={0,false}}}
 t["Приспешники имеют #% снижение скорости перезарядки умений приказов"]={{e="Minions have {0}% reduced Cooldown Recovery Rate for Command Skills",s={0}}}
 t["Приспешники имеют #% снижение скорости снарядов"]={{e="Minions have {0}% reduced Projectile Speed",s={0}}}
@@ -20535,8 +20533,8 @@ t["Прошедшие через насыщенную стену снаряды 
 t["Проявление Танцующего Дервиша погибает по окончании действия Буйства"]={{e="Manifested Dancing Dervishes die when Rampage ends",s={}}}
 t["Проявление Танцующего Дервиша также оживляет # дополнительных копии(-й) Танцующего Дервиша"]={{e="Manifest Dancing Dervish also manifests {0} copies of Dancing Dervish",s={0}}}
 t["Проявление Танцующего Дервиша также оживляет дополнительную копию Танцующего Дервиша"]={{e="Manifest Dancing Dervish also manifests a copy of Dancing Dervish",s={}}}
-t["Пульс дарует дополнительную оборону в размере #% от потраченного пунического барьера"]={{e="Pulse grants Guard equal to an additional {0}% of Runic Ward spent",s={0}}}
-t["Пульс расходует #% от вашего рунического барьера и дарует союзникам\nоборону в размере #% от потраченного пунического барьера"]={{e="Pulse grants Guard equal to an additional {0}% of Runic Ward spent",s={false,0}}}
+t["Пульс дарует дополнительную оборону в размере #% от потраченного рунического барьера"]={{e="Pulse grants Guard equal to an additional {0}% of Runic Ward spent",s={0}}}
+t["Пульс расходует #% от вашего рунического барьера и дарует союзникам\nоборону в размере #% от потраченного рунического барьера"]={{e="Pulse grants Guard equal to an additional {0}% of Runic Ward spent",s={false,0}}}
 t["Пульсирует # раз(-а) перед последним ударом"]={{e="Pulses {0} time before final strike",s={0}},{e="Pulses {0} times before final strike",s={0}}}
 t["Пульсирует каждую # секунду"]={{e="Pulses every {0} second",s={0}}}
 t["Пульсирует каждые # секунд(-ы)"]={{e="Pulses every {0} seconds",s={0}}}
@@ -20755,7 +20753,7 @@ t["Размещенные камни выпускают снаряды коль�
 t["Размещенные камни имеют #% увеличение эффективности удержания ресурсов"]={{e="Socketed Gems have {0}% increased Reservation Efficiency",s={0}}}
 t["Размещенные камни имеют #% уменьшение эффективности удержания ресурсов"]={{e="Socketed Gems have {0}% reduced Reservation Efficiency",s={0}}}
 t["Размещенные камни имеют эффект Секреты страдания"]={{e="Socketed Gems have Secrets of Suffering",s={}}}
-t["Размещенные камни наносят на #% больше урона при [LowLife|малом количестве здоровья]"]={{e="Socketed Gems deal {0}% more Damage while on Low Life",s={0}}}
+t["Размещенные камни наносят на #% больше урона при малом количестве здоровья]"]={{e="Socketed Gems deal {0}% more Damage while on Low Life",s={0}}}
 t["Размещенные камни не удерживают ресурсы"]={{e="Socketed Gems have no Reservation",s={}}}
 t["Размещенные камни не удерживают ресурсы\nВаши умения благословения отключены"]={{e="Socketed Gems have no Reservation\nYour Blessing Skills are Disabled",s={}}}
 t["Размещенные камни поддержки могут также усиливать умения в вашей правой руке"]={{e="Socketed Support Gems can also Support Skills from your Main Hand",s={}}}
@@ -21007,7 +21005,7 @@ t["Размещённые камни усилены пробуждённым С�
 t["Размещённые камни усилены пробуждённым Уроном молнией # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Added Lightning Damage",s={0}}}
 t["Размещённые камни усилены пробуждённым Уроном огнём # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Added Fire Damage",s={0}}}
 t["Размещённые камни усилены пробуждённым Уроном от горения # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Burning Damage",s={0}}}
-t["Размещённые камни усилены пробуждённым Уроном от стихий [Attack|Attacks|атаками] # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Elemental Damage With Attacks",s={0}}}
+t["Размещённые камни усилены пробуждённым Уроном от стихий атаками # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Elemental Damage With Attacks",s={0}}}
 t["Размещённые камни усилены пробуждённым Уроном приспешников # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Minion Damage",s={0}}}
 t["Размещённые камни усилены пробуждённым Уроном хаосом # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Added Chaos Damage",s={0}}}
 t["Размещённые камни усилены пробуждённым Уроном холодом # уровня"]={{e="Socketed Gems are Supported by Level {0} Awakened Added Cold Damage",s={0}}}
@@ -21021,9 +21019,9 @@ t["Размещённые камни усилены пробуждёнными �
 t["Размещённые камни устанавливают максимальное количество тотемов в ряд"]={{e="Socketed Skills Summon your maximum number of Totems in formation",s={}}}
 t["Размещённые срабатывающие умения наносят двойной урон"]={{e="Socketed Triggered Skills deal Double Damage",s={}}}
 t["Размещённые умения големов имеют #% повышение скорости атаки и сотворения чар"]={{e="Socketed Golem Skills have {0}% increased Attack and Cast Speed",s={0}}}
-end)();(function()
 t["Размещённые умения наносят на #% больше урона от атак"]={{e="Socketed Skills deal {0}% more Attack Damage",s={0}}}
 t["Размещённые умения наносят на #% больше урона от чар"]={{e="Socketed Skills deal {0}% more Spell Damage",s={0}}}
+end)();(function()
 t["Размещённые умения наносят на #% меньше урона от атак"]={{e="Socketed Skills deal {0}% less Attack Damage",s={0}}}
 t["Размещённые умения наносят на #% меньше урона от чар"]={{e="Socketed Skills deal {0}% less Spell Damage",s={0}}}
 t["Разнообразие предметов, содержащихся в # сундуках Скверны на ваших картах, удачливо"]={{e="Varieties of Items contained in {0} Blight Chests in your Maps are Lucky",s={0}}}
@@ -21415,7 +21413,6 @@ t["Свирепый вихрь наносит удары на #% реже"]={{e=
 t["Свирепый вихрь наносит удары на #% чаще"]={{e="Ragestorm Hits {0}% more Frequently",s={0}}}
 t["Свирепый вихрь поглощает #% свирепости"]={{e="Rage Vortex Sacrifices {0:+d}% of Rage",s={0}}}
 t["Свистящие катализаторы"]={{e="Sibilant Catalysts",s={}}}
-t["Свойства  сопротивления огню также даруют сопротивление холоду и молнии в размере #% от их значения"]={{e="Modifiers to Fire Resistance also grant Cold and Lightning Resistance at {}% of their value",s={0}}}
 t["Свойства брони на порожденных предметах будут минимум # уровня"]={{e="Armour Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства брони, уклонения и энергетического щита на порожденных предметах будут минимум # уровня"]={{e="Armour, Evasion and Energy Shield Modifiers on Birthed Items\nhave Minimum Modifier Level {0}",s={0}}}
 t["Свойства длительности поджога на вас применяются ко всем стихийным состояниям"]={{e="Modifiers to Ignite Duration on you apply to all Elemental Ailments",s={}}}
@@ -21431,7 +21428,7 @@ t["Свойства количества снарядов не применяю�
 t["Свойства количества снарядов не применяются к этому умению, при использовании его призрачными стрелками"]={{e="Modifiers to number of Projectiles do not apply to\nthis Skill when used by Mirage Sharpshooters",s={}}}
 t["Свойства критического удара чарами на порожденных предметах будут минимум # уровня"]={{e="Caster Critical Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства ловкости на порожденных предметах будут минимум # уровня"]={{e="Dexterity Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
-t["Свойства максимального шанса  блока вместо этого применяются к максимуму сопротивлений"]={{e="Modifiers to Maximum Block Chance instead apply to Maximum Resistances",s={}}}
+t["Свойства максимального шанса блока вместо этого применяются к максимуму сопротивлений"]={{e="Modifiers to Maximum Block Chance instead apply to Maximum Resistances",s={}}}
 t["Свойства максимума сопротивления огню также даруют максимум сопротивлений холоду и молнии"]={{e="Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance",s={}}}
 t["Свойства маны на порожденных предметах будут минимум # уровня"]={{e="Mana Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства монстров с сущностями на ваших картах с #% шансом могут быть заменены на сущности"]={{e="{0}% chance for Modifiers on Essence Monsters in your Maps to be replaced with Essences",s={0}}}
@@ -21463,6 +21460,7 @@ t["Свойства сопротивлений на порожденных пр�
 t["Свойства сопротивлений приспешников на порожденных предметах будут минимум # уровня"]={{e="Minion Resistance Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства сопротивления молнии на порожденных предметах будут минимум # уровня"]={{e="Lightning Resistance Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства сопротивления огню на порожденных предметах будут минимум # уровня"]={{e="Fire Resistance Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
+t["Свойства сопротивления огню также даруют сопротивление холоду и молнии в размере #% от их значения"]={{e="Modifiers to Fire Resistance also grant Cold and Lightning Resistance at {}% of their value",s={0}}}
 t["Свойства сопротивления стихиям на порожденных предметах будут минимум # уровня"]={{e="Elemental Resistance Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства сопротивления хаосу на порожденных предметах будут минимум # уровня"]={{e="Chaos Resistance Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
 t["Свойства сопротивления холоду на порожденных предметах будут минимум # уровня"]={{e="Cold Resistance Modifiers on Birthed Items have Minimum Modifier Level {0}",s={0}}}
@@ -21710,7 +21708,6 @@ t["Снаряд меняет направление # раз(-а)"]={{e="Project
 t["Снаряд наносит удар по цепи дополнительно # раз(-а) при первом попадании по пораженному шоком или наэлектризованному врагу, выпуская ударную волну при каждом ударе"]={{e="Projectile Chains {0} additional times on first hitting a Shocked or Electrocuted enemy, releasing a Shockwave on each Hit",s={0}}}
 t["Снаряд наносит удар по цепи дополнительный раз при первом попадании по пораженному шоком или наэлектризованному врагу, выпуская ударную волну при каждом ударе"]={{e="Projectile Chains an additional time on first hitting a Shocked or Electrocuted enemy, releasing a Shockwave on each Hit",s={}}}
 t["Снаряд щита Броска призрачного щита поражает дополнительных целей по цепи: #"]={{e="Spectral Shield Throw's Shield Projectile Chains an additional time",s={0}},{e="Spectral Shield Throw's Shield Projectile Chains {0} additional times",s={0}}}
-t["Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"]={{e="Projectiles deal {0}% increased Damage with Hits for each time they have Pierced",s={0}}}
 t["Снаряды Артиллерийской баллисты поражают две перпендикулярные линии"]={{e="Artillery Ballista Projectiles fall in two perpendicular lines instead",s={}}}
 t["Снаряды Кинетического взрыва получают #% увеличение области действия после разветвления"]={{e="Kinetic Blast Projectiles gain {0}% increased Area of Effect after Forking",s={0}}}
 t["Снаряды Ледяного копья и Шаровой молнии возвращаются к вам"]={{e="Ice Spear and Ball Lightning Projectiles Return to you",s={}}}
@@ -21767,6 +21764,7 @@ t["Снаряды наносят на #% больше урона от ударо
 t["Снаряды наносят на #% меньше урона от ударов за заряд Интенсивности"]={{e="Projectiles deal {0}% less Damage with Hits per Intensity",s={0}}}
 t["Снаряды наносят на #% меньше урона от ударов за каждый оставшийся возможный удар по цепи"]={{e="Projectiles deal {0}% less Damage with Hits for each remaining Chain",s={0}}}
 t["Снаряды наносят увеличенный вплоть до #% урон в начале своего движения, нанося меньше урона удалённым целям"]={{e="Projectiles deal up to {0}% increased Damage at the start of their movement, lowering this bonus as they travel farther",s={0}}}
+t["Снаряды наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"]={{e="Projectiles deal {0}% increased Damage with Hits for each time they have Pierced",s={0}}}
 t["Снаряды наносят увеличенный на #% урон от ударов за каждый оставшийся удар по цепи"]={{e="Projectiles deal {0}% increased Damage with Hits for each remaining Chain",s={0}}}
 t["Снаряды наносят увеличенный на #% урон от ударов по ближайшим врагам"]={{e="Projectiles deal {0}% increased Damage with Hits against nearby Enemies",s={0}}}
 t["Снаряды наносят увеличенный на #% урон от ударов по врагам на расстоянии более # м"]={{e="Projectiles deal {0}% increased Damage with Hits against Enemies further than 6m",s={0,false}}}
@@ -22022,9 +22020,9 @@ t["Содержит дополнительный фрагмент ваал"]={{e
 t["Содержит дополнительных Ключей от Сумеречного Реликвария: #"]={{e="Contains {0} additional Twilight Reliquary Keys",s={0}}}
 t["Содержит дополнительных барий джинна: #"]={{e="Contains {0} additional Djinn Barya",s={0}},{e="Contains {0} additional Djinn Baryas",s={0}}}
 t["Содержит дополнительных волшебных предметов: #"]={{e="Contains {0} additional Magic Item",s={0}},{e="Contains {0} additional Magic Items",s={0}}}
-end)();(function()
 t["Содержит дополнительных гладких скарабеев: #"]={{e="Contains {0} additional Polished Scarab",s={0}},{e="Contains {0} additional Polished Scarabs",s={0}}}
 t["Содержит дополнительных зараженных плиток Предтеч: #"]={{e="Contains {0} additional Irradiated Precursor Tablets",s={0}}}
+end)();(function()
 t["Содержит дополнительных золоченых скарабев: #"]={{e="Contains {0} additional Gilded Scarab",s={0}},{e="Contains {0} additional Gilded Scarabs",s={0}}}
 t["Содержит дополнительных исключительных предметов: #"]={{e="Contains {0} additional Exceptional Items",s={0}}}
 t["Содержит дополнительных крылатых скарабеев: #"]={{e="Contains {0} additional Winged Scarab",s={0}},{e="Contains {0} additional Winged Scarabs",s={0}}}
@@ -22081,7 +22079,7 @@ t["Создаваемые вами чары, влияющие на област�
 t["Создаваемые при добивании врагов подношения имеют #% усиление положительного эффекта за каждый уровень угрозы добитого врага"]={{e="Offerings created by Culling Enemies have {0}% increased Effect per Power of Culled Enemy",s={0}}}
 t["Создаваемые призраком чары наносят на #% больше урона"]={{e="Spells cast by Apparition deal {0}% more Damage",s={0}}}
 t["Создаваемые призраком чары наносят на #% меньше урона"]={{e="Spells cast by Apparition deal {0}% less Damage",s={0}}}
-t["Создаваемые усиленными умениями ледяные кристаллы  могут прокалывать уроном от холода как физическим"]={{e="Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical",s={}}}
+t["Создаваемые усиленными умениями ледяные кристаллы могут прокалывать уроном от холода как физическим"]={{e="Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical",s={}}}
 t["Создаваемые усиленными умениями ледяные кристаллы с #% шансом могут наложить прокол"]={{e="Ice Crystals created by Supported Skills have {0}% chance to Impale",s={0}}}
 t["Создает # Мрачный столп"]={{e="Creates {0:+d} Grim Pillar",s={0}}}
 t["Создает # Мрачных столпа"]={{e="Creates {0:+d} Grim Pillars",s={0}}}
@@ -22362,7 +22360,7 @@ t["Стая наносит удар каждые # секунд(-ы)"]={{e="Floc
 t["Стена наносит # урона от огня в секунду"]={{e="Wall deals {0} Fire Damage per second",s={0}}}
 t["Стена наносит удар по врагам каждую секунду"]={{e="Wall Hits enemies every second",s={}}}
 t["Стена наносит удар по врагам каждые # секунд(-ы)"]={{e="Wall Hits enemies every {0} seconds",s={0}}}
-t["Стена пламени дарует снарядам  #% урона в виде дополнительного урона от огня"]={{e="Flame Wall grants extra {0}% damage as Fire to Projectiles",s={0}}}
+t["Стена пламени дарует снарядам #% урона в виде дополнительного урона от огня"]={{e="Flame Wall grants extra {0}% damage as Fire to Projectiles",s={0}}}
 t["Стена пламени добавляет от # до # урона от огня снарядам"]={{e="Flame Wall grants {0} to {1} Added Fire Damage to Projectiles",s={0,1}}}
 t["Стена пламени наносит увеличенный на #% урон"]={{e="Flame Wall deals {0}% increased Damage",s={0}}}
 t["Стена пламени наносит уменьшенный на #% урон"]={{e="Flame Wall deals {0}% reduced Damage",s={0}}}
@@ -22491,10 +22489,10 @@ t["Сущности"]={{e="Essences",s={}}}
 t["Сущности на болотах с #% шансом могут перейти на случайного уникального монстра при смерти монстра с Сущностью"]={{e="Essences in Swamp Areas have {0}% chance to transfer to a random Unique Monster when the Essence Monster is slain",s={0}}}
 t["Сущности рядом с Разломами или в областях с ульями получают Сущность Разлома"]={{e="Essences near Breaches or in areas with Hives gain an Essence of the Breach",s={}}}
 t["Сущности рядом с Разломами или в областях с ульями с #% шансом могут получить Сущность Разлома"]={{e="Essences near Breaches or in areas with Hives have {0}% chance to gain an Essence of the Breach",s={0}}}
-t["Сущности с увеличенным на #%  шансом могут попасть под влияние Бездн"]={{e="{0}% increased chance of Essences being influenced by Abysses",s={0}}}
 t["Сущности с увеличенным на #% шансом могут оказаться под влиянием Бездны и содержать Сущности Бездны"]={{e="{0}% increased chance of Essences influenced by Abysses to contain Abyssal Essences",s={0}}}
-t["Сущности с уменьшенным на #%  шансом могут попасть под влияние Бездн"]={{e="{0}% reduced chance of Essences being influenced by Abysses",s={0}}}
+t["Сущности с увеличенным на #% шансом могут попасть под влияние Бездн"]={{e="{0}% increased chance of Essences being influenced by Abysses",s={0}}}
 t["Сущности с уменьшенным на #% шансом могут оказаться под влиянием Бездны и содержать Сущности Бездны"]={{e="{0}% reduced chance of Essences influenced by Abysses to contain Abyssal Essences",s={0}}}
+t["Сущности с уменьшенным на #% шансом могут попасть под влияние Бездн"]={{e="{0}% reduced chance of Essences being influenced by Abysses",s={0}}}
 t["Сущности содержат несколько редких монстров с сущностями"]={{e="Essences contain multiple Rare Monsters with Essences",s={}}}
 t["Сущности, найденные в следующей области, будут на уровень выше"]={{e="Essences found in the next Area will be a higher level",s={}}}
 t["Сущности, найденные в следующей области, будут осквернены"]={{e="Essences found in the next Area will be Corrupted",s={}}}
@@ -22768,7 +22766,6 @@ t["Трещины наносят на #% больше урона"]={{e="Fissures
 t["Трещины наносят на #% меньше урона"]={{e="Fissures deal {0}% less Damage",s={0}}}
 t["Тул, Ползучая лавина, будет продублирована на ваших картах"]={{e="Tul, Creeping Avalanche in your Maps is Duplicated",s={}}}
 t["Тул, Ползучая лавина, с #% шансом может быть продублирована на ваших картах"]={{e="Tul, Creeping Avalanche in your Maps has a {0}% chance to be Duplicated",s={0}}}
-t["Туман Делириума  распространяется на # карт(-ы)"]={{e="Delirium Fog spreads to +{0} additional Maps",s={0}}}
 t["Туман Делириума в области длится на # секунд дольше перед рассеиванием"]={{e="Delirium Fog in Area lasts {0} additional seconds before dissipating",s={0}}}
 t["Туман Делириума в области накладывает #% увеличение бредовости на игроков"]={{e="Delirium Fog in Area applies {0}% increased Deliriousness to Players",s={0}}}
 t["Туман Делириума в области накладывает #% уменьшение бредовости на игроков"]={{e="Delirium Fog in Area applies {0}% reduced Deliriousness to Players",s={0}}}
@@ -22788,6 +22785,7 @@ t["Туман Делириума на карте порождает уменьш
 t["Туман Делириума на карте порождает уменьшенное на #% количество хрупких зеркал"]={{e="Delirium Fog in Map spawns {0}% reduced Fracturing Mirrors",s={0}}}
 t["Туман Делириума на карте рассеивается на #% быстрее"]={{e="Delirium Fog in Map dissipates {0}% faster",s={0}}}
 t["Туман Делириума на карте рассеивается на #% медленнее"]={{e="Delirium Fog in Map dissipates {0}% slower",s={0}}}
+t["Туман Делириума распространяется на # карт(-ы)"]={{e="Delirium Fog spreads to +{0} additional Maps",s={0}}}
 t["Туман Делириума рассеивается на #% быстрее"]={{e="Delirium Fog dissipates {0}% faster",s={0}}}
 t["Туман Делириума рассеивается на #% медленнее"]={{e="Delirium Fog dissipates {0}% slower",s={0}}}
 t["Тяжелый удар имеет #% шанс нанести удвоенный урон"]={{e="Heavy Strike has a {0}% chance to deal Double Damage",s={0}}}
@@ -22958,8 +22956,8 @@ t["Удар власти может призвать дополнительны�
 t["Удар власти может призвать дополнительных редких Стражей власти: #"]={{e="Dominating Blow can summon {0} additional Rare Sentinels of Dominance",s={0}}}
 t["Удар гадюки и Моровой удар наносят увеличенный на #% урон атаками за заряд ярости"]={{e="Viper Strike and Pestilent Strike deal {0}% increased Attack Damage per Frenzy Charge",s={0}}}
 t["Удар гадюки и Моровой удар наносят уменьшенный на #% урон атаками за заряд ярости"]={{e="Viper Strike and Pestilent Strike deal {0}% reduced Attack Damage per Frenzy Charge",s={0}}}
-t["Удар гадюки имеет  #% снижение шанса критического удара"]={{e="{0}% reduced Viper Strike Critical Hit Chance",s={0}}}
 t["Удар гадюки имеет #% повышение шанса критического удара"]={{e="{0}% increased Viper Strike Critical Hit Chance",s={0}}}
+t["Удар гадюки имеет #% снижение шанса критического удара"]={{e="{0}% reduced Viper Strike Critical Hit Chance",s={0}}}
 t["Удар молнии выпускает дополнительный снаряд"]={{e="Lightning Strike fires an additional Projectile",s={}}}
 t["Удар молнии выпускает дополнительных снарядов: #"]={{e="Lightning Strike fires {0} additional Projectiles",s={0}}}
 t["Удар молнии пронзает # дополнительных цели(-ей)"]={{e="Lightning Strike pierces {0} additional Targets",s={0}}}
@@ -22972,7 +22970,7 @@ t["Удар щитом всегда накладывает лёгкое оглу
 t["Удар щитом вызывает на #% больше накопления шкалы сильного оглушения"]={{e="Shield Bash causes {0}% more Heavy Stun buildup",s={0}}}
 t["Удар щитом вызывает на #% меньше накопления шкалы сильного оглушения"]={{e="Shield Bash causes {0}% less Heavy Stun buildup",s={0}}}
 t["Удар щитом накладывает оцепенение с башенным щитом в руках"]={{e="Shield Bash Dazes if holding a Tower Shield",s={}}}
-t["Удар щитом наносит от # до # физического  урона за каждые # брони на щите"]={{e="Shield Bash deals {0} to {1} Physical Damage per 5 Armour on Shield",s={0,1,false}}}
+t["Удар щитом наносит от # до # физического урона за каждые # брони на щите"]={{e="Shield Bash deals {0} to {1} Physical Damage per 5 Armour on Shield",s={0,1,false}}}
 t["Ударная волна может срабатывать один раз в секунду"]={{e="Shockwave can be triggered once every second",s={}}}
 t["Ударная волна может срабатывать один раз каждые # секунд(-ы)"]={{e="Shockwave can be triggered once every {0} seconds",s={0}}}
 t["Ударная волна наносит на #% больше урона"]={{e="Shockwave deals {0}% more Damage",s={0}}}
@@ -23023,9 +23021,9 @@ t["Удары игнорируют не-негативное сопротивл�
 t["Удары игнорируют сопротивление врагов хаосу, если все надетые на вас предметы - предметы Древнего"]={{e="Hits ignore Enemy Monster Chaos Resistance if all Equipped Items are Elder Items",s={}}}
 t["Удары игнорируют сопротивление врагов хаосу, если все надетые на вас предметы - предметы Создателя"]={{e="Hits ignore Enemy Monster Chaos Resistance if all Equipped Items are Shaper Items",s={}}}
 t["Удары игнорируют сопротивления вражеских монстров"]={{e="Hits ignore Enemy Monster Resistances",s={}}}
-end)();(function()
 t["Удары игнорируют уменьшение получаемого врагом физического урона"]={{e="Hits ignore Enemy Monster Physical Damage Reduction",s={}}}
 t["Удары игнорируют уменьшение получаемого физического урона монстров, если вы блокировали удар за последние # секунд"]={{e="Hits ignore Enemy Monster Physical Damage Reduction if you've Blocked in the past 20 seconds",s={false}}}
+end)();(function()
 t["Удары игнорируют уменьшение получаемого физического урона у вражеских монстров"]={{e="Hits ignore Enemy Monster Physical Damage Reduction",s={}}}
 t["Удары левой рукой накладывают Испытание Рунного Отца"]={{e="Off-hand Hits inflict Runefather's Challenge",s={}}}
 t["Удары могут накладывать отравление больше одного раза"]={{e="Hits can apply Poison more than once",s={}}}
@@ -23049,8 +23047,6 @@ t["Удары от усиленных умений всегда накладыв
 t["Удары от усиленных умений подавляют #% уменьшения получаемого физического урона при максимуме зарядов Укрепления"]={{e="Hits from Supported Skills Overwhelm {0}% of Physical Damage Reduction while at maximum Fortification",s={0}}}
 t["Удары от усиленных умений удаляют # секунды длительности полностью разрушенной брони на враге"]={{e="Hits from Supported Skills remove {0} seconds from Duration of Fully Broken Armour on Enemy",s={0}}}
 t["Удары от финальной волны наносят #% от урона за каждую стадию"]={{e="Hits from Final wave deal {0}% of Damage per stage",s={0}}}
-t["Удары по [Mark|помеченному врагу с увеличенным на #% шансом могут наложить шок"]={{e="Hits against Marked enemy have\n{0}% more chance to Shock",s={0}}}
-t["Удары по [Mark|помеченному врагу с уменьшенным на #% шансом могут наложить шок"]={{e="Hits against Marked enemy have\n{0}% less chance to Shock",s={0}}}
 t["Удары по ближайшим врагам имеют повышенный на #% шанс критического удара"]={{e="Hits against Nearby Enemies have 50% increased Critical Hit Chance",s={false}},{e="Hits against Nearby Enemies have {0}% increased Critical Hit Chance",s={0}}}
 t["Удары по ближайшим врагам имеют сниженный на #% шанс критического удара"]={{e="Hits against Nearby Enemies have {0}% reduced Critical Hit Chance",s={0}}}
 t["Удары по вам имеют #% к шансу критического удара"]={{e="Hits have {0:+d}% additional Critical Hit Chance against you",s={0}}}
@@ -23075,6 +23071,8 @@ t["Удары по охлажденным врагам с #% шансом мог
 t["Удары по подожжённым врагам создают горящую землю, но не чаще # раза в # секунд(-ы)"]={{e="Hits on Ignited Enemies create Burning Ground, no more than once every {0} seconds",s={false,0}}}
 t["Удары по помеченному врагу вызывают #% увеличение накопления шкалы электризации"]={{e="Hits against Marked enemy cause {0:+d}% increased Electrocute buildup",s={0}},{e="Hits against Marked enemy cause {0}% increased Electrocute buildup",s={0}}}
 t["Удары по помеченному врагу вызывают #% уменьшение накопления шкалы электризации"]={{e="Hits against Marked enemy cause {0}% reduced Electrocute buildup",s={0}}}
+t["Удары по помеченному врагу с увеличенным на #% шансом могут наложить шок"]={{e="Hits against Marked enemy have\n{0}% more chance to Shock",s={0}}}
+t["Удары по помеченному врагу с уменьшенным на #% шансом могут наложить шок"]={{e="Hits against Marked enemy have\n{0}% less chance to Shock",s={0}}}
 t["Удары по помеченным врагам накапливают на #% больше шкалы заморозки"]={{e="Hits against Marked enemy cause {0:+d}% more Freeze buildup",s={0}},{e="Hits against Marked enemy cause {0}% more Freeze buildup",s={0}}}
 t["Удары по помеченным врагам накапливают на #% меньше шкалы заморозки"]={{e="Hits against Marked enemy cause {0}% less Freeze buildup",s={0}}}
 t["Удары по сокрушенным врагам усиленными умениями разрушают броню в размере #% от нанесенного физического урона"]={{e="Hits against targets Crushed by Supported Skills Break Armour equal to {0}% of Physical damage dealt",s={0}}}
@@ -23709,7 +23707,7 @@ t["Урон пробивает #% сопротивления холоду, ес�
 t["Урон пробивает #% сопротивления холоду, если вы\nиспользовали умение огня в последние # секунд"]={{e="Damage Penetrates {0}% Cold Resistance if you've\nused a Fire Skill in the past 10 seconds",s={0,false}}}
 t["Урон стрел увеличивается в зависимости от пройденного расстояния, нанося увеличенный вплоть до #% урон от ударов по целям"]={{e="Arrows gain Damage as they travel farther, dealing up to {0}% increased Damage with Hits to targets",s={0}}}
 t["Урон ударами атак усиленных умений удачлив, пока вы окружены"]={{e="Attack Damage with Hits with Supported Skills is Lucky while you are Surrounded",s={}}}
-t["Урон ударами от стихий  удачлив, пока на вас наложен шок"]={{e="Elemental Damage with Hits is Lucky while you are Shocked",s={}}}
+t["Урон ударами от стихий удачлив, пока на вас наложен шок"]={{e="Elemental Damage with Hits is Lucky while you are Shocked",s={}}}
 t["Урон уникального босса увеличен на #%"]={{e="Unique Boss deals {0}% increased Damage",s={0}}}
 t["Урон хаосом берется сначала из маны вместо здоровья"]={{e="Chaos Damage is taken from Mana before Life",s={}}}
 t["Урон хаосом в секунду@#"]={{e="Chaos damage per second@{0}",s={0}}}
@@ -23802,8 +23800,6 @@ t["Усиленные срабатывающие чары наносят уме�
 t["Усиленные тотемы могут получать преимущества от присутствия вплоть до # тотемов в радиусе эффекта"]={{e="Supported Totems can gain benefits for having up\nto {0} Totems in effect radius",s={0}}}
 t["Усиленные удары приспешников наносят урон по площади"]={{e="Supported Minions' Strikes have Melee Splash",s={}}}
 t["Усиленные удары усиливаются предками"]={{e="Supported Strikes are Ancestrally Boosted",s={}}}
-t["Усиленные умения  поглощают полное разрушение брони у врага, нанося на #% больше урона"]={{e="Supported Skills Consume Enemy Fully Broken Armour to deal {0}% more Damage",s={0}}}
-t["Усиленные умения  поглощают полное разрушение брони у врага, нанося на #% меньше урона"]={{e="Supported Skills Consume Enemy Fully Broken Armour to deal {0}% less Damage",s={0}}}
 t["Усиленные умения автоматически перезаряжаются при сильном оглушении ими врага"]={{e="Supported Skills reload automatically when Heavy Stunning an enemy with them",s={}}}
 t["Усиленные умения активируются Клеймом чаротворца в месте нахождения клейма"]={{e="Supported Skills are Triggered by Arcanist Brand, from the Brand's location",s={}}}
 t["Усиленные умения атак наносят на #% больше урона при полном здоровье"]={{e="Supported Attack Skills deal {0}% more Damage while on Full Life",s={0}}}
@@ -24024,11 +24020,11 @@ t["Усиленные умения имеют #% шанс бросить до # 
 t["Усиленные умения имеют #% шанс бросить до # дополнительных ловушек или мин"]={{e="Supported Skills have {0}% chance to throw up to 2 additional Traps or Mines",s={0,false}},{e="Supported Skills have {0}% chance to throw up to 3 additional Traps or Mines",s={0,false}}}
 t["Усиленные умения имеют #% шанс бросить дополнительную ловушку"]={{e="Supported Skills have {0}% chance to throw an additional Trap",s={0}}}
 t["Усиленные умения имеют #% шанс бросить дополнительную мину"]={{e="Supported Skills have {0}% chance to throw up to 1 additional Mine",s={0}}}
-end)();(function()
 t["Усиленные умения имеют #% шанс вызвать дождь из монет при убийстве"]={{e="Supported Skills have {}% chance for Coin Shower on Kill",s={0}}}
 t["Усиленные умения имеют #% шанс вызвать срабатывание Ударной волны при нанесении удара в ближнем бою"]={{e="Supported Skills have a {0}% chance to Trigger Shockwave on Melee Hit",s={0}}}
 t["Усиленные умения имеют #% шанс даровать Боевой раж на # секунд(-ы)"]={{e="Supported Skills have {0}% chance to grant Onslaught for {1} seconds on",s={0,1}}}
 t["Усиленные умения имеют #% шанс даровать Боевой раж на # секунд(-ы)\nпри нанесении смертельного удара"]={{e="Supported Skills have {0}% chance to grant Onslaught for {1} seconds on\ndealing a Killing Blow",s={0,1}}}
+end)();(function()
 t["Усиленные умения имеют #% шанс даровать Неуловимость при нанесении критического удара"]={{e="Supported Skills have a {0}% chance to grant Elusive on Critical Hit",s={0}}}
 t["Усиленные умения имеют #% шанс даровать заряд ярости при убийстве врага с # или более зарядами яда"]={{e="Supported Skills have {0}% chance to gain a Frenzy Charge on Killing Blow against Enemies with at least 5 Poisons",s={0,false}}}
 t["Усиленные умения имеют #% шанс даровать заряд ярости при убийстве находящегося как минимум под # ядами врага"]={{e="Supported Skills have {0}% chance to gain a Frenzy Charge on Killing an Enemy affected by at least 5 Poisons",s={0,false}}}
@@ -24135,7 +24131,7 @@ t["Усиленные умения накапливают Интенсивнос
 t["Усиленные умения накапливают Интенсивность при сотворении, вплоть до максимума в #\nУсиленные умения наносят на #% меньше урона по области ударами за заряд Интенсивности\nУсиленные умения имеют на #% больше области действия за заряд Интенсивности"]={{e="Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills deal {0}% less Area Damage with Hits per Intensity\nSupported Skills have {1}% more Area of Effect per Intensity",s={false,0,1}}}
 t["Усиленные умения накапливают Интенсивность при сотворении, вплоть до максимума в #\nУсиленные умения наносят на #% меньше урона по области ударами за заряд Интенсивности\nУсиленные умения имеют на #% меньше области действия за заряд Интенсивности"]={{e="Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills deal {0}% less Area Damage with Hits per Intensity\nSupported Skills have {1}% less Area of Effect per Intensity",s={false,0,1}}}
 t["Усиленные умения накапливают на #% больше шкалы заморозки"]={{e="Supported Skills cause {0}% more Freeze Buildup",s={0}}}
-t["Усиленные умения накапливают на #% больше шкалы заморозки по охлажденным врагам"]={{e="Supported Skills  have {0:+d}% more Freeze buildup against Chilled Enemies",s={0}}}
+t["Усиленные умения накапливают на #% больше шкалы заморозки по охлажденным врагам"]={{e="Supported Skills have {0:+d}% more Freeze buildup against Chilled Enemies",s={0}}}
 t["Усиленные умения накапливают на #% больше шкалы оглушения"]={{e="Supported Skills have {0}% more Stun buildup",s={0}}}
 t["Усиленные умения накапливают на #% меньше шкалы заморозки"]={{e="Supported Skills cause {0}% less Freeze Buildup",s={0}}}
 t["Усиленные умения накапливают на #% меньше шкалы оглушения"]={{e="Supported Skills have {0}% less Stun buildup",s={0}}}
@@ -24476,7 +24472,7 @@ t["Усиленные умения поглощают вплоть до # тру
 t["Усиленные умения поглощают все вольтаксовые заряды при использовании"]={{e="Supported Skills consume all Voltaic Charge on use",s={}}}
 t["Усиленные умения поглощают все заряды выносливости при использовании"]={{e="Supported Skills Consume all Endurance Charges on use",s={}}}
 t["Усиленные умения поглощают все заряды выносливости при использовании\nУсиленные умения восстанавливают #% от вашего максимума здоровья при использовании за каждый поглощенный таким образом заряд выносливости"]={{e="Supported Skills Consume all Endurance Charges on use\nSupported Skills restore {0}% of your maximum Life on use per Endurance Charge Consumed this way",s={0}}}
-t["Усиленные умения поглощают все состояния случайного типа на цели при нанесении постепенного урона отрицательными эффектами, заставляя отрицательный эффект наносить на #% больше урона, если было поглощено любое  состояние"]={{e="Supported Skills Consume all Ailments of a random type on the target when inflicting damage over time Debuffs, causing the Debuff to deal {0}% more damage if any Ailments were consumed",s={0}}}
+t["Усиленные умения поглощают все состояния случайного типа на цели при нанесении постепенного урона отрицательными эффектами, заставляя отрицательный эффект наносить на #% больше урона, если было поглощено любое состояние"]={{e="Supported Skills Consume all Ailments of a random type on the target when inflicting damage over time Debuffs, causing the Debuff to deal {0}% more damage if any Ailments were consumed",s={0}}}
 t["Усиленные умения поглощают заморозку врага, чтобы гарантированно нанести критический удар"]={{e="Supported Skills Consume Enemy Freeze to Guarantee a Critical Hit",s={}}}
 t["Усиленные умения поглощают заморозку на врагах, чтобы нанести на #% больше урона"]={{e="Supported Skills Consume Freeze on enemies to deal {0}% more Damage",s={0}}}
 t["Усиленные умения поглощают заморозку на врагах, чтобы нанести на #% меньше урона"]={{e="Supported Skills Consume Freeze on enemies to deal {0}% less Damage",s={0}}}
@@ -24498,6 +24494,8 @@ t["Усиленные умения поглощают оцепенение пр�
 t["Усиленные умения поглощают поджог на врагах при нанесении удара, создавая # Столпа пламени"]={{e="Supported Skills Consume Ignite on Enemies they Hit, creating {0} Flame Pillars",s={0}}}
 t["Усиленные умения поглощают поджог на врагах при нанесении удара, создавая Столп пламени"]={{e="Supported Skills Consume Ignite on Enemies they Hit, creating a Flame Pillar",s={}}}
 t["Усиленные умения поглощают поджог при нанесении удара"]={{e="Supported Skills Consume Ignite on Hit",s={}}}
+t["Усиленные умения поглощают полное разрушение брони у врага, нанося на #% больше урона"]={{e="Supported Skills Consume Enemy Fully Broken Armour to deal {0}% more Damage",s={0}}}
+t["Усиленные умения поглощают полное разрушение брони у врага, нанося на #% меньше урона"]={{e="Supported Skills Consume Enemy Fully Broken Armour to deal {0}% less Damage",s={0}}}
 t["Усиленные умения поглощают полностью разрушенную броню на врагах в радиусе, чтобы вызвать срабатывание Громящего крика"]={{e="Supported Skills Consume Fully Broken Armour on Enemies within range to Trigger Battershout",s={}}}
 t["Усиленные умения поглощают труп в радиусе # м при использовании, если это возможно"]={{e="Supported Skills consume a Corpse within {0} metres\non use, if possible",s={0}}}
 t["Усиленные умения поглощают увечье при нанесении удара, чтобы полностью разрушить броню изувеченной цели"]={{e="Supported Skills Consume Maim on Hit to Fully Break the Maimed target's Armour",s={}}}
@@ -24516,8 +24514,6 @@ t["Усиленные умения получают #% увеличение об
 t["Усиленные умения получают #% увеличение шанса критического удара за каждые # свирепости"]={{e="Supported Skills get {0}% increased Critical Hit chance per 5 Rage",s={0,false}}}
 t["Усиленные умения получают #% увеличение шанса критического удара каждую секунду, вплоть до #%. Этот шанс критического удара теряется, когда усиленное Неотвратимыми критическими ударами умение наносит критический удар"]={{e="Supported Skills gain {0}% increased Critical Hit Chance each second, up to {1}%. This Critical Hit Chance is lost whenever a skill supported by Inexorable Critical Critically Hits",s={0,1}}}
 t["Усиленные умения получают #% уменьшение области действия за каждую сломанную печать"]={{e="Supported Skills get {0} reduced area of effect per Seal broken",s={0}}}
-t["Усиленные умения получают [Seal|] печать каждую # секунду"]={{e="Supported Skills gain a Seal every {0} second",s={0}}}
-t["Усиленные умения получают [Seal|] печать каждые # секунд(-ы)"]={{e="Supported Skills gain a Seal every {0} seconds",s={0}}}
 t["Усиленные умения получают Славу в размере #% от затрачиваемого на другие умения здоровья"]={{e="Supported Skills gain Glory equal to {0}% of\n Life spent on other Skills",s={0}}}
 t["Усиленные умения получают базовое удержание ресурсов, равное базовому расходу маны и здоровья"]={{e="Supported Skills gain a Base Reservation equal to Base Mana and Life Cost",s={}}}
 t["Усиленные умения получают заряд энергии при нанесении критического удара"]={{e="Supported Skills gain a Power Charge on Critical Hit",s={}}}
@@ -24526,7 +24522,9 @@ t["Усиленные умения получают заряд ярости пр
 t["Усиленные умения получают заряд ярости, если враг вызвал срабатывание вашей ловушки"]={{e="Supported Skills gain a Frenzy Charge when your Trap is triggered by an Enemy",s={}}}
 t["Усиленные умения получают на #% больше бонуса к критическому урону каждую секунду, вплоть до #%. Этот бонус к критическому урону теряется, когда усиленное Неотвратимыми критическими ударами умение наносит критический удар"]={{e="Supported Skills gain {0}% more Critical Damage Bonus each second, up to {1}%. This Critical Damage Bonus is lost whenever a skill supported by Inexorable Critical Critically Hits",s={0,1}}}
 t["Усиленные умения получают на #% меньше бонуса к критическому урону каждую секунду, вплоть до #%. Этот бонус к критическому урону теряется, когда усиленное Неотвратимыми критическими ударами умение наносит критический удар"]={{e="Supported Skills gain {0}% less Critical Damage Bonus each second, up to {1}%. This Critical Damage Bonus is lost whenever a skill supported by Inexorable Critical Critically Hits",s={0,1}}}
+t["Усиленные умения получают печать каждую # секунду"]={{e="Supported Skills gain a Seal every {0} second",s={0}}}
 t["Усиленные умения получают печать каждые # ваших блокирования ударов"]={{e="Supported Skills gain a Seal every {0} times you Block",s={0}}}
+t["Усиленные умения получают печать каждые # секунд(-ы)"]={{e="Supported Skills gain a Seal every {0} seconds",s={0}}}
 t["Усиленные умения получают печать каждый раз, когда вы блокируете удар"]={{e="Supported Skills gain a Seal every time you Block",s={}}}
 t["Усиленные умения помечают другого врага в радиусе # м от помеченного врага при поглощении"]={{e="Supported Skills will Mark another Enemy within 3 Metres of Marked Enemy when Consumed",s={false}}}
 t["Усиленные умения поражают целей по цепи: #"]={{e="Supported Skills Chain {0:+d} times",s={0}}}
@@ -24642,8 +24640,8 @@ t["Усиленные умения становятся доступными д�
 t["Усиленные умения становятся недоступными на # секунд(-ы) после того, как в течение # секунд они будут использованы # или более раз(-а)"]={{e="Supported Skills are unusable for {1} seconds after being used {0} or more times within four seconds",s={1,false,0}}}
 t["Усиленные умения становятся недоступными на # секунду после того, как в течение # секунд они будут использованы # или более раз(-а)"]={{e="Supported Skills are unusable for {1} second after being used {0} or more times within four seconds",s={1,false,0}}}
 t["Усиленные умения стоят # маны"]={{e="Supported Skills Cost {0:+d} Mana",s={0}}}
-t["Усиленные умения считают врагов как имеющих на  #% больше уровней угрозы"]={{e="Supported Skills count enemies as having {0}% more Power",s={0}}}
-t["Усиленные умения считают врагов как имеющих на  #% меньше уровней угрозы"]={{e="Supported Skills count enemies as having {0}% less Power",s={0}}}
+t["Усиленные умения считают врагов как имеющих на #% больше уровней угрозы"]={{e="Supported Skills count enemies as having {0}% more Power",s={0}}}
+t["Усиленные умения считают врагов как имеющих на #% меньше уровней угрозы"]={{e="Supported Skills count enemies as having {0}% less Power",s={0}}}
 t["Усиленные умения считаются срабатывающими"]={{e="Supported Skills count as Triggered",s={}}}
 t["Усиленные умения также выпускают снаряды из # точек по обе стороны от вас"]={{e="Supported Skills also fire Projectiles from up to {0} points on each side of you",s={0}}}
 t["Усиленные умения также выпускают снаряды из # точки по обе стороны от вас"]={{e="Supported Skills also fire Projectiles from up to {0} point on each side of you",s={0}}}
@@ -24927,7 +24925,7 @@ t["Члены Бессмертного синдиката На ваших кар
 t["Члены Бессмертного синдиката На ваших картах выбрасывают на #%\nбольше предметов при заключении сделки в обмен на предметы"]={{e="Immortal Syndicate Members in your Maps drop 200% more\nItems when Bargained with for Items",s={false}}}
 t["Члены групп патрулей имеют #% шанс появиться волшебными"]={{e="Patrol Pack Members have {0}% chance to be Magic",s={0}}}
 t["Члены групп патрулей имеют #% шанс появиться редкими"]={{e="Patrol Pack Members have {0}% chance to be Rare",s={0}}}
-t["Шанс  блока союзников в вашем присутствии равен вашему"]={{e="Allies in your Presence have Block Chance equal to yours",s={}}}
+t["Шанс блока союзников в вашем присутствии равен вашему"]={{e="Allies in your Presence have Block Chance equal to yours",s={}}}
 t["Шанс блокировать урон неудачлив"]={{e="Chance to Block Attack Damage is Unlucky",s={}}}
 t["Шанс блокировать урон удачлив"]={{e="Chance to Block Damage is Lucky",s={}}}
 t["Шанс добавить награду увеличен на #% за каждого усиленного врага"]={{e="{}% increased chance to add a Reward for each Enemy Empowered",s={0}}}
@@ -25025,9 +25023,9 @@ t["Эйнар наносит на #% меньше урона уникальны�
 t["Эйнар остается на ваших картах после завершения задания"]={{e="Einhar remains in your Maps after his Mission is Complete",s={}}}
 t["Эксгумация создает трупы # уровня"]={{e="Unearth Spawns corpses with {0:+d} Level",s={0}}}
 t["Экспедиции в области содержат реликтов: #"]={{e="Expeditions in Area have {0:+d} Remnants",s={0}}}
-end)();(function()
 t["Экспедиции на ваших картах с увеличенным на #% шансом будет возглавлять Гвеннен"]={{e="Expeditions in your Maps have {0}% increased chance to be led by Gwennen",s={0}}}
 t["Экспедиции на ваших картах с увеличенным на #% шансом будет возглавлять Дэнниг"]={{e="Expeditions in your Maps have {0}% increased chance to be led by Dannig",s={0}}}
+end)();(function()
 t["Экспедиции на ваших картах с увеличенным на #% шансом будет возглавлять Рог"]={{e="Expeditions in your Maps have {0}% increased chance to be led by Rog",s={0}}}
 t["Экспедиции на ваших картах с увеличенным на #% шансом будет возглавлять Туджин"]={{e="Expeditions in your Maps have {0}% increased chance to be led by Tujen",s={0}}}
 t["Экспедиции на ваших картах с уменьшенным на #% шансом будет возглавлять Гвеннен"]={{e="Expeditions in your Maps have {0}% reduced chance to be led by Gwennen",s={0}}}
@@ -25245,7 +25243,7 @@ t["их энергетического щита за каждые #% их соп
 t["каждую размещенную руну в надетом снаряжении"]={{e="Rune Socketed in Equipped Items",s={}}}
 t["каждые # интеллекта на выбранных пассивных умениях в радиусе"]={{e="every 10 Intelligence on Allocated Passives in Radius",s={false}}}
 t["каждые # секунд(-ы)"]={{e="once every {0} second",s={0}},{e="once every {0} seconds",s={0}}}
-t["каждый  боевой клич, улучшающий атаку"]={{e="each Warcry Empowering the Attack",s={}}}
+t["каждый боевой клич, улучшающий атаку"]={{e="each Warcry Empowering the Attack",s={}}}
 t["каждый влияющий на вас самоцвет призрачного глаза, вплоть до максимума в #%"]={{e="Ghastly Eye Jewel affecting you, up to a maximum of +30%",s={false}}}
 t["каждый наложенный вами на них эффект Истощения"]={{e="each Withered you have inflicted on them",s={}}}
 t["как минимум # размещенных красных, зеленых и синих камней поддержки"]={{e="least 5 Red, Green and Blue Support Gems Socketed",s={false}}}
@@ -25370,7 +25368,7 @@ t["энергетического щита за частицу ловкости"
 t["этим оружием, если недавно вы наносили удар этим оружием"]={{e="Weapon if you've Hit with this Weapon Recently",s={}}}
 t["эффекта любого флакона здоровья"]={{e="effect of any Life Flask",s={}}}
 t["ярости или энергии"]={{e="Frenzy or Power Charge",s={}}}
-t["•  #% к шансу критического удара за каждые # энергетического щита на надетых доспехах"]={{e="• +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items",s={false,false}}}
+t["• #% к шансу критического удара за каждые # энергетического щита на надетых доспехах"]={{e="• +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items",s={false,false}}}
 t["• Базовый физический урон без оружия заменяется на урон, основанный на уровне умения"]={{e="• Base Unarmed Physical damage replaced with damage based on their Skill Level",s={}}}
 t["• имеют на #% меньше длительности"]={{e="• have 75% less duration",s={false}}}
 t["• наносят на #% больше урона"]={{e="• deal 50% more damage",s={false}}}

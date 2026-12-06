@@ -2989,10 +2989,10 @@ block17	"увеличение урона от"	ok
 block18	"Эксперт по щитам"	ok
 block18	ЭКСПЕРТ ПО ЩИТАМ	ok
 block18	"увеличение шанса блока"	ok
-block18	"ускорение восстановления"	ok
+block18	"ускорение восстановления блока"	ok
 block19	"Восстановление блока"	ok
 block19	ВОССТАНОВЛЕНИЕ БЛОКА	ok
-block19	"ускорение восстановления"	ok
+block19	"ускорение восстановления блока"	ok
 block20	"Владение щитом"	ok
 block20	ВЛАДЕНИЕ ЩИТОМ	ok
 block20	"увеличение брони, уклонения"	ok
@@ -4887,7 +4887,7 @@ bleed33	ТЫСЯЧА ПОРЕЗОВ	ok
 bleed33	"физический урон за"	ok
 bleed34	"Ошеломляющие раны"	ok
 bleed34	ОШЕЛОМЛЯЮЩИЕ РАНЫ	ok
-bleed34	"шанс  отбросить"	ok
+bleed34	"шанс отбросить истекающих"	ok
 bleed35	"Шанс наложить Разрез"	ok
 bleed35	ШАНС НАЛОЖИТЬ РАЗРЕЗ	ok
 bleed35	"шансом могут наложить"	ok
@@ -5961,7 +5961,7 @@ minion_offence39	"быстрее"	ok
 minion_offence40	"Растущая толпа"	ok
 minion_offence40	РАСТУЩАЯ ТОЛПА	ok
 minion_offence40	"увеличение области действия"	ok
-minion_offence40	"повышение скорости"	ok
+minion_offence40	"повышение скорости перезарядки"	ok
 minion_offence41	"Урон приспешников"	ok
 minion_offence41	УРОН ПРИСПЕШНИКОВ	ok
 minion_offence41	"увеличение урона"	ok
@@ -13095,7 +13095,7 @@ AscendancyWitch2Notable7	ЦЕПКИЕ РАНЫ	ok
 AscendancyWitch2Notable7	"здоровья, это здоровье"	ok
 AscendancyWitch2Notable8	"Багровое могущество"	ok
 AscendancyWitch2Notable8	БАГРОВОЕ МОГУЩЕСТВО	ok
-AscendancyWitch2Notable8	"от  энергетического"	ok
+AscendancyWitch2Notable8	"от энергетического щита"	ok
 AscendancyWitch2Notable9	"Алые волны"	ok
 AscendancyWitch2Notable9	АЛЫЕ ВОЛНЫ	ok
 AscendancyWitch2Notable9	"заряд флакона здоровья"	ok

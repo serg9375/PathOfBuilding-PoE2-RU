@@ -264,8 +264,25 @@ local function translateStat(text)
 				end
 				return true
 			end
+			-- Литералы, вшитые в английскую строку ("up to a maximum of 32,000", "spends 100% of"), есть только в
+			-- одной из русских строк с теми же лимитами: берём её, а не обрывок соседней строки описания
+			if variant.v then
+				local slots = { }
+				for slot in pairs(variant.v) do slots[#slots + 1] = slot end
+				table.sort(slots)
+				local literal = ""
+				for _, slot in ipairs(slots) do literal = literal .. variant.v[slot] end
+				if #literal >= 2 then
+					for _, ruLine in ipairs(variant.r) do
+						if limitsMatch(ruLine.l, values) and s_find(ruLine.t, "%f[%d]" .. literal .. "%f[%D]") then
+							line = ruLine
+							break
+						end
+					end
+				end
+			end
 			for _, ruLine in ipairs(variant.r) do
-				if limitsMatch(ruLine.l, values) then
+				if not line and limitsMatch(ruLine.l, values) then
 					if decisive(ruLine.l) then
 						line = ruLine
 					end
@@ -450,8 +467,12 @@ local compositeRules = {
 		local ru = lookup(rest)
 		return ru and ("Источник: " .. lowerFirst(ru))
 	end },
-	{ "^Variant: Current %((%d+) variants%)$", function(n)
-		return "Вариант: текущий (вариантов: " .. n .. ")"
+	{ "^Variant: (.+) %((%d+) variants%)$", function(label, n)
+		local ru = label == "Current" and "текущий" or (lookup(label) or label)
+		return "Вариант: " .. ru .. " (вариантов: " .. n .. ")"
+	end },
+	{ "^Variant: (.+)$", function(label)
+		return "Вариант: " .. (lookup(label) or label)
 	end },
 	{ "^Passives in radius of (.+) can be Allocated without being connected to your tree$", function(name)
 		local ru = passiveNames[name] or names[name]
@@ -665,12 +686,50 @@ local function translateComposite(body)
 	end
 end
 
+-- Старый английский текст -> текущий текст клиента (для версий дерева 0_3/0_4, где текст ещё не был переименован)
+local legacy = (function()
+	local ok, data = pcall(LoadModule, "Russian/Legacy")
+	return ok and type(data) == "table" and data or { }
+end)()
+-- Тексты Legacy.lua, которые применяются только если клиентского перевода нет (в клиенте 0.5 есть вариант с другим числом)
+local legacyLate = { ["Gain # Life Flask Charge per #% Life spent"] = true }
+local legacyRewrites = {
+	{ "Global Defences", "Armour, Evasion and Energy Shield" },
+	{ "Defences", "Armour, Evasion and Energy Shield" },
+}
+
 -- Перевод фрагмента без пробелов по краям и без цветовых кодов; nil, если не нашли
 lookup = function(body)
 	if body == "" or not body:match("%a") then
 		return nil
 	end
 	local result
+	-- Очки пассивных умений: клиентский шаблон не склоняет слово и ставит число в конец
+	do
+		local points = body:match("^Grants (%d+) Passive Skill Points?$")
+		if points then
+			local k = tonumber(points)
+			local word = (k % 10 == 1 and k % 100 ~= 11) and "очко" or ((k % 10 >= 2 and k % 10 <= 4 and (k % 100 < 12 or k % 100 > 14)) and "очка" or "очков")
+			return "Дарует " .. points .. " " .. word .. " пассивных умений"
+		end
+		local weapon = body:match("^(%d+) Passive Skill Points become Weapon Set Skill Points$")
+		if weapon then
+			return weapon .. " очков пассивных умений становятся очками умений для набора оружия"
+		end
+	end
+	-- Вручную переведённые тексты (Legacy.lua): строки, которых нет в клиенте
+	do
+		local key, tokens = normalizeNumbers((s_gsub(body, "  +", " ")))
+		key = s_gsub(key, "[%+%-]#", "#")
+		local template = not legacyLate[key] and legacy[key]
+		if template then
+			local index = 0
+			return (s_gsub(template, "#", function()
+				index = index + 1
+				return tokens[index] or "#"
+			end))
+		end
+	end
 	-- "+298 Armour" (подпись изменения характеристики PoB): знак сохраняется, подпись - слово словаря
 	do
 		local signed, label = body:match("^([%+%-]%d[%d,%.]*%%?) (%a[%a ]*)$")
@@ -695,6 +754,32 @@ lookup = function(body)
 		result = result or translateStatNamed(body)
 	end
 	result = result or templateLookup(body)
+	if not result then
+		-- Вручную переведённые тексты старых версий дерева (Legacy.lua)
+		local key, tokens = normalizeNumbers(body)
+		key = s_gsub(key, "[%+%-]#", "#")
+		local template = legacy[key]
+		if template then
+			local index = 0
+			result = s_gsub(template, "#", function()
+				index = index + 1
+				return tokens[index] or "#"
+			end)
+		end
+	end
+	if not result then
+		-- Тексты старых версий дерева, переименованные в клиенте 0.5 ("Defences" -> "Armour, Evasion and Energy Shield")
+		for _, rewrite in ipairs(legacyRewrites) do
+			if s_find(body, rewrite[1], 1, true) then
+				local text = s_gsub(body, rewrite[1]:gsub("%p", "%%%0"), (rewrite[2]:gsub("%%", "%%%%")))
+				local ru = text ~= body and lookup(text)
+				if ru then
+					result = ru
+					break
+				end
+			end
+		end
+	end
 	if not result then
 		-- "Подпись: значение"
 		local label, sep, value = body:match("^(.-)(:%s*)(.*)$")
@@ -758,8 +843,9 @@ local cacheSize = 0
 
 -- Переводит строку целиком, сохраняя цветовые коды ^7 и ^xRRGGBB
 local translate
+local passThrough = os.getenv("POB_RU_EN") ~= nil -- Dev-only: английский оригинал для сравнения скриншотов
 function russian.Translate(text)
-	if type(text) ~= "string" or text == "" then
+	if passThrough or type(text) ~= "string" or text == "" then
 		return text
 	end
 	local cached = cache[text]

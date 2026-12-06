@@ -103,10 +103,22 @@ def parse_limit(tok):
 	return (int(a) if a != "#" else None), (int(b) if b != "#" else None)
 
 
+def _link(m):
+	"""[Ключ|Текст], [Ключ|Вариант|Текст], [Ключ||Текст]: показывается последний непустой текст; у [Ключ|] без
+	текста русской формы нет, ссылка снимается вместе с ключом."""
+	parts = m.group(1).split("|")
+	if len(parts) == 1:
+		return parts[0]
+	shown = [p for p in parts[1:] if p]
+	return shown[-1] if shown else ""
+
+
 def escape_ggg(text):
 	text = re.sub(r"<[^>]+>\{([^}]+)\}", r"\1", text)
-	text = re.sub(r"\[([^|\]]+)\]", r"\1", text)
-	text = re.sub(r"\[[^|\]]+\|([^|\]]+)\]", r"\1", text)
+	text = re.sub(r"\[([^\[\]]*)\]", _link, text)
+	text = re.sub(r"\[\w+\|", "", text)
+	text = re.sub(r"\b[A-Za-z]\w*\|([^\s\]|]+)\]", r"\1", text)
+	text = re.sub(r"  +", " ", text)
 	# Метки направления текста U+200E/U+200F: в растровых шрифтах PoB таких глифов нет
 	return text.replace(chr(0x200E), "").replace(chr(0x200F), "")
 

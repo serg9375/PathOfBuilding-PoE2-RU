@@ -27,6 +27,8 @@ FONT_DIR.mkdir(parents=True, exist_ok=True)
 # В Fontin нет кириллицы: русские буквы для него берутся из этого свободного шрифта.
 # Переопределяется аргументом: python ru/tools/gen_fonts.py "Другой шрифт"
 FONTIN_FACE = sys.argv[4] if len(sys.argv) > 4 else "PT Sans"
+# Донор кириллической капители для Fontin SmallCaps (AlegreyaSC-Regular/Italic.ttf в каталоге доноров)
+SMALLCAPS_FACE = "Alegreya SC"
 
 # Файл шрифта PoB -> донор кириллицы (GDI face, вес, курсив, моноширинный, капитель)
 FONTS = {
@@ -35,8 +37,9 @@ FONTS = {
 	"Bitstream Vera Sans Mono": dict(face="DejaVu Sans Mono", weight=400, mono=True),
 	"Fontin":                   dict(face=FONTIN_FACE, weight=400),
 	"Fontin Italic":            dict(face=FONTIN_FACE, weight=400, italic=True),
-	"Fontin SmallCaps":         dict(face=FONTIN_FACE, weight=400, smallcaps=True),
-	"Fontin SmallCaps Italic":  dict(face=FONTIN_FACE, weight=400, italic=True, smallcaps=True),
+	# Капитель: у донора (Alegreya SC, SIL OFL) строчные кириллические коды - настоящие капительные глифы
+	"Fontin SmallCaps":         dict(face=SMALLCAPS_FACE, weight=400, smallcaps=True),
+	"Fontin SmallCaps Italic":  dict(face=SMALLCAPS_FACE, weight=400, italic=True, smallcaps=True),
 }
 
 CODEPOINTS = (
@@ -210,10 +213,8 @@ def render_block(cfg, img, height, lines):
 	xTop, xBottom = ink_rows(img, xx, xy, xw, height)
 	xH = xBottom - xTop + 1
 	if cfg.get("smallcaps"):
-		# строчные = уменьшенные заглавные, высотой с x-высоту оригинала
-		scSize = fit_size(cfg, xH, height)
-		variants = [(size, lambda cp: cp, lambda cp: not LOWER(cp)),
-			(scSize, lambda cp: cp - 0x20 if 0x0430 <= cp <= 0x044F else 0x0401 if cp == 0x0451 else None, LOWER)]
+		# шрифт-донор сам содержит капитель на строчных кодах: пропорции капители берутся из него как есть
+		variants.append((size, lambda cp: cp, LOWER))
 	else:
 		# строчные подбираем по x-высоте (не дальше чем на 1 px от размера по заглавным),
 		# иначе кириллица выглядит мельче или крупнее латиницы

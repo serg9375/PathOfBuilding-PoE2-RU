@@ -1769,7 +1769,7 @@ gem	Metadata/Items/Gems/SkillGemAftershockChanceSupport	Aftershock I	Остат�
 gem	Metadata/Items/Gems/SkillGemAftershockChanceSupportTwo	Aftershock II	Остаточная волна II	OK	
 gem	Metadata/Items/Gems/SkillGemAhnsCitadelSupport	Ahn's Citadel	Цитадель Ахна	OK	
 gem	Metadata/Items/Gems/SkillGemAilithLineageSupport	Ailith's Chimes	Мелодия Эйлит	OK	
-gem	Metadata/Items/Gems/SkillGemAlchemistsBoon	Alchemist's Boon	Дар алхимика	FAIL	english
+gem	Metadata/Items/Gems/SkillGemAlchemistsBoon	Alchemist's Boon	Дар алхимика	OK	
 gem	Metadata/Items/Gems/SkillGemAlignmentSupport	Alignment I	Сонаправленность I	OK	
 gem	Metadata/Items/Gems/SkillGemAlignmentSupportThree	Alignment III	Сонаправленность III	OK	
 gem	Metadata/Items/Gems/SkillGemAlignmentSupportTwo	Alignment II	Сонаправленность II	OK	
@@ -1788,7 +1788,7 @@ gem	Metadata/Items/Gems/SkillGemAncestralCry	Ancestral Cry	Клич предко
 gem	Metadata/Items/Gems/SkillGemAncestralSpriits	Ancestral Spirits	Духи предков	OK	
 gem	Metadata/Items/Gems/SkillGemAncestralWarriorTotem	Ancestral Warrior Totem	Тотем-воин предков	OK	
 gem	Metadata/Items/Gems/SkillGemAncientGifts	Wildwood's Gifts	Дары Диколесья	OK	
-gem	Metadata/Items/Gems/SkillGemAnimusExchange	Animus Exchange	Обмен анимой	FAIL	english
+gem	Metadata/Items/Gems/SkillGemAnimusExchange	Animus Exchange	Обмен анимой	OK	
 gem	Metadata/Items/Gems/SkillGemAnimusSplinters	Animus Splinters	Осколки анимы	OK	
 gem	Metadata/Items/Gems/SkillGemApocalypse	Apocalypse	Апокалипсис	OK	
 gem	Metadata/Items/Gems/SkillGemArakaalisLustSupport	Arakaali's Lust	Похоть Аракаали	OK	
@@ -1808,11 +1808,11 @@ gem	Metadata/Items/Gems/SkillGemArmourDemolisherSupportTwo	Armour Demolisher II	
 gem	Metadata/Items/Gems/SkillGemArmourExplosionSupport	Armour Explosion	Взрыв брони	OK	
 gem	Metadata/Items/Gems/SkillGemArmourPiercingRounds	Armour Piercing Rounds	Бронебойные снаряды	OK	
 gem	Metadata/Items/Gems/SkillGemArmsLengthSupport	Arms Length	На длину руки	OK	
-gem	Metadata/Items/Gems/SkillGemArtilleryBallista	Artillery Ballista	Артиллерийская баллиста	FAIL	english,name,sign
+gem	Metadata/Items/Gems/SkillGemArtilleryBallista	Artillery Ballista	Артиллерийская баллиста	FAIL	name,sign
 gem	Metadata/Items/Gems/SkillGemAscendancyAlignFate	Align Fate	Совпадение судеб	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancyBleedingConcoction	Bleeding Concoction	Кровопускающая смесь	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles	Kelari's Malediction	Злословие Келари	FAIL	sign
-gem	Metadata/Items/Gems/SkillGemAscendancyElementalExpression	Elemental Expression	Выход стихии	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemAscendancyElementalExpression	Elemental Expression	Выход стихии	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemAscendancyElementalStorm	Elemental Storm	Стихийная буря	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancyEncasedInJade	Encase in Jade	Заключение в нефрите	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancyExplosiveConcoction	Explosive Concoction	Взрывная смесь	OK	
@@ -1823,7 +1823,7 @@ gem	Metadata/Items/Gems/SkillGemAscendancyMeditate	Meditate	Медитация	O
 gem	Metadata/Items/Gems/SkillGemAscendancyMomentOfVulnerability	Moment of Vulnerability	Момент уязвимости	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemAscendancyPoisonousConcoction	Acidic Concoction	Кислотная смесь	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction	Shattering Concoction	Раскалывающая смесь	OK	
-gem	Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn	Ruzhan, the Blazing Sword	Ружан, Пылающий меч	FAIL	english,numbers
+gem	Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn	Ruzhan, the Blazing Sword	Ружан, Пылающий меч	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemAscendancySummonInfernalHound	Summon Infernal Hound	Призыв адской гончей	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancySummonSandDjinn	Kelari, the Tainted Sands	Келари, Порочные пески	OK	
 gem	Metadata/Items/Gems/SkillGemAscendancySummonWaterDjinn	Navira, the Last Mirage	Навира, Последний мираж	OK	
@@ -1836,12 +1836,12 @@ gem	Metadata/Items/Gems/SkillGemAtzirisAllureSupport	Atziri's Allure	Искуш�
 gem	Metadata/Items/Gems/SkillGemAtzirisCommunionSupport	Atziri's Communion	Причастие Атзири	OK	
 gem	Metadata/Items/Gems/SkillGemAtzirisImpatienceSupport	Atziri's Impatience	Нетерпение Атзири	OK	
 gem	Metadata/Items/Gems/SkillGemAutoReloadSupport	Auto Reload	Автоматическая перезарядка	OK	
-gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	Azmerian Swarms	Рои азмири	FAIL	english
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	Azmerian Swarms	Рои азмири	OK	
 gem	Metadata/Items/Gems/SkillGemAzmerianWolf	Azmerian Wolf	Волк азмири	OK	
 gem	Metadata/Items/Gems/SkillGemBallLightning	Ball Lightning	Шаровая молния	FAIL	sign
-gem	Metadata/Items/Gems/SkillGemBarbsSupport	Barbs I	Колючки I	FAIL	english
-gem	Metadata/Items/Gems/SkillGemBarbsSupportThree	Barbs III	Колючки III	FAIL	english
-gem	Metadata/Items/Gems/SkillGemBarbsSupportTwo	Barbs II	Колючки II	FAIL	english
+gem	Metadata/Items/Gems/SkillGemBarbsSupport	Barbs I	Колючки I	OK	
+gem	Metadata/Items/Gems/SkillGemBarbsSupportThree	Barbs III	Колючки III	OK	
+gem	Metadata/Items/Gems/SkillGemBarbsSupportTwo	Barbs II	Колючки II	OK	
 gem	Metadata/Items/Gems/SkillGemBarkskin	Barkskin	Дубовая кожа	OK	
 gem	Metadata/Items/Gems/SkillGemBarrage	Barrage	Очередь	OK	
 gem	Metadata/Items/Gems/SkillGemBarrierInvocation	Barrier Invocation	Вызов барьера	OK	
@@ -1852,7 +1852,7 @@ gem	Metadata/Items/Gems/SkillGemBearRampage	Rampage	Буйство	OK
 gem	Metadata/Items/Gems/SkillGemBeheadSupport	Behead I	Обезглавливание I	OK	
 gem	Metadata/Items/Gems/SkillGemBeheadSupportTwo	Behead II	Обезглавливание II	OK	
 gem	Metadata/Items/Gems/SkillGemBerserk	Berserk	Берсерк	OK	
-gem	Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport	Bhatair's Vengeance	Возмездие Батира	FAIL	english
+gem	Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport	Bhatair's Vengeance	Возмездие Батира	OK	
 gem	Metadata/Items/Gems/SkillGemBiddingSupport	Bidding I	Приказание I	OK	
 gem	Metadata/Items/Gems/SkillGemBiddingSupportThree	Bidding III	Приказание III	OK	
 gem	Metadata/Items/Gems/SkillGemBiddingSupportTwo	Bidding II	Приказание II	OK	
@@ -1872,9 +1872,9 @@ gem	Metadata/Items/Gems/SkillGemBlindsideSupport	Blindside	Удар враспл
 gem	Metadata/Items/Gems/SkillGemBlinkReservation	Blink	Скачок	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemBloodBoil	Blood Boil	Кипящая кровь	OK	
 gem	Metadata/Items/Gems/SkillGemBloodFountainSupport	Font of Blood	Купель крови	OK	
-gem	Metadata/Items/Gems/SkillGemBloodHunt	Blood Hunt	Кровавая охота	FAIL	english
+gem	Metadata/Items/Gems/SkillGemBloodHunt	Blood Hunt	Кровавая охота	OK	
 gem	Metadata/Items/Gems/SkillGemBloodMagicSupport	Lifetap	Жизнеотвод	OK	
-gem	Metadata/Items/Gems/SkillGemBloodhoundsMark	Bloodhound's Mark	Метка кровавой гончей	FAIL	english
+gem	Metadata/Items/Gems/SkillGemBloodhoundsMark	Bloodhound's Mark	Метка кровавой гончей	OK	
 gem	Metadata/Items/Gems/SkillGemBloodlustSupport	Bloodlust	Кровожадность	OK	
 gem	Metadata/Items/Gems/SkillGemBoneBlast	Bone Blast	Костяной взрыв	OK	
 gem	Metadata/Items/Gems/SkillGemBoneCage	Bone Cage	Костяная клетка	FAIL	sign
@@ -1915,11 +1915,11 @@ gem	Metadata/Items/Gems/SkillGemCastOnCriticalStrike	Cast on Critical	Сотво
 gem	Metadata/Items/Gems/SkillGemCastOnDodge	Cast on Dodge	Сотворение чар при кувырке	OK	
 gem	Metadata/Items/Gems/SkillGemCastOnElementalAilment	Cast on Elemental Ailment	Сотворение чар при стихийном состоянии	OK	
 gem	Metadata/Items/Gems/SkillGemCastOnMeleeKill	Cast on Melee Kill	Сотворение чар при убийстве в ближнем бою	OK	
-gem	Metadata/Items/Gems/SkillGemCastOnMeleeStun	Cast on Melee Stun	Сотворение чар при оглушении в ближнем бою	FAIL	english
+gem	Metadata/Items/Gems/SkillGemCastOnMeleeStun	Cast on Melee Stun	Сотворение чар при оглушении в ближнем бою	OK	
 gem	Metadata/Items/Gems/SkillGemCastOnMinionDeath	Cast on Minion Death	Сотворение чар при смерти приспешников	OK	
 gem	Metadata/Items/Gems/SkillGemCatalysingElementsSupport	Catalysing Elements	Катализирующие стихии	OK	
 gem	Metadata/Items/Gems/SkillGemCatharsisSupport	Catharsis	Катарсис	OK	
-gem	Metadata/Items/Gems/SkillGemCathasBrillianceSupport	Catha's Brilliance	Великолепие Каты	FAIL	english
+gem	Metadata/Items/Gems/SkillGemCathasBrillianceSupport	Catha's Brilliance	Великолепие Каты	OK	
 gem	Metadata/Items/Gems/SkillGemChainSupport	Chain I	Цепь I	OK	
 gem	Metadata/Items/Gems/SkillGemChainSupportThree	Chain III	Цепь III	OK	
 gem	Metadata/Items/Gems/SkillGemChainSupportTwo	Chain II	Цепь II	OK	
@@ -1941,8 +1941,8 @@ gem	Metadata/Items/Gems/SkillGemCirelsCultivationSupport	Cirel's Cultivation	К�
 gem	Metadata/Items/Gems/SkillGemClaritySupport	Clarity I	Ясность ума I	OK	
 gem	Metadata/Items/Gems/SkillGemClaritySupportTwo	Clarity II	Ясность ума II	OK	
 gem	Metadata/Items/Gems/SkillGemClashSupport	Clash	Стычка	OK	
-gem	Metadata/Items/Gems/SkillGemCloseCombatSupport	Close Combat I	Бой вплотную I	FAIL	english,numbers
-gem	Metadata/Items/Gems/SkillGemCloseCombatSupportTwo	Close Combat II	Бой вплотную II	FAIL	english,numbers
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupport	Close Combat I	Бой вплотную I	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupportTwo	Close Combat II	Бой вплотную II	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemClusterGrenade	Cluster Grenade	Кластерная граната	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemCoilingBolts	Coiling Bolts	Петляющие снаряды	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemColdExposureSupport	Cold Exposure	Восприимчивость к холоду	OK	
@@ -1964,14 +1964,14 @@ gem	Metadata/Items/Gems/SkillGemConcussiveRunesSupport	Concussive Runes	Сотр
 gem	Metadata/Items/Gems/SkillGemConcussiveSpellsSupport	Concussive Spells	Сотрясающие чары	OK	
 gem	Metadata/Items/Gems/SkillGemConductiveRunes	Conductive Runes	Проводящие руны	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemConsideredCastingSupport	Considered Casting	Вдумчивое сотворение	OK	
-gem	Metadata/Items/Gems/SkillGemContagion	Contagion	Инфекция	FAIL	english
+gem	Metadata/Items/Gems/SkillGemContagion	Contagion	Инфекция	OK	
 gem	Metadata/Items/Gems/SkillGemControlledDestructionSupport	Controlled Destruction	Контролируемое разрушение	OK	
 gem	Metadata/Items/Gems/SkillGemControlledHazardSupport	Controlled Hazard	Управляемые помехи	OK	
 gem	Metadata/Items/Gems/SkillGemConvalescence	Convalescence	Оздоровление	OK	
 gem	Metadata/Items/Gems/SkillGemCoolHeadedSupport	Cool Headed	Хладнокровие	OK	
 gem	Metadata/Items/Gems/SkillGemCooldownRecoverySupport	Cooldown Recovery I	Ускорение перезарядки I	OK	
 gem	Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo	Cooldown Recovery II	Ускорение перезарядки II	OK	
-gem	Metadata/Items/Gems/SkillGemCorpseCloud	Decompose	Разложение	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemCorpseCloud	Decompose	Разложение	OK	
 gem	Metadata/Items/Gems/SkillGemCorpseConservationSupport	Corpse Conservation	Сохранение трупов	OK	
 gem	Metadata/Items/Gems/SkillGemCorrosion	Corrosion	Коррозия	OK	
 gem	Metadata/Items/Gems/SkillGemCorruptingCrySupport	Corrupting Cry I	Оскверняющий клич I	OK	
@@ -1988,7 +1988,7 @@ gem	Metadata/Items/Gems/SkillGemCrescendoSupportTwo	Crescendo II	Крещенд�
 gem	Metadata/Items/Gems/SkillGemCrossbowRequiem	Requiem	Реквием	OK	
 gem	Metadata/Items/Gems/SkillGemCrushingFear	Crushing Fear	Сокрушающий страх	OK	
 gem	Metadata/Items/Gems/SkillGemCrystallineShardsSupport	Crystalline Shards	Кристальные осколки	OK	
-gem	Metadata/Items/Gems/SkillGemCullTheWeak	Cull The Weak	Добивание слабых	FAIL	english
+gem	Metadata/Items/Gems/SkillGemCullTheWeak	Cull The Weak	Добивание слабых	OK	
 gem	Metadata/Items/Gems/SkillGemCullingStrikeSupport	Culling Strike I	Добивание I	OK	
 gem	Metadata/Items/Gems/SkillGemCullingStrikeSupportTwo	Culling Strike II	Добивание II	OK	
 gem	Metadata/Items/Gems/SkillGemCulminationSupport	Culmination I	Кульминация I	OK	
@@ -2015,7 +2015,7 @@ gem	Metadata/Items/Gems/SkillGemDefianceBanner	Defiance Banner	Знамя неп
 gem	Metadata/Items/Gems/SkillGemDefySupport	Defy I	Неповиновение I	OK	
 gem	Metadata/Items/Gems/SkillGemDefySupportTwo	Defy II	Неповиновение II	OK	
 gem	Metadata/Items/Gems/SkillGemDelayedGratificationSupport	Delayed Gratification	Отложенная награда	OK	
-gem	Metadata/Items/Gems/SkillGemDelayedReactionSupport	Delayed Reaction	Задержка срабатывания	FAIL	english
+gem	Metadata/Items/Gems/SkillGemDelayedReactionSupport	Delayed Reaction	Задержка срабатывания	OK	
 gem	Metadata/Items/Gems/SkillGemDeliberationSupport	Deliberation	Целеустремлённость	OK	
 gem	Metadata/Items/Gems/SkillGemDemonForm	Demon Form	Форма демона	OK	
 gem	Metadata/Items/Gems/SkillGemDerangeSupport	Derange	Разлад	OK	
@@ -2023,7 +2023,7 @@ gem	Metadata/Items/Gems/SkillGemDespair	Despair	Отчаяние	OK
 gem	Metadata/Items/Gems/SkillGemDetonateDead	Detonate Dead	Подрыв трупа	OK	
 gem	Metadata/Items/Gems/SkillGemDetonateLiving	Detonate Living	Взрывная агония	OK	
 gem	Metadata/Items/Gems/SkillGemDetonateMinion	Detonate Minion	Взрыв приспешника	FAIL	sign
-gem	Metadata/Items/Gems/SkillGemDetonatingArrow	Detonating Arrow	Взрывная стрела	FAIL	english
+gem	Metadata/Items/Gems/SkillGemDetonatingArrow	Detonating Arrow	Взрывная стрела	OK	
 gem	Metadata/Items/Gems/SkillGemDiallasDesireSupport	Dialla's Desire	Желание Диаллы	OK	
 gem	Metadata/Items/Gems/SkillGemDirestrikeSupport	Direstrike I	Отчаянный удар I	OK	
 gem	Metadata/Items/Gems/SkillGemDirestrikeSupportTwo	Direstrike II	Отчаянный удар II	OK	
@@ -2054,7 +2054,7 @@ gem	Metadata/Items/Gems/SkillGemElementalFocusSupport	Elemental Focus	Конце
 gem	Metadata/Items/Gems/SkillGemElementalInvocation	Elemental Invocation	Вызов стихии	OK	
 gem	Metadata/Items/Gems/SkillGemElementalSundering	Elemental Sundering	Стихийный раскол	OK	
 gem	Metadata/Items/Gems/SkillGemElementalWeakness	Elemental Weakness	Уязвимость к стихиям	OK	
-gem	Metadata/Items/Gems/SkillGemEmberFusillade	Ember Fusillade	Янтарный шквал	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	Ember Fusillade	Янтарный шквал	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemEmbitterSupport	Embitter	Охлаждение	OK	
 gem	Metadata/Items/Gems/SkillGemEmergencyReload	Emergency Reload	Экстренная перезарядка	OK	
 gem	Metadata/Items/Gems/SkillGemEmpoweredCullSupport	Murderous Intent	Умышленное убийство	OK	
@@ -2101,14 +2101,14 @@ gem	Metadata/Items/Gems/SkillGemFallingThunder	Falling Thunder	Раскаты г
 gem	Metadata/Items/Gems/SkillGemFanTheFlamesSupport	Fan The Flames	Раздувшееся пламя	OK	
 gem	Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo	Fan The Flames II	Раздувшееся пламя II	OK	
 gem	Metadata/Items/Gems/SkillGemFangsOfFrost	Fangs of Frost	Ледяные клыки	OK	
-gem	Metadata/Items/Gems/SkillGemFarCombatSupport	Longshot I	Дальний выстрел I	FAIL	english,numbers
-gem	Metadata/Items/Gems/SkillGemFarCombatSupportTwo	Longshot II	Дальний выстрел II	FAIL	english,numbers
+gem	Metadata/Items/Gems/SkillGemFarCombatSupport	Longshot I	Дальний выстрел I	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemFarCombatSupportTwo	Longshot II	Дальний выстрел II	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemFeastOfFlesh	Feast of Flesh	Пир плоти	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemFeedingFrenzySupport	Feeding Frenzy I	Голодное остервенение I	OK	
 gem	Metadata/Items/Gems/SkillGemFeedingFrenzySupportTwo	Feeding Frenzy II	Голодное остервенение II	OK	
 gem	Metadata/Items/Gems/SkillGemFeralInvocation	Feral Invocation	Вызов дикости	OK	
 gem	Metadata/Items/Gems/SkillGemFerociousRoar	Ferocious Roar	Свирепый рёв	OK	
-gem	Metadata/Items/Gems/SkillGemFerocitySupport	Ferocity	Дикость	FAIL	english
+gem	Metadata/Items/Gems/SkillGemFerocitySupport	Ferocity	Дикость	OK	
 gem	Metadata/Items/Gems/SkillGemFieryDeathSupport	Fiery Death	Пламенная смерть	OK	
 gem	Metadata/Items/Gems/SkillGemFireExposureSupport	Fire Exposure	Восприимчивость к огню	OK	
 gem	Metadata/Items/Gems/SkillGemFireMasterySupport	Fire Mastery	Мастерство огня	OK	
@@ -2153,9 +2153,9 @@ gem	Metadata/Items/Gems/SkillGemFrostfireSupport	Frostfire	Из холода в 
 gem	Metadata/Items/Gems/SkillGemFrostflameNova	Frostflame Nova	Кольцо морозного пламени	OK	
 gem	Metadata/Items/Gems/SkillGemFrozenLocus	Frozen Locus	Направленная заморозка	OK	
 gem	Metadata/Items/Gems/SkillGemFrozenSpiteSupport	Frozen Spite	Замёрзший гнев	FAIL	sign
-gem	Metadata/Items/Gems/SkillGemFulmination	Fulmination	Громы и молнии	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemFulmination	Fulmination	Громы и молнии	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemFuriousSlam	Furious Slam	Яростный удар	OK	
-gem	Metadata/Items/Gems/SkillGemFuturePast	Future-Past	Прошлое и будущее	FAIL	english
+gem	Metadata/Items/Gems/SkillGemFuturePast	Future-Past	Прошлое и будущее	OK	
 gem	Metadata/Items/Gems/SkillGemGalvanicField	Galvanic Field	Электризующее поле	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemGalvanicShards	Galvanic Shards	Электризующие осколки	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemGambleshotSupport	Gambleshot	Выстрел наудачу	OK	
@@ -2165,7 +2165,7 @@ gem	Metadata/Items/Gems/SkillGemGatheringStorm	Gathering Storm	Грядущая 
 gem	Metadata/Items/Gems/SkillGemGelidPalm	Gelid Palm	Ледяная длань	OK	
 gem	Metadata/Items/Gems/SkillGemGeminiSurge	Gemini Surge	Всплеск Близнецов	OK	
 gem	Metadata/Items/Gems/SkillGemGhostDance	Ghost Dance	Призрачный танец	OK	
-gem	Metadata/Items/Gems/SkillGemGlacialBolt	Glacial Bolt	Леденящий болт	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemGlacialBolt	Glacial Bolt	Леденящий болт	OK	
 gem	Metadata/Items/Gems/SkillGemGlacialCascade	Glacial Cascade	Ледяной каскад	OK	
 gem	Metadata/Items/Gems/SkillGemGlacialLance	Glacial Lance	Леденящее копьё	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemGlacierSupport	Glacier	Ледник	OK	
@@ -2183,7 +2183,7 @@ gem	Metadata/Items/Gems/SkillGemHardyTotemsSupportThree	Tawhoa's Tending	Заб�
 gem	Metadata/Items/Gems/SkillGemHardyTotemsSupportTwo	Hardy Totems II	Прочные тотемы II	OK	
 gem	Metadata/Items/Gems/SkillGemHayoxisFulminationSupport	Hayoxi's Fulmination	Взрыв Хайоши	OK	
 gem	Metadata/Items/Gems/SkillGemHealingRunesSupport	Healing Runes	Исцеляющие руны	OK	
-gem	Metadata/Items/Gems/SkillGemHeartOfIce	Heart of Ice	Ледяное сердце	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemHeartOfIce	Heart of Ice	Ледяное сердце	OK	
 gem	Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportOne	Enduring Impact I	Выносливый удар I	OK	
 gem	Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportTwo	Enduring Impact II	Выносливый удар II	OK	
 gem	Metadata/Items/Gems/SkillGemHeftSupport	Heft	Тяжесть	OK	
@@ -2201,14 +2201,14 @@ gem	Metadata/Items/Gems/SkillGemHerbalismSupport	Herbalism I	Травничес�
 gem	Metadata/Items/Gems/SkillGemHerbalismSupportTwo	Herbalism II	Травничество II	OK	
 gem	Metadata/Items/Gems/SkillGemHexBloomSupport	Hex Bloom	Расцвет порчи	OK	
 gem	Metadata/Items/Gems/SkillGemHexblast	Hexblast	Взрыв порчи	OK	
-gem	Metadata/Items/Gems/SkillGemHighVelocityRounds	High Velocity Rounds	Высокоскоростные снаряды	FAIL	english
+gem	Metadata/Items/Gems/SkillGemHighVelocityRounds	High Velocity Rounds	Высокоскоростные снаряды	OK	
 gem	Metadata/Items/Gems/SkillGemHisFoulEmergence	His Foul Emergence	Его гиблое явление	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemHisWinnowingFlame	His Winnowing Flame	Его овеивающее пламя	OK	
 gem	Metadata/Items/Gems/SkillGemHitAndRunSupport	Hit and Run	Удар с разбега	OK	
 gem	Metadata/Items/Gems/SkillGemHollowFocus	Hollow Focus	Гулкая концентрация	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemHollowForm	Hollow Form	Полая форма	OK	
 gem	Metadata/Items/Gems/SkillGemHollowResonance	Hollow Resonance	Гулкий резонанс	OK	
-gem	Metadata/Items/Gems/SkillGemHollowShell	Hollow Shell	Пустая оболочка	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemHollowShell	Hollow Shell	Пустая оболочка	OK	
 gem	Metadata/Items/Gems/SkillGemHolyDescentSupport	Holy Descent	Священное сошествие	OK	
 gem	Metadata/Items/Gems/SkillGemHourglassSupport	Hourglass	Песочные часы	OK	
 gem	Metadata/Items/Gems/SkillGemHulkingMinionsSupport	Hulking Minions	Громадные приспешники	OK	
@@ -2221,7 +2221,7 @@ gem	Metadata/Items/Gems/SkillGemIceShards	Ice Shards	Ледяные осколк
 gem	Metadata/Items/Gems/SkillGemIceShot	Ice Shot	Ледяной выстрел	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemIceStrike	Ice Strike	Ледяной удар	OK	
 gem	Metadata/Items/Gems/SkillGemIceTippedArrows	Ice-Tipped Arrows	Льдистые стрелы	FAIL	sign
-gem	Metadata/Items/Gems/SkillGemIcestorm	Icestorm	Ледяной шторм	FAIL	english
+gem	Metadata/Items/Gems/SkillGemIcestorm	Icestorm	Ледяной шторм	OK	
 gem	Metadata/Items/Gems/SkillGemIcicleSupport	Icicle	Сосулька	OK	
 gem	Metadata/Items/Gems/SkillGemIgniteDurationSupport	Eternal Flame I	Вечное пламя I	OK	
 gem	Metadata/Items/Gems/SkillGemIgniteDurationSupportThree	Eternal Flame III	Вечное пламя III	OK	
@@ -2234,7 +2234,7 @@ gem	Metadata/Items/Gems/SkillGemImpactShockwaveSupport	Impact Shockwave	Удар
 gem	Metadata/Items/Gems/SkillGemImpaleSupport	Impale	Прокол	OK	
 gem	Metadata/Items/Gems/SkillGemImpendingDoomSupport	Impending Doom	Обречённость	OK	
 gem	Metadata/Items/Gems/SkillGemImpurity	Impurity	Спасение от хаоса	OK	
-gem	Metadata/Items/Gems/SkillGemIncendiaryShot	Incendiary Shot	Поджигающий выстрел	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemIncendiaryShot	Incendiary Shot	Поджигающий выстрел	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemIncinerate	Incinerate	Испепеление	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemIncisionSupport	Incision	Разрез	OK	
 gem	Metadata/Items/Gems/SkillGemIncreaseLimitSupport	Overabundance I	Переизбыток I	OK	
@@ -2243,9 +2243,9 @@ gem	Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport	Supercritical	С�
 gem	Metadata/Items/Gems/SkillGemInevitableAgony	Inevitable Agony	Неизбежная агония	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemInevitableCriticalsSupport	Inexorable Critical I	Неотвратимые критические удары I	OK	
 gem	Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo	Inexorable Critical II	Неотвратимые критические удары II	OK	
-gem	Metadata/Items/Gems/SkillGemInfernalLegionSupport	Infernal Legion I	Пылающий легион I	FAIL	english
-gem	Metadata/Items/Gems/SkillGemInfernalLegionSupportThree	Infernal Legion III	Пылающий легион III	FAIL	english
-gem	Metadata/Items/Gems/SkillGemInfernalLegionSupportTwo	Infernal Legion II	Пылающий легион II	FAIL	english
+gem	Metadata/Items/Gems/SkillGemInfernalLegionSupport	Infernal Legion I	Пылающий легион I	OK	
+gem	Metadata/Items/Gems/SkillGemInfernalLegionSupportThree	Infernal Legion III	Пылающий легион III	OK	
+gem	Metadata/Items/Gems/SkillGemInfernalLegionSupportTwo	Infernal Legion II	Пылающий легион II	OK	
 gem	Metadata/Items/Gems/SkillGemInfernallCry	Infernal Cry	Клич преисподней	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemInnervateSupport	Innervate	Возбуждение	OK	
 gem	Metadata/Items/Gems/SkillGemIntenseAgonySupport	Intense Agony	Интенсивная агония	OK	
@@ -2256,7 +2256,7 @@ gem	Metadata/Items/Gems/SkillGemJaggedGroundSupportTwo	Jagged Ground II	Взды
 gem	Metadata/Items/Gems/SkillGemKalisasCrescendoSupport	Kalisa's Crescendo	Крещендо Калисы	OK	
 gem	Metadata/Items/Gems/SkillGemKaomsMadnessSupport	Kaom's Madness	Безумие Каома	OK	
 gem	Metadata/Items/Gems/SkillGemKhatalsRejuvenationSupport	Khatal's Rejuvenation	Оживление Хаталя	OK	
-gem	Metadata/Items/Gems/SkillGemKillingPalm	Killing Palm	Смертельная длань	FAIL	english
+gem	Metadata/Items/Gems/SkillGemKillingPalm	Killing Palm	Смертельная длань	OK	
 gem	Metadata/Items/Gems/SkillGemKnockbackSupport	Knockback	Отбрасывание	OK	
 gem	Metadata/Items/Gems/SkillGemKnockbackWaveSupport	Wind Wave	Воздушная волна	OK	
 gem	Metadata/Items/Gems/SkillGemKulemaksDominionSupport	Kulemak's Dominion	Господство Кулемака	OK	
@@ -2279,7 +2279,7 @@ gem	Metadata/Items/Gems/SkillGemLightningExposureSupport	Lightning Exposure	Во
 gem	Metadata/Items/Gems/SkillGemLightningMasterySupport	Lightning Mastery	Мастерство молнии	OK	
 gem	Metadata/Items/Gems/SkillGemLightningPenetrationSupport	Lightning Penetration	Пронизывающие молнии	OK	
 gem	Metadata/Items/Gems/SkillGemLightningRod	Lightning Rod	Громоотвод	OK	
-gem	Metadata/Items/Gems/SkillGemLightningSpear	Lightning Spear	Копьё молнии	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemLightningSpear	Lightning Spear	Копьё молнии	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemLightningWarp	Lightning Warp	Грозовой переход	OK	
 gem	Metadata/Items/Gems/SkillGemLingeringIllusion	Lingering Illusion	Временная иллюзия	OK	
 gem	Metadata/Items/Gems/SkillGemLivingBombPlayer	Living Bomb	Живая бомба	OK	
@@ -2318,7 +2318,7 @@ gem	Metadata/Items/Gems/SkillGemMedvedsFellingSupport	Medved's Felling	Неис�
 gem	Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport	Heavy Swing	Тяжёлый замах	OK	
 gem	Metadata/Items/Gems/SkillGemMetaDeadeyeMarks	Called Shots	Точные попадания	OK	
 gem	Metadata/Items/Gems/SkillGemMetaSpellTotem	Spell Totem	Колдующий тотем	OK	
-gem	Metadata/Items/Gems/SkillGemMidnightStar	Midnight Zenith	Зенит полуночи	FAIL	english
+gem	Metadata/Items/Gems/SkillGemMidnightStar	Midnight Zenith	Зенит полуночи	OK	
 gem	Metadata/Items/Gems/SkillGemMinionInstabilitySupport	Minion Instability	Нестабильность приспешников	OK	
 gem	Metadata/Items/Gems/SkillGemMinionMasterySupport	Minion Mastery	Мастерство приспешников	OK	
 gem	Metadata/Items/Gems/SkillGemMinionMeleeSplashSupport	Minion Splash I	Удар по площади приспешников I	OK	
@@ -2347,7 +2347,7 @@ gem	Metadata/Items/Gems/SkillGemNightfallShieldThrow	Soaring Midnight	Парящ
 gem	Metadata/Items/Gems/SkillGemNimbleReloadSupport	Nimble Reload	Ловкая перезарядка	OK	
 gem	Metadata/Items/Gems/SkillGemNovaProjectilesSupport	Nova Projectiles I	Кольцо снарядов I	OK	
 gem	Metadata/Items/Gems/SkillGemNovaProjectilesTwoSupport	Nova Projectiles II	Кольцо снарядов II	OK	
-gem	Metadata/Items/Gems/SkillGemOilBarrage	Oil Barrage	Масляная очередь	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemOilBarrage	Oil Barrage	Масляная очередь	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemOilGrenade	Oil Grenade	Масляная граната	OK	
 gem	Metadata/Items/Gems/SkillGemOisinsOathSupport	Oisin's Oath	Клятва Исина	OK	
 gem	Metadata/Items/Gems/SkillGemOlrothsConvictionSupport	Olroth's Conviction	Убеждённость Олрота	OK	
@@ -2378,7 +2378,7 @@ gem	Metadata/Items/Gems/SkillGemPietysMercySupport	Dominus' Grasp	Хватка �
 gem	Metadata/Items/Gems/SkillGemPinSupport	Pin I	Пригвождение I	OK	
 gem	Metadata/Items/Gems/SkillGemPinSupportThree	Pin III	Пригвождение III	OK	
 gem	Metadata/Items/Gems/SkillGemPinSupportTwo	Pin II	Пригвождение II	OK	
-gem	Metadata/Items/Gems/SkillGemPinnacleOfPower	Pinnacle of Power	Вершина мощи	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemPinnacleOfPower	Pinnacle of Power	Вершина мощи	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemPinpointCritical	Pinpoint Critical	Точечные критические удары	OK	
 gem	Metadata/Items/Gems/SkillGemPlagueBearer	Plague Bearer	Носитель чумы	OK	
 gem	Metadata/Items/Gems/SkillGemPlasmaBlast	Plasma Blast	Плазменный заряд	FAIL	sign
@@ -2458,23 +2458,23 @@ gem	Metadata/Items/Gems/SkillGemRefutation	Refutation	Отвержение	FAIL	
 gem	Metadata/Items/Gems/SkillGemReinforcedTotemsSupport	Reinforced Totems I	Укреплённые тотемы I	OK	
 gem	Metadata/Items/Gems/SkillGemReinforcedTotemsSupportTwo	Reinforced Totems II	Укреплённые тотемы II	OK	
 gem	Metadata/Items/Gems/SkillGemRelentlessRageSupport	Relentless Rage	Неослабная свирепость	OK	
-gem	Metadata/Items/Gems/SkillGemRemnantPotencySupport	Remnant Potency I	Сила сгустков I	FAIL	english
-gem	Metadata/Items/Gems/SkillGemRemnantPotencySupportThree	Remnant Potency III	Сила сгустков III	FAIL	english
-gem	Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo	Remnant Potency II	Сила сгустков II	FAIL	english
+gem	Metadata/Items/Gems/SkillGemRemnantPotencySupport	Remnant Potency I	Сила сгустков I	OK	
+gem	Metadata/Items/Gems/SkillGemRemnantPotencySupportThree	Remnant Potency III	Сила сгустков III	OK	
+gem	Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo	Remnant Potency II	Сила сгустков II	OK	
 gem	Metadata/Items/Gems/SkillGemRemnantsOfKalguur	Remnants of Kalguur	Реликты Калгуура	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemRendingApexSupport	Rending Apex	Разрушительный финал	OK	
 gem	Metadata/Items/Gems/SkillGemRepulsion	Repulsion	Отталкивание	OK	
 gem	Metadata/Items/Gems/SkillGemResonatingShield	Resonating Shield	Резонирующий щит	OK	
 gem	Metadata/Items/Gems/SkillGemRetaliateSupport	Retaliate I	Отмщение I	OK	
 gem	Metadata/Items/Gems/SkillGemRetaliateSupportTwo	Retaliate II	Отмщение II	OK	
-gem	Metadata/Items/Gems/SkillGemRetreatSupport	Retreat I	Отступление I	FAIL	client_no_ru,numbers
-gem	Metadata/Items/Gems/SkillGemRetreatSupportThree	Retreat III	Отступление III	FAIL	client_no_ru,numbers
-gem	Metadata/Items/Gems/SkillGemRetreatSupportTwo	Retreat II	Отступление II	FAIL	client_no_ru,numbers
+gem	Metadata/Items/Gems/SkillGemRetreatSupport	Retreat I	Отступление I	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemRetreatSupportThree	Retreat III	Отступление III	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemRetreatSupportTwo	Retreat II	Отступление II	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemReverberateSupport	Reverberate	Реверберация	OK	
 gem	Metadata/Items/Gems/SkillGemRhoaMount	Rhoa Mount	Ездовой роа	OK	
 gem	Metadata/Items/Gems/SkillGemRighteousDescent	Righteous Descent	Праведное нисхождение	OK	
 gem	Metadata/Items/Gems/SkillGemRigwaldsFerocitySupport	Rigwald's Ferocity	Свирепость Ригвальда	OK	
-gem	Metadata/Items/Gems/SkillGemRipSupport	Rip	Вырывание	FAIL	english
+gem	Metadata/Items/Gems/SkillGemRipSupport	Rip	Вырывание	OK	
 gem	Metadata/Items/Gems/SkillGemRitualSacrifice	Ritual Sacrifice	Ритуальное жертвоприношение	OK	
 gem	Metadata/Items/Gems/SkillGemRitualisticCurseSupport	Ritualistic Curse	Ритуальное проклятие	OK	
 gem	Metadata/Items/Gems/SkillGemRollingMagma	Rolling Magma	Ползучая магма	FAIL	sign
@@ -2488,14 +2488,14 @@ gem	Metadata/Items/Gems/SkillGemRunicTempering	Runic Tempering	Рунная за
 gem	Metadata/Items/Gems/SkillGemRuptureSupport	Rupture	Разрывание	OK	
 gem	Metadata/Items/Gems/SkillGemRustedSpikesSupport	Rusted Spikes	Ржавые шипы	OK	
 gem	Metadata/Items/Gems/SkillGemRuthlessSupport	Ruthless	Беспощадный режим	OK	
-gem	Metadata/Items/Gems/SkillGemSacrifice	Sacrifice	Принести жертву	FAIL	english
+gem	Metadata/Items/Gems/SkillGemSacrifice	Sacrifice	Принести жертву	OK	
 gem	Metadata/Items/Gems/SkillGemSacrificialLambSupport	Sacrificial Lamb I	Агнец на заклание I	OK	
 gem	Metadata/Items/Gems/SkillGemSacrificialLambSupportTwo	Sacrificial Lamb II	Агнец на заклание II	OK	
 gem	Metadata/Items/Gems/SkillGemSacrificialOfferingSupport	Sacrificial Offering	Жертвенное подношение	OK	
-gem	Metadata/Items/Gems/SkillGemSalvoSupport	Salvo	Шквал	FAIL	english
+gem	Metadata/Items/Gems/SkillGemSalvoSupport	Salvo	Шквал	OK	
 gem	Metadata/Items/Gems/SkillGemSanguineRevelry	Sanguine Revelry	Багровый пир	OK	
-gem	Metadata/Items/Gems/SkillGemSavageFury	Savage Fury	Дикая ярость	FAIL	english
-gem	Metadata/Items/Gems/SkillGemScatteringCalamity	His Scattering Calamity	Его разметающее бедствие	FAIL	english,sign
+gem	Metadata/Items/Gems/SkillGemSavageFury	Savage Fury	Дикая ярость	OK	
+gem	Metadata/Items/Gems/SkillGemScatteringCalamity	His Scattering Calamity	Его разметающее бедствие	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemScavengedPlating	Scavenged Plating	Переработанная броня	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemScouringFlame	Scouring Flame	Очищающее пламя	OK	
 gem	Metadata/Items/Gems/SkillGemSecondWindSupport	Second Wind I	Второе дыхание I	OK	
@@ -2516,8 +2516,8 @@ gem	Metadata/Items/Gems/SkillGemShockGrenade	Voltaic Grenade	Электриче�
 gem	Metadata/Items/Gems/SkillGemShockSupport	Shock	Шок	OK	
 gem	Metadata/Items/Gems/SkillGemShockburstRounds	Shockburst Rounds	Электровспышечные снаряды	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemShockchainArrow	Shockchain Arrow	Стрела цепной молнии	OK	
-gem	Metadata/Items/Gems/SkillGemShockingLeapSupport	Shocking Leap	Шокирующий прыжок	FAIL	english
-gem	Metadata/Items/Gems/SkillGemShockingRiftSupport	Electromagnetism	Электромагнетизм	FAIL	english
+gem	Metadata/Items/Gems/SkillGemShockingLeapSupport	Shocking Leap	Шокирующий прыжок	OK	
+gem	Metadata/Items/Gems/SkillGemShockingRiftSupport	Electromagnetism	Электромагнетизм	OK	
 gem	Metadata/Items/Gems/SkillGemShockwaveTotem	Shockwave Totem	Сотрясающий тотем	OK	
 gem	Metadata/Items/Gems/SkillGemShortFuseSupport	Short Fuse I	Короткий запал I	OK	
 gem	Metadata/Items/Gems/SkillGemShortFuseSupportTwo	Short Fuse II	Короткий запал II	OK	
@@ -2568,8 +2568,8 @@ gem	Metadata/Items/Gems/SkillGemStarbornOnslaught	Starborn Onslaught	Звёзд�
 gem	Metadata/Items/Gems/SkillGemStaticShocksSupport	Static Shocks	Статический шок	OK	
 gem	Metadata/Items/Gems/SkillGemSteadfastSupport	Steadfast I	Устойчивость I	OK	
 gem	Metadata/Items/Gems/SkillGemSteadfastSupportTwo	Steadfast II	Устойчивость II	OK	
-gem	Metadata/Items/Gems/SkillGemStoicismSupport	Stoicism I	Стоицизм I	FAIL	english,numbers
-gem	Metadata/Items/Gems/SkillGemStoicismSupportTwo	Stoicism II	Стоицизм II	FAIL	english,numbers
+gem	Metadata/Items/Gems/SkillGemStoicismSupport	Stoicism I	Стоицизм I	FAIL	numbers
+gem	Metadata/Items/Gems/SkillGemStoicismSupportTwo	Stoicism II	Стоицизм II	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemStompingGroundSupport	Stomping Ground	Топотун	OK	
 gem	Metadata/Items/Gems/SkillGemStormLance	Storm Lance	Штормовое копьё	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemStormWave	Storm Wave	Штормовая волна	FAIL	sign
@@ -2586,8 +2586,8 @@ gem	Metadata/Items/Gems/SkillGemStyrnsFerocitySupport	Styrn's Ferocity	Свир�
 gem	Metadata/Items/Gems/SkillGemStyrnsMountainSupport	Styrn's Mountain	Гора Стирна	OK	
 gem	Metadata/Items/Gems/SkillGemSummonBeast	Tamed Companion	Приручённый компаньон	FAIL	name
 gem	Metadata/Items/Gems/SkillGemSummonSpectre	Summon Spectre	Призыв призрака	FAIL	name
-gem	Metadata/Items/Gems/SkillGemSunder	Sunder	Раскол	FAIL	english
-gem	Metadata/Items/Gems/SkillGemSuperchargedSlam	Supercharged Slam	Сверхмощный удар	FAIL	english
+gem	Metadata/Items/Gems/SkillGemSunder	Sunder	Раскол	OK	
+gem	Metadata/Items/Gems/SkillGemSuperchargedSlam	Supercharged Slam	Сверхмощный удар	OK	
 gem	Metadata/Items/Gems/SkillGemSupportBurstingPlague	Bursting Plague	Вспышка чумы	OK	
 gem	Metadata/Items/Gems/SkillGemSupportingFire	Supporting Fire	Огневая поддержка	OK	
 gem	Metadata/Items/Gems/SkillGemSwiftAfflictionSupport	Swift Affliction I	Стремительный недуг I	OK	
@@ -2697,21 +2697,21 @@ gem	Metadata/Items/Gems/SkillGemWildshardsSupport	Wildshards I	Шальные о
 gem	Metadata/Items/Gems/SkillGemWildshardsSupportThree	Sione's Temper	Гнев Сионы	OK	
 gem	Metadata/Items/Gems/SkillGemWildshardsSupportTwo	Wildshards II	Шальные осколки II	OK	
 gem	Metadata/Items/Gems/SkillGemWindBlast	Wind Blast	Порыв ветра	OK	
-gem	Metadata/Items/Gems/SkillGemWindDancer	Wind Dancer	Танцующий с ветром	FAIL	english
+gem	Metadata/Items/Gems/SkillGemWindDancer	Wind Dancer	Танцующий с ветром	OK	
 gem	Metadata/Items/Gems/SkillGemWindSerpentsFury	Wind Serpent's Fury	Ярость воздушного змея	OK	
 gem	Metadata/Items/Gems/SkillGemWindowOfOpportunitySupport	Window of Opportunity I	Окно возможностей I	OK	
 gem	Metadata/Items/Gems/SkillGemWindowOfOpportunitySupportTwo	Window of Opportunity II	Окно возможностей II	OK	
 gem	Metadata/Items/Gems/SkillGemWingBlast	Wing Blast	Взмах крыльев	FAIL	sign
 gem	Metadata/Items/Gems/SkillGemWither	Wither	Увядание	OK	
 gem	Metadata/Items/Gems/SkillGemWitheringPresence	Withering Presence	Истощающее присутствие	OK	
-gem	Metadata/Items/Gems/SkillGemWitheringTouchSupport	Withering Touch	Губительное прикосновение	FAIL	english
+gem	Metadata/Items/Gems/SkillGemWitheringTouchSupport	Withering Touch	Губительное прикосновение	OK	
 gem	Metadata/Items/Gems/SkillGemWolfArcticHowl	Arctic Howl	Арктический вой	OK	
 gem	Metadata/Items/Gems/SkillGemWolfCrossSlash	Cross Slash	Крестовой удар	OK	
 gem	Metadata/Items/Gems/SkillGemWolfLunarBlessing	Lunar Blessing	Лунное благословение	OK	
 gem	Metadata/Items/Gems/SkillGemWolfPack	Wolf Pack	Волчья стая	OK	
 gem	Metadata/Items/Gems/SkillGemWolfPounce	Pounce	Бросок	OK	
 gem	Metadata/Items/Gems/SkillGemWolfShred	Shred	Раздирание	FAIL	sign
-gem	Metadata/Items/Gems/SkillGemWyvernDevour	Devour	Пожирание	FAIL	english,numbers
+gem	Metadata/Items/Gems/SkillGemWyvernDevour	Devour	Пожирание	FAIL	numbers
 gem	Metadata/Items/Gems/SkillGemWyvernFlameBreath	Flame Breath	Пламенное дыхание	OK	
 gem	Metadata/Items/Gems/SkillGemWyvernRend	Rend	Рваная рана	OK	
 gem	Metadata/Items/Gems/SkillGemXibaquasRendingSupport	Xibaqua's Rending	Разрывание Шибаквы	OK	
@@ -2724,7 +2724,7 @@ gem	Metadata/Items/Gems/SkillGemZerphisLegacySupport	Zerphi's Infamy	Бессл�
 unique	Ab Aeterno, Grand Cuisses	Ab Aeterno	Извечные	OK	
 unique	Adonia's Ego, Siphoning Wand	Adonia's Ego	Эго Адонии	OK	
 unique	Aerisvane's Wings, Burnished Gauntlets	Aerisvane's Wings	Крылья Эрисвейна	OK	
-unique	Against the Darkness, Time-Lost Diamond	Against the Darkness	Противление тьме	FAIL	english
+unique	Against the Darkness, Time-Lost Diamond	Against the Darkness	Противление тьме	OK	
 unique	Alkem Eira, Blazon Crest Shield	Alkem Eira	Альким Эира	OK	
 unique	Alpha's Howl, Armoured Cap	Alpha's Howl	Вой Альфы	OK	
 unique	Amor Mandragora, Changeling Talisman	Amor Mandragora	Амор Мандрагора	OK	
@@ -2751,7 +2751,7 @@ unique	Beira's Anguish, Dousing Charm	Beira's Anguish	Боль Бейры	OK
 unique	Belly of the Beast, Explorer Armour	Belly of the Beast	Брюхо Зверя	OK	
 unique	Berek's Grip, Two-Stone Ring	Berek's Grip	Уловка Берека	OK	
 unique	Berek's Pass, Two-Stone Ring	Berek's Pass	Прыть Берека	OK	
-unique	Berek's Respite, Two-Stone Ring	Berek's Respite	Передышка Берека	FAIL	english
+unique	Berek's Respite, Two-Stone Ring	Berek's Respite	Передышка Берека	OK	
 unique	Beyond Reach, Visceral Quiver	Beyond Reach	За гранью	OK	
 unique	Bijouborne, Double Belt	Bijouborne	Цацконосец	OK	
 unique	Birth of Fury, Stone Greaves	Birth of Fury	Рождение ярости	OK	
@@ -2810,9 +2810,9 @@ unique	Crown of Eyes, Vermeil Circlet	Crown of Eyes	Корона глаз	OK
 unique	Crown of Thorns, Twig Circlet	Crown of Thorns	Терновый венец	OK	
 unique	Crown of the Pale King, Cultist Crown	Crown of the Pale King	Корона Бледного царя	OK	
 unique	Crown of the Victor, Iron Crown	Crown of the Victor	Корона победителя	OK	
-unique	Cursecarver, Acrid Wand	Cursecarver	Резчик проклятий	FAIL	english
+unique	Cursecarver, Acrid Wand	Cursecarver	Резчик проклятий	OK	
 unique	Daevata's Wind, War Spear	Daevata's Wind	Ветер Дэваты	OK	
-unique	Darkness Enthroned, Fine Belt	Darkness Enthroned	Воцарившаяся тьма	FAIL	english
+unique	Darkness Enthroned, Fine Belt	Darkness Enthroned	Воцарившаяся тьма	OK	
 unique	Darkray Vectors, Braced Sabatons	Darkray Vectors	Несущие тьму	OK	
 unique	Death Articulated, Ornate Gauntlets	Death Articulated	Суставчатая смерть	OK	
 unique	Death Rush, Emerald Ring	Death Rush	Смертельная спешка	OK	
@@ -2859,7 +2859,7 @@ unique	Fairgraves' Curse, Artillery Bow	Fairgraves' Curse	Проклятие Ф�
 unique	Feathered Fortress, Crescent Targe	Feathered Fortress	Пернатая крепость	OK	
 unique	Fireflower, Solar Amulet	Fireflower	Пламенный цветок	OK	
 unique	Fixation of Yix, Stellar Amulet	Fixation of Yix	Одержимость Ийи	OK	
-unique	Flesh Crucible, Diamond	Flesh Crucible	Горн плоти	FAIL	english
+unique	Flesh Crucible, Diamond	Flesh Crucible	Горн плоти	OK	
 unique	Font of Power, Omen Sceptre	Font of Power	Купель силы	OK	
 unique	For Utopia, Stone Charm	For Utopia	За Утопию	OK	
 unique	Forbidden Gaze, Chain Tiara	Forbidden Gaze	Запретный взор	OK	
@@ -2868,7 +2868,7 @@ unique	Forsaken Bangle, Amethyst Charm	Forsaken Bangle	Браслет отреч
 unique	Foxshade, Quilted Vest	Foxshade	Лисья тень	OK	
 unique	From Nothing, Diamond	From Nothing	Из ничего	FAIL	english
 unique	Frostbreath, Slim Mace	Frostbreath	Ледяное дыхание	OK	
-unique	Fury of the King, Ashbark Talisman	Fury of the King	Ярость Хозяина	FAIL	english
+unique	Fury of the King, Ashbark Talisman	Fury of the King	Ярость Хозяина	OK	
 unique	Gamblesprint, Embossed Boots	Gamblesprint	Дух азарта	FAIL	numbers
 unique	Geofri's Sanctuary, Revered Vestments	Geofri's Sanctuary	Прибежище Джофри	OK	
 unique	Ghostmarch, Threaded Shoes	Ghostmarch	Марш призраков	OK	
@@ -2885,20 +2885,20 @@ unique	Grand Spectrum, Ruby	Grand Spectrum	Великий образ	OK
 unique	Grand Spectrum, Sapphire	Grand Spectrum	Великий образ	OK	
 unique	Gravebind, Rope Cuffs	Gravebind	Могильные узы	OK	
 unique	Greed's Embrace, Vaal Cuirass	Greed's Embrace	Объятия жадности	OK	
-unique	Greymake, Brimmed Helm	Greymake	Серый мрак	FAIL	english
+unique	Greymake, Brimmed Helm	Greymake	Серый мрак	OK	
 unique	Grip of Kulemak, Abyssal Signet	Grip of Kulemak	Хватка Кулемака	FAIL	english
 unique	Grip of Winter, Firm Bracers	Grip of Winter	Хватка зимы	OK	
 unique	Guiding Palm of the Eye, Shrine Sceptre	Guiding Palm of the Eye	Направляющая длань ока	OK	
 unique	Guiding Palm of the Heart, Shrine Sceptre	Guiding Palm of the Heart	Направляющая длань сердца	OK	
 unique	Guiding Palm of the Mind, Shrine Sceptre	Guiding Palm of the Mind	Направляющая длань разума	OK	
-unique	Guiding Palm, Shrine Sceptre	Guiding Palm	Направляющая длань	FAIL	english
+unique	Guiding Palm, Shrine Sceptre	Guiding Palm	Направляющая длань	OK	
 unique	Hand of Wisdom and Action, Spiral Wraps	Hand of Wisdom and Action	Длань мудрости и деяния	OK	
 unique	Hateforge, Moulded Mitts	Hateforge	Кузня ненависти	OK	
 unique	Headhunter, Heavy Belt	Headhunter	Охотник за головами	OK	
 unique	Heart of the Well, Diamond	Heart of the Well	Сердце Колодца	FAIL	english
 unique	Heartbound Loop, Pearl Ring	Heartbound Loop	Сердечная связь	OK	
 unique	Heatshiver, Velvet Cap	Heatshiver	Лёд и пламень	OK	
-unique	Heroic Tragedy, Timeless Jewel	Heroic Tragedy	Трагедия героев	FAIL	english
+unique	Heroic Tragedy, Timeless Jewel	Heroic Tragedy	Трагедия героев	OK	
 unique	Hinekora's Sight, Stellar Amulet	Hinekora's Sight	Взгляд Хинекоры	OK	
 unique	Hoghunt, Felled Greatclub	Hoghunt	Кабаний промысел	OK	
 unique	Horns of Bynden, Rusted Greathelm	Horns of Bynden	Рога Биндена	FAIL	numbers
@@ -2916,7 +2916,7 @@ unique	Indigon, Magus Tiara	Indigon	Индигон	OK
 unique	Infernoclasp, Plate Belt	Infernoclasp	Адская пряжка	OK	
 unique	Ingenuity, Utility Belt	Ingenuity	Изобретательность	FAIL	name
 unique	Innsmouth, Shabby Hood	Innsmouth	Иннсмут	OK	
-unique	Ironbound, Warden Bow	Ironbound	Железное плечо	FAIL	english
+unique	Ironbound, Warden Bow	Ironbound	Железное плечо	OK	
 unique	Irongrasp, Vagabond Armour	Irongrasp	Железная хватка	OK	
 unique	Ironride, Visored Helm	Ironride	Железный наездник	OK	
 unique	Jarngreipr, Ringmail Gauntlets	Jarngreipr	Ярнгрейпр	OK	
@@ -2939,17 +2939,17 @@ unique	Ligurium Talisman, Lapis Amulet	Ligurium Talisman	Лигурский та
 unique	Liminal Coil, Twisted Wand	Liminal Coil	Световая катушка	OK	
 unique	Lioneye's Glare, Heavy Bow	Lioneye's Glare	Взор Львиного глаза	OK	
 unique	Lochtonial Caress, Tempered Mitts	Lochtonial Caress	Ласка Локтона	OK	
-unique	Loreweave, Ornate Ringmail	Loreweave	Плетение преданий	FAIL	english
+unique	Loreweave, Ornate Ringmail	Loreweave	Плетение преданий	OK	
 unique	Luminous Pace, Straw Sandals	Luminous Pace	Поступь света	OK	
 unique	Lycosidae, Rampart Tower Shield	Lycosidae	Паук-волк	OK	
-unique	Mageblood, Utility Belt	Mageblood	Волшебная кровь	FAIL	english
+unique	Mageblood, Utility Belt	Mageblood	Волшебная кровь	OK	
 unique	Mahuxotl's Machination, Omen Crest Shield	Mahuxotl's Machination	Махинации Махушотля	OK	
 unique	Maligaro's Virtuosity, Fine Bracers	Maligaro's Virtuosity	Виртуозность Малигаро	OK	
 unique	Marohi Erqi, Totemic Greatclub	Marohi Erqi	Марохи Эрки	OK	
 unique	Mask of the Sanguimancer, Face Mask	Mask of the Sanguimancer	Маска кровоманта	OK	
 unique	Mask of the Stitched Demon, Feathered Tiara	Mask of the Stitched Demon	Маска Сшитого Демона	OK	
 unique	Matsya, Crescent Quarterstaff	Matsya	Матсья	OK	
-unique	Megalomaniac, Diamond	Megalomaniac	Мания величия	FAIL	english
+unique	Megalomaniac, Diamond	Megalomaniac	Мания величия	OK	
 unique	Meginord's Girdle, Rawhide Belt	Meginord's Girdle	Ремень Мегинорда	OK	
 unique	Melting Maelstrom, Ultimate Mana Flask	Melting Maelstrom	Тающая круговерть	OK	
 unique	Merit of Service, Pelage Targe	Merit of Service	Доблесть служения	OK	
@@ -2989,12 +2989,12 @@ unique	Powertread, Hunting Shoes	Powertread	Энергоступы	OK
 unique	Pragmatism, Explorer Armour	Pragmatism	Прагматизм	OK	
 unique	Prayers for Rain, Keth Raiment	Prayers for Rain	Мольбы о дожде	OK	
 unique	Prism Guardian, Sectarian Crest Shield	Prism Guardian	Призматический страж	OK	
-unique	Prism of Belief, Diamond	Prism of Belief	Призма убеждений	FAIL	english
+unique	Prism of Belief, Diamond	Prism of Belief	Призма убеждений	OK	
 unique	Prized Pain, Iron Ring	Prized Pain	Заветная боль	OK	
 unique	Quatl's Molt, Serpentscale Coat	Quatl's Molt	Шкура Коатля	OK	
 unique	Quecholli, Crumbling Maul	Quecholli	Кечолли	OK	
 unique	Queen of the Forest, Smuggler Coat	Queen of the Forest	Царица леса	OK	
-unique	Quill Rain, Shortbow	Quill Rain	Ливень перьев	FAIL	english
+unique	Quill Rain, Shortbow	Quill Rain	Ливень перьев	OK	
 unique	Radiant Grief, Lace Hood	Radiant Grief	Светлая скорбь	OK	
 unique	Rampart Raptor, Tense Crossbow	Rampart Raptor	Хищник бастиона	OK	
 unique	Rathpith Globe, Sacred Focus	Rathpith Globe	Сфера мёртвых	OK	
@@ -3048,9 +3048,9 @@ unique	Spire of Ire, Helix Spear	Spire of Ire	Виток гнева	OK
 unique	Spiteful Floret, Nettle Talisman	Spiteful Floret	Злобное соцветие	OK	
 unique	Splinter of Lorrata, Hardwood Spear	Splinter of Lorrata	Осколок Лоратты	OK	
 unique	Splinterheart, Recurve Bow	Splinterheart	Заноза в сердце	OK	
-unique	Split Personality, Ruby	Split Personality	Раздвоение личности	FAIL	english
+unique	Split Personality, Ruby	Split Personality	Раздвоение личности	OK	
 unique	Starkonja's Head, Leatherbound Hood	Starkonja's Head	Голова Старконжи	OK	
-unique	Stone of Lazhwar, Lapis Amulet	Stone of Lazhwar	Камень Лазвара	FAIL	english
+unique	Stone of Lazhwar, Lapis Amulet	Stone of Lazhwar	Камень Лазвара	OK	
 unique	Strugglescream, Stellar Amulet	Strugglescream	Крик борьбы	OK	
 unique	Sunsplinter, Array Buckler	Sunsplinter	Осколок солнца	FAIL	english
 unique	Surefooted Sigil, Jade Amulet	Surefooted Sigil	Медальон твёрдого шага	OK	
@@ -3071,7 +3071,7 @@ unique	The Black Doubt, Hexer's Robe	The Black Doubt	Мрачные сомнен
 unique	The Black Insignia, Corsair Cap	The Black Insignia	Чёрный герб	OK	
 unique	The Blood Thorn, Wrapped Quarterstaff	The Blood Thorn	Кровавый шип	OK	
 unique	The Brass Dome, Champion Cuirass	The Brass Dome	Латунный свод	OK	
-unique	The Bringer of Rain, Decorated Helm	The Bringer of Rain	Несущий дождь	FAIL	english
+unique	The Bringer of Rain, Decorated Helm	The Bringer of Rain	Несущий дождь	OK	
 unique	The Burden of Shadows, Chiming Staff	The Burden of Shadows	Гнёт теней	OK	
 unique	The Burrower, Topaz Ring	The Burrower	Землекоп	OK	
 unique	The Coming Calamity, Heroic Armour	The Coming Calamity	Грядущее бедствие	OK	
@@ -3085,7 +3085,7 @@ unique	The Eternal Spark, Crystal Focus	The Eternal Spark	Вечная искр�
 unique	The Everlasting Gaze, Azure Amulet	The Everlasting Gaze	Вечный взор	OK	
 unique	The Fall of the Axe, Silver Charm	The Fall of the Axe	Падение топора	OK	
 unique	The Fallen Formation, Lamellar Mail	The Fallen Formation	Разбитое построение	OK	
-unique	The Flesh Poppet, Vicious Talisman	The Flesh Poppet	Кукла из плоти	FAIL	english
+unique	The Flesh Poppet, Vicious Talisman	The Flesh Poppet	Кукла из плоти	OK	
 unique	The Gnashing Sash, Wide Belt	The Gnashing Sash	Зубастый кушак	OK	
 unique	The Hammer of Faith, Giant Maul	The Hammer of Faith	Молот веры	OK	
 unique	The Hollow Mask, Hewn Mask	The Hollow Mask	Полая маска	OK	
@@ -3109,7 +3109,7 @@ unique	The Taming, Prismatic Ring	The Taming	Укрощение	OK
 unique	The Three Dragons, Solid Mask	The Three Dragons	Три дракона	OK	
 unique	The Unborn Lich, Ravenous Staff	The Unborn Lich	Нерождённый лич	FAIL	english
 unique	The Unleashed, Revered Vestments	The Unleashed	Высвобожденный	OK	
-unique	The Vertex, Tribal Mask	The Vertex	Вертекс	FAIL	english
+unique	The Vertex, Tribal Mask	The Vertex	Вертекс	OK	
 unique	The Vile Knight, Shielded Helm	The Vile Knight	Подлый рыцарь	OK	
 unique	The Wailing Wall, Effigial Tower Shield	The Wailing Wall	Стена плача	OK	
 unique	The Whispering Ice, Permafrost Staff	The Whispering Ice	Шепчущий лёд	OK	
@@ -3129,7 +3129,7 @@ unique	Twisted Empyrean, Aberrant Sledge	Twisted Empyrean	Искажённая �
 unique	Tyranny's Grip, Ironhead Spear	Tyranny's Grip	Хватка тирании	OK	
 unique	Uhtred's Chalice, Transcendent Mana Flask	Uhtred's Chalice	Чаша Утреда	OK	
 unique	Umbilicus Immortalis, Linen Belt	Umbilicus Immortalis	Умбиликус Имморталис	OK	
-unique	Undying Hate, Timeless Jewel	Undying Hate	Вечная ненависть	FAIL	english
+unique	Undying Hate, Timeless Jewel	Undying Hate	Вечная ненависть	OK	
 unique	Ungil's Harmony, Azure Amulet	Ungil's Harmony	Гармония Ангила	OK	
 unique	Valako's Roar, Topaz Charm	Valako's Roar	Рёв Валако	OK	
 unique	Valako's Vice, Plate Gauntlets	Valako's Vice	Порок Валако	OK	
