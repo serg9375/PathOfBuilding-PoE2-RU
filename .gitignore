@@ -69,3 +69,5 @@ src/Russian/Errors.log
 src/Settings.xml
 runtime/SimpleGraphic/Screenshots/
 runtime/SimpleGraphic/SimpleGraphic.cfg
+
+ru/audit/elements.tsv

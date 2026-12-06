@@ -1,4 +1,4 @@
-# Аудит перевода: пассивное дерево (все узлы), умения/камни поддержки, уникальные предметы и базы.
+﻿# Аудит перевода: пассивное дерево (все узлы), умения/камни поддержки, уникальные предметы и базы.
 #   powershell -File ru\tools\audit.ps1 [-Out ru\audit] [-Version 0_5]
 # Нужны: luajit с модулями PoB (POB_LUAJIT / POB_LUA_ROCKS, как для coverage.ps1), python, клиентские данные в ru\cache.
 # Результат в -Out: tree_nodes.tsv, tree_failures.tsv (дерево), tree_search.tsv (поиск по-русски),

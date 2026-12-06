@@ -1,0 +1,491 @@
+kind	scenes	first_scene	path	en	ru	detail
+CLIPPED	10	list/main		^xE0E070Ур. 96 Легионер каменитов	^xE0E070Ур. 96 Легионер каменитов	text=1216..1392 viewport=488..1368
+ENGLISH	1	list/popup-path		^7User settings path cannot be loaded: Access denied\\nCurrent Path: C:/does/not/exist/Path of Building/\\nIf this location is managed by OneDrive, navigate to that folder and manually try\\nto open Settings.xml in a text editor before re-opening Path of Building\\nOtherwise, specify a new location for your Settings.xml:	^7Не удаётся загрузить путь к пользовательским настройкам: Отказано в доступе\\nТекущий путь: C:/does/not/exist/Path of Building/\\nЕсли это расположение управляется OneDrive, откройте эту папку и вручную попробуйте\\nоткрыть Settings.xml в текстовом редакторе, прежде чем снова запускать Path of Building\\nИначе укажите новое расположение для вашего Settings.xml:	OneDrive
+ENGLISH	1	main/about-help-1		^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	src,Data,TimelessJewelData
+OVERLAP_TEXT	1	main/toast-noupdate		^xDD0022Dev Mode || An update has been downloaded and is ready\\nto be applied.	^xDD0022Реж. разраб. || Обновление загружено и готово\\nчтобы применить.	a=4..111 b=4..209 y=1007
+OVERLAP_TEXT	1	main/toast-noupdate		^8PoB Community Fork || An update has been downloaded and is ready\\nto be applied.	^8PoB RU (неофиц.) || Обновление загружено и готово\\nчтобы применить.	a=152..269 b=4..209 y=1011
+OVERLAP_TEXT	1	main/toast-failed		^xDD0022Dev Mode || You are running the latest version.	^xDD0022Реж. разраб. || У вас последняя версия.	a=4..111 b=4..163 y=1007
+OVERLAP_TEXT	1	main/toast-failed		^8PoB Community Fork || You are running the latest version.	^8PoB RU (неофиц.) || У вас последняя версия.	a=152..269 b=4..163 y=1011
+OVERLAP_TEXT	1	build/sidebar-group2		^7Skill Movement Speed: || ^xDD00221 Warnings	^7Скор. передв. умения: || ^xDD00221 предупреждение	a=32..176 b=4..140 y=898
+OVERLAP_TEXT	1	build/sidebar-group5		^7Skill Movement Speed: || ^xDD00221 Warnings	^7Скор. передв. умения: || ^xDD00221 предупреждение	a=32..176 b=4..140 y=898
+OFFSCREEN	1	tree/popup-export		^7	^7	x=-1278..-1278 screen=1872
+ENGLISH	3	skills/gemlist		^0Rhoa Mount	^0Rhoa Mount	Rhoa,Mount
+OVERLAP_CONTROL	1	skills/gemlist-hover1	tab.gemSlot3Level	^x74CABF            Ездовой роа^7	^x74CABF            Ездовой роа^7	text=1045..1227 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-hover1	tab.gemSlot4Level	^x6F9A98                  Приспешник^7	^x6F9A98                  Приспешник^7	text=1045..1210 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-hover1	tab.gemSlot6Level	^x6F9A98   Ранг: ^714	^x6F9A98   Ранг: ^714	text=1045..1112 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-hover2	tab.gemSlot6Level	^x6F9A98      Поддержка^7	^x6F9A98      Поддержка^7	text=1045..1148 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-fire	tab.gemSlot2Quality	^x74CABF    Взрыв брони^7	^x74CABF    Взрыв брони^7	text=1045..1178 box=1098..1158 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-fire	tab.gemSlot3Level	^x6F9A98      Поддержка^7	^x6F9A98      Поддержка^7	text=1045..1148 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-fire	tab.gemSlot6Quality	^x6F9A98   Категория: Взрыв брони^7	^x6F9A98   Категория: Взрыв брони^7	text=1045..1220 box=1098..1158 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-fire	tab.gemSlot6Level	^x6F9A98   Ранг: ^71	^x6F9A98   Ранг: ^71	text=1045..1104 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-support	tab.gemSlot2Level	^x74CABF    Примесь^7	^x74CABF    Примесь^7	text=1045..1143 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-support	tab.gemSlot3Level	^x6F9A98      Поддержка^7	^x6F9A98      Поддержка^7	text=1045..1148 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-support	tab.gemSlot5Level	   ^x7F7F7FФизический, Хаос^7	   ^x7F7F7FФизический, Хаос^7	text=1045..1174 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-support	tab.gemSlot6Level	^x6F9A98   Категория: Примесь^7	^x6F9A98   Категория: Примесь^7	text=1045..1192 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-support	tab.gemSlot6Level	^x6F9A98   Ранг: ^72	^x6F9A98   Ранг: ^72	text=1045..1104 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-ru	tab.gemSlot3Quality	^x6F9A98                  Чары^7	^x6F9A98                  Чары^7	text=1045..1159 box=1098..1158 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-search-ru	tab.gemSlot6Level	^x6F9A98   Ранг: ^73	^x6F9A98   Ранг: ^73	text=1045..1104 box=1036..1096 (EditControl)
+ENGLISH	1	skills/gemlist-slot2		^0Brutus' Brain	^0Brutus' Brain	Brutus',Brain
+ENGLISH	1	skills/gemlist-slot2		Sorting 65%	Sorting 65%	Sorting
+OVERLAP_CONTROL	1	skills/gemlist-slot2	tab.gemSlot3Quality	^x74CABF    Ослепление I^7	^x74CABF    Ослепление I^7	text=1045..1186 box=1098..1158 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-slot2	tab.gemSlot4Level	^x6F9A98      Поддержка^7	^x6F9A98      Поддержка^7	text=1045..1148 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gemlist-slot2	tab.gemSlot6Level	^x6F9A98   Категория: Ослепление^7	^x6F9A98   Категория: Ослепление^7	text=1045..1216 box=1036..1096 (EditControl)
+ENGLISH	1	skills/gemlist-slot2		Sorting 67%	Sorting 67%	Sorting
+OVERLAP_TEXT	1	skills/gemlist-slot2		Sorting 67% || Sorting 65%	Sorting 67% || Sorting 65%	a=942..1030 b=942..1030 y=180
+OVERLAP_CONTROL	1	skills/gem-hover	tab.gemSlot5Level	^x6F9A98   Ранг: ^714	^x6F9A98   Ранг: ^714	text=1045..1112 box=1036..1096 (EditControl)
+OVERLAP_CONTROL	1	skills/gem-hover	tab.gemSlot6Level	^x6F9A98   Уровень: ^7^x8888FF20^7	^x6F9A98   Уровень: ^7^x8888FF20^7	text=1045..1136 box=1036..1096 (EditControl)
+ENGLISH	18	items/default		^xFFFF77Vortex Guide, Obliterator Bow	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
+ENGLISH	18	items/default		^xFFFF77Grim Crest, Ancestral Tiara	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
+ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Vile Robe	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
+ENGLISH	18	items/default		^xFFFF77Hate Goad, Sekhema Sandals	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
+ENGLISH	18	items/default		^xFFFF77Grim Medallion, Solar Amulet	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Breach Ring	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
+ENGLISH	18	items/default		^xFFFF77Grim Hold, Topaz Ring	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Sapphire	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
+ENGLISH	18	items/default		^xFFFF77Dragon Prism, Time-Lost Emerald	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Сапфир	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
+ENGLISH	18	items/default		^xFFFF77Dragon Prism, Утерянный изумруд	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Grim Crest, Фамильная тиара	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
+ENGLISH	18	items/default		^xFFFF77Grim Medallion, Солнечный амулет	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Кольцо Разлома	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
+ENGLISH	18	items/default		^xFFFF77Grim Hold, Кольцо с топазом	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	18	items/default		^xFFFF77Hate Goad, Сандалии Сехемы	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
+ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Нечестивое облачение	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
+ENGLISH	18	items/default		^xFFFF77Vortex Guide, Лук изничтожителя	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
+ENGLISH	18	items/default		^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	Critical,Quiver
+ENGLISH	18	items/default		^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	Poison,Quiver
+ENGLISH	18	items/default		^xFFFF77+4 Chaos Bow, Лук фанатика	^xFFFF77+4 Chaos Bow, Лук фанатика	Chaos,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Bow, Двойной лук	^xFFFF77+4 Elemental Bow, Двойной лук	Elemental,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Bow, Лук стража	^xFFFF77+4 Elemental Bow, Лук стража	Elemental,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Bow, Лук зачинщика	^xFFFF77+4 Elemental Bow, Лук зачинщика	Elemental,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Spear, Копьё с шипами	^xFFFF77+4 Elemental Spear, Копьё с шипами	Elemental,Spear
+ENGLISH	18	items/default		^xFFFF77+4 Minion Sceptre, Гремящий скипетр	^xFFFF77+4 Minion Sceptre, Гремящий скипетр	Minion,Sceptre
+ENGLISH	18	items/default		^xFFFF77+4 Physical Bow, Двойной лук	^xFFFF77+4 Physical Bow, Двойной лук	Physical,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Physical Bow, Лук стража	^xFFFF77+4 Physical Bow, Лук стража	Physical,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Physical Bow, Лук зачинщика	^xFFFF77+4 Physical Bow, Лук зачинщика	Physical,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Physical Spear, Копьё с шипами	^xFFFF77+4 Physical Spear, Копьё с шипами	Physical,Spear
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Самострел опустошения	^xFFFF77+6 Elemental Crossbow, Самострел опустошения	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Гибкий самострел	^xFFFF77+6 Elemental Crossbow, Гибкий самострел	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Двойной самострел	^xFFFF77+6 Elemental Crossbow, Двойной самострел	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Осадный самострел	^xFFFF77+6 Elemental Crossbow, Осадный самострел	Elemental,Crossbow
+TIP_ENGLISH	15	items/default/tip:tab.1		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vortex,Guide
+TIP_ENGLISH	15	items/default/tip:tab.1		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
+TIP_ENGLISH	15	items/default/tip:tab.1		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge
+TIP_ENGLISH	15	items/default/tip:tab.105		^xFFFF77Empyrean Stone^7	^xFFFF77Empyrean Stone^7	Empyrean,Stone
+TIP_ENGLISH	15	items/default/tip:tab.110		^xFFFF77Dragon Prism^7	^xFFFF77Dragon Prism^7	Dragon,Prism
+TIP_ENGLISH	15	items/default/tip:tab.110		^x8888FFNotable Passive Skills in Radius also grant 10% increased Critical Damage Bonus for^7	^x8888FFNotable Passive Skills in Radius also grant 10% increased Critical Damage Bonus for^7	Notable,Passive,Skills,in,Radius,also,grant,increased,Critical,Damage,Bonus,for
+TIP_ENGLISH	15	items/default/tip:tab.110		^x8888FFSmall Passive Skills in Radius also grant 2% increased Damage with Spears^7	^x8888FFSmall Passive Skills in Radius also grant 2% increased Damage with Spears^7	Small,Passive,Skills,in,Radius,also,grant,increased,Damage,with,Spears
+TIP_ENGLISH	15	items/default/tip:tab.110		^x8888FFSmall Passive Skills in Radius also grant 2% increased Elemental Damage^7	^x8888FFSmall Passive Skills in Radius also grant 2% increased Elemental Damage^7	Small,Passive,Skills,in,Radius,also,grant,increased,Elemental,Damage
+TIP_ENGLISH	15	items/default/tip:tab.29		^xFFFF77Grim Crest^7	^xFFFF77Grim Crest^7	Grim,Crest
+TIP_ENGLISH	15	items/default/tip:tab.36		^xFFFF77Oblivion Suit^7	^xFFFF77Oblivion Suit^7	Oblivion,Suit
+TIP_ENGLISH	15	items/default/tip:tab.43		^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	reduced,Slowing,Potency,of,Debuffs,on,You,Not,supported,in
+TIP_ENGLISH	15	items/default/tip:tab.43		^xF05050yet)^7	^xF05050yet)^7	yet
+TIP_ENGLISH	15	items/default/tip:tab.50		^xFFFF77Hate Goad^7	^xFFFF77Hate Goad^7	Hate,Goad
+TIP_ENGLISH	15	items/default/tip:tab.57		^xFFFF77Grim Medallion^7	^xFFFF77Grim Medallion^7	Grim,Medallion
+TIP_ENGLISH	15	items/default/tip:tab.58		^xFFFF77Morbid Gyre^7	^xFFFF77Morbid Gyre^7	Morbid,Gyre
+TIP_ENGLISH	15	items/default/tip:tab.65		^xFFFF77Grim Hold^7	^xFFFF77Grim Hold^7	Grim,Hold
+ENGLISH	2	items/list-hover		^xFFFF77Empyrean Stone^7	^xFFFF77Empyrean Stone^7	Empyrean,Stone
+OVERLAP_CONTROL	1	items/list-hover	tab.craftDisplayItem	^xFFFF77Empyrean Stone^7	^xFFFF77Empyrean Stone^7	text=1131..1276 box=1151..1271 (ButtonControl)
+OVERLAP_CONTROL	1	items/list-hover	tab.rareDB.searchMode	^7Если надеть этот предмет в слот «Гнездо 2», вы получите:	^7Если надеть этот предмет в слот «Гнездо 2», вы получите:	text=1030..1377 box=1031..1131 (DropDownControl)
+ENGLISH	2	items/list-hover		(заменяет Dragon Prism, Утерянный изумруд)	(заменяет Dragon Prism, Утерянный изумруд)	Dragon,Prism
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.mainSocketGroup	^7Weapon 2:	^7Оружие 2:	text=1..51 box=4..304 (DropDownControl)
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.statSet	^7Body Armour:	^7Доспех:	text=1..51 box=4..304 (DropDownControl)
+OFFSCREEN	1	items/display-1-Jewel		^7Charm 1:	^7Оберег 1:	x=-11..29 screen=1872
+OFFSCREEN	1	items/display-1-Jewel		^7Charm 2:	^7Оберег 2:	x=-11..29 screen=1872
+OFFSCREEN	1	items/display-1-Jewel		^7Charm 3:	^7Оберег 3:	x=-11..29 screen=1872
+OFFSCREEN	1	items/display-1-Jewel		^7Flask 1:	^7Флакон 1:	x=-12..29 screen=1872
+OFFSCREEN	1	items/display-1-Jewel		^7Flask 2:	^7Флакон 2:	x=-12..29 screen=1872
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeCalcs	Trade for these items	Обмен на эти предметы	text=129..286 box=232..304 (ButtonControl)
+OFFSCREEN	1	items/display-1-Jewel		^7Passive tree:	^7Древо умений:	x=-44..51 screen=1872
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeCompare	^7Equipped items:	^7Экипированные предметы:	text=53..228 box=80..152 (ButtonControl)
+OFFSCREEN	1	items/display-1-Jewel		^7Item set:	^7Набор предм.:	x=-43..50 screen=1872
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeImport	^7Item set:	^7Набор предм.:	text=-43..50 box=4..138 (ButtonControl)
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeConfig	Manage...	Управл...	text=288..347 box=204..304 (ButtonControl)
+OVERLAP_CONTROL	1	items/display-1-Jewel	tab.setSelect	Import/Export Build	Импорт/экспорт	text=19..122 box=53..269 (DropDownControl)
+OVERLAP_CONTROL	1	items/display-1-Jewel	tab.setManage	Configuration	Конфигурация	text=207..300 box=273..363 (ButtonControl)
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.110		Inc/red	Inc/red	Inc,red
+TIP_ENGLISH	4	items/display-1-Jewel/tip:tab.110		^7^xFFFF77Grim Medallion, Solar Amulet	^7^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.57		^8Next 0.1m breakpoint: 12% increased AoE / a 9% more AoE multiplier	^8Next 0.1m breakpoint: 12% increased AoE / a 9% more AoE multiplier	Next,breakpoint,increased,AoE,more,AoE,multiplier
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.57		^8Previous 0.1m breakpoint: 46% reduced AoE / a 32% less AoE multiplier	^8Previous 0.1m breakpoint: 46% reduced AoE / a 32% less AoE multiplier	Previous,breakpoint,reduced,AoE,less,AoE,multiplier
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.57		^745% increased	^745% increased	increased
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.65		^7^xFFFF77Vortex Guide, Obliterator Bow	^7^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		= 4,644 ^8maximum survivable enemy damage (approximate)	= 4,644 ^8maximum survivable enemy damage (approximate)	maximum,survivable,enemy,damage,approximate
+TIP_ENGLISH	6	items/display-1-Jewel/tip:tab.86		 4,490 ^x88FFFFEnergy Shield ^7(0 remaining)	 4,490 ^x88FFFFЭнергетический щит ^7(0 remaining)	remaining
+TIP_ENGLISH	6	items/display-1-Jewel/tip:tab.86		 1 ^xE05030Life ^7(0 remaining)	 1 ^xE05030Здоровье ^7(0 remaining)	remaining
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^71% as Cold	^71% as Cold	as,Cold
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^71% as Lightning	^71% as Lightning	as,Lightning
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^794% as Physical	^794% as Physical	as,Physical
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^71% as Fire	^71% as Fire	as,Fire
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.87		= 9,980 ^8maximum survivable enemy damage	= 9,980 ^8maximum survivable enemy damage	maximum,survivable,enemy,damage
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.87		^7100% as Fire	^7100% as Fire	as,Fire
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.88		= 16,039 ^8maximum survivable enemy damage	= 16,039 ^8maximum survivable enemy damage	maximum,survivable,enemy,damage
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.88		^7100% as Cold	^7100% as Cold	as,Cold
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.89		= inf ^8maximum survivable enemy damage	= inf ^8maximum survivable enemy damage	maximum,survivable,enemy,damage
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.89		 0 ^xE05030Life ^7(1 remaining)	 0 ^xE05030Здоровье ^7(1 remaining)	remaining
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.89		^7100% as Chaos	^7100% as Chaos	as,Chaos
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		27.8 ^8(base)	27.8 ^8(base)	base
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		x 1.40 ^8(increased/reduced)	x 1.40 ^8(increased/reduced)	increased,reduced
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		^7+0.04 per 1 Mana, Condition: Not No Inherent Mana Regen	^7+0.04 per 1 Mana, Condition: Not No Inherent Mana Regen	per,Mana,Condition,Not,No,Inherent,Mana,Regen
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		^7^xFFFF77Grim Hold, Topaz Ring	^7^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	1	items/display-2-Helmet		^xFFFF77Grim Crest^7	^xFFFF77Grim Crest^7	Grim,Crest
+OVERLAP_TEXT	1	items/display-2-Helmet		^x7F7F7FS || 2	^x7F7F7Fсек. || 2	a=1151..1183 b=1166..1174 y=68
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Increases and Reductions to Life Regeneration Rate also apply to Mana Regeneration Rate	Повышения и снижения скорости регенерации здоровья также применяются к скорости регенерации маны	width=694>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	+40% of Armour also applies to Cold Damage	+40% брони также применяется к получаемому урону от холода	width=413>410
+DROPDOWN_ITEM	5	items/display-2-Helmet	tab.displayItemRune1	When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power	При размещении в уникальном калгууранском или эзомитском предмете, разрушает предмет и создает руну, наделенную силой этого предмета	width=938>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Gain Armour equal to 35% of Life Lost from Hits in the past 8 seconds	Дарует броню в размере 35% от здоровья, утраченного от полученных за последние 8 секунд ударов	width=656>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate	Случайное требующее Славу умение генерирует 50% от его максимума Славы, когда срабатывает ваша метка	width=720>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Remove a Damaging Ailment when you use a Command Skill	Удаляет наносящее урон состояние, когда вы используете умение-приказ	width=478>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Aggravate Bleeding on targets you Critically Hit with Attacks	Усугубляет кровотечение на врагах, по которым вы наносите критический удар атаками	width=568>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	25% increased Armour and Evasion Rating while on Low Runic Ward	25% увеличение брони и уклонения при малом количестве рунического барьера	width=521>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Enemies which are on Full Life cannot Evade your Hits	Враги с полным здоровьем не могут уклоняться от ваших ударов	width=420>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	15% chance when you gain a Power Charge to gain an additional Power Charge	15% шанс при получении вами заряда энергии получить дополнительный заряд энергии	width=577>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Warcries Explode Corpses dealing 10% of their Life as Physical Damage	Боевые кличи взрывают трупы, нанося 10% от их здоровья в виде физического урона	width=557>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	Debuffs on you expire 8% faster	Отрицательные эффекты на вас заканчиваются на 8% быстрее	width=413>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Enemies have no Critical Damage Bonus for 4 seconds after you Blind them	У врагов нет бонуса к критическому урону в течение 4 секунд после того, как вы ослепили их	width=600>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	+1 to maximum Life per 8 Armour on Equipped Helmet	+1 к максимуму здоровья за каждые 8 брони на надетом шлеме	width=412>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds	Дарует 1 заряд выносливости при достижении малого количество здоровье, но не чаще одного раза каждые 2 секунды	width=773>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds	Каждые 4 секунды дарует на 2 секунды оборону в размере 20% от максимума рунического барьера	width=645>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit	Дарует оборону в размере 10% от максимума здоровья на 4 секунды при получении жестокого удара	width=656>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Targets that are Blinded, Maimed, and Bleeding cannot Evade your Hits	Истекающие кровью, ослепленные и изувеченные враги не могут уклоняться от ваших ударов	width=609>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	15% Life Recovery from Flasks also applies to Runic Ward	15% восстановления здоровья от флаконов также применяется к руническому барьеру	width=563>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	Minions take 10% of Physical Damage as Lightning Damage	10% получаемого приспешниками физического урона становится уроном от молнии	width=544>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	8% increased Reservation Efficiency of Minion Skills	8% увеличение эффективности удержания ресурсов умениями приспешников	width=504>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	1% increased Spirit for each Corrupted Item Equipped	1% увеличение духа за каждый надетый оскверненный предмет	width=415>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%	Наносит увеличенный на 4% урон от ударов по редким и уникальным врагам за каждую секунду их нахождения в вашем присутствии, вплоть до максимума в 200%	width=1060>410
+DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	100% increased Global Evasion Rating when on Low Life	100% увеличение глобального уклонения при малом количестве здоровья	width=481>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	12% increased Life and Mana Recovery from Flasks	12% увеличение восстановления здоровья и маны от флаконов	width=412>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	16% increased Life and Mana Recovery from Flasks	16% увеличение восстановления здоровья и маны от флаконов	width=412>410
+DROPDOWN_ITEM	4	items/display-2-Helmet	tab.displayItemRune1	20% increased Life and Mana Recovery from Flasks	20% увеличение восстановления здоровья и маны от флаконов	width=412>410
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Increases and Reductions to Life Regeneration Rate also apply to Mana Regeneration Rate	Повышения и снижения скорости регенерации здоровья также применяются к скорости регенерации маны	text=1193..1643 viewport=1193..1589
+DD_CLIPPED	10	items/display-2-Helmet/dd:tab.displayItemRune1		When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power	При размещении в уникальном калгууранском или эзомитском предмете, разрушает предмет и создает руну, наделенную силой этого предмета	text=1193..1804 viewport=1193..1589
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Gain Armour equal to 35% of Life Lost from Hits in the past 8 seconds	Дарует броню в размере 35% от здоровья, утраченного от полученных за последние 8 секунд ударов	text=1193..1622 viewport=1193..1589
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate	Случайное требующее Славу умение генерирует 50% от его максимума Славы, когда срабатывает ваша метка	text=1193..1664 viewport=1193..1589
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds	Дарует 1 заряд выносливости при достижении малого количество здоровье, но не чаще одного раза каждые 2 секунды	text=1193..1698 viewport=1193..1589
+DD_CLIPPED	7	items/display-2-Helmet/dd:tab.displayItemRune1		Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds	Каждые 4 секунды дарует на 2 секунды оборону в размере 20% от максимума рунического барьера	text=1193..1613 viewport=1193..1589
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit	Дарует оборону в размере 10% от максимума здоровья на 4 секунды при получении жестокого удара	text=1193..1621 viewport=1193..1589
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Targets that are Blinded, Maimed, and Bleeding cannot Evade your Hits	Истекающие кровью, ослепленные и изувеченные враги не могут уклоняться от ваших ударов	text=1193..1593 viewport=1193..1589
+DD_OFFSCREEN	2	items/display-2-Helmet/dd:tab.displayItemRune1		Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%	Наносит увеличенный на 4% урон от ударов по редким и уникальным врагам за каждую секунду их нахождения в вашем присутствии, вплоть до максимума в 200%	x=1193..1886 screen=1872
+DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%	Наносит увеличенный на 4% урон от ударов по редким и уникальным врагам за каждую секунду их нахождения в вашем присутствии, вплоть до максимума в 200%	text=1193..1886 viewport=1193..1589
+ENGLISH	1	items/display-3-Gloves		^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	reduced,Slowing,Potency,of,Debuffs,on,You,Not,supported,in
+ENGLISH	1	items/display-3-Gloves		^xF05050yet)^7	^xF05050yet)^7	yet
+OVERLAP_TEXT	1	items/display-3-Gloves		^x7F7F7FS || 2	^x7F7F7Fсек. || 2	a=1151..1183 b=1166..1174 y=68
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Destroys all Augment Sockets on the item to create a Jewel Socket	Разрушает все гнезда под усилители на предмете и создает гнездо под самоцвет	width=529>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Your Energy Shield Recharge starts when your Minions are Reformed	Ваша перезарядка энергетического щита начинается, когда преобразуются ваши приспешники	width=617>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	10% increased Quantity of Gold Dropped by Slain Enemies	10% увеличение количества золота, выпадающего из убитых врагов	width=442>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	One of your Persistent Minions revives when an Offering expires	Один из ваших постоянных приспешников возрождается по истечению подношения	width=543>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	50% chance to build an additional Combo on Hit	50% шанс набрать дополнительное комбо при нанесении удара	width=414>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	+5% to maximum Block chance if you've Blocked with a raised Shield Recently	+5% к максимуму шанса блока, если недавно вы блркировали удар с поднятым щитом	width=561>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Banners also grant 2% of Life Regenerated per second to affected targets	Знамена также даруют затронутым целям 2% регенерации здоровья в секунду	width=510>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	15% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge	15% шанс при получении вами заряда ярости получить дополнительный заряд ярости	width=564>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Companions gain Onslaught for 4 seconds on Hitting your Marked targets	Компаньоны получают Боевой раж на 4 секунд(-ы) при нанесении удара по помеченной вами цели	width=639>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Enemies you Critically Hit get 100% reduced Life Regeneration Rate for 4 seconds	Враги, по которым вы нанесли критический удар, получают 100% снижение скорости регенерации здоровья на 4 секунды	width=791>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	20% increased Magnitude of Damaging Ailments you inflict	20% увеличение силы накладываемых вами наносящих урон состояний	width=465>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Regenerate 5% of maximum Life per Second if you have used a Command Skill Recently	Регенерирует 5% от максимума здоровбя в секунду, если недавно вы использовали умение-приказ	width=642>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	30% increased Magnitude of Non-Damaging Ailments you inflict	30% увеличение силы накладываемых вами не наносящих урон состояний	width=484>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Base Critical Hit Chance for Attacks with Weapons is 7%	Базовый шанс нанесения критического удара атаками оружием: 7%	width=439>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	1% increased Skill Speed for each Corrupted Item Equipped	1% повышение скорости умений за каждый надетый оскверненный предмет	width=493>410
+DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Gain 1% of Damage as Extra Damage of a random Element per	Наносит 1% урона в виде дополнительного урона от случайной стихии за	width=477>410
+DD_CLIPPED	2	items/display-3-Gloves/dd:tab.displayItemRune1		Your Energy Shield Recharge starts when your Minions are Reformed	Ваша перезарядка энергетического щита начинается, когда преобразуются ваши приспешники	text=1193..1594 viewport=1193..1589
+DD_CLIPPED	2	items/display-3-Gloves/dd:tab.displayItemRune1		Companions gain Onslaught for 4 seconds on Hitting your Marked targets	Компаньоны получают Боевой раж на 4 секунд(-ы) при нанесении удара по помеченной вами цели	text=1193..1611 viewport=1193..1589
+DD_CLIPPED	2	items/display-3-Gloves/dd:tab.displayItemRune1		Enemies you Critically Hit get 100% reduced Life Regeneration Rate for 4 seconds	Враги, по которым вы нанесли критический удар, получают 100% снижение скорости регенерации здоровья на 4 секунды	text=1193..1707 viewport=1193..1589
+DD_CLIPPED	2	items/display-3-Gloves/dd:tab.displayItemRune1		Regenerate 5% of maximum Life per Second if you have used a Command Skill Recently	Регенерирует 5% от максимума здоровбя в секунду, если недавно вы использовали умение-приказ	text=1193..1614 viewport=1193..1589
+ENGLISH	1	items/display-4-Amulet		^xFFFF77Grim Medallion^7	^xFFFF77Grim Medallion^7	Grim,Medallion
+ENGLISH	1	items/display-5-Ring		^xFFFF77Morbid Gyre^7	^xFFFF77Morbid Gyre^7	Morbid,Gyre
+ENGLISH	1	items/display-5-Ring		(заменяет Grim Hold, Кольцо с топазом)	(заменяет Grim Hold, Кольцо с топазом)	Grim,Hold
+ENGLISH	1	items/display-7-Boots		^xFFFF77Hate Goad^7	^xFFFF77Hate Goad^7	Hate,Goad
+OVERLAP_TEXT	1	items/display-7-Boots		^x7F7F7FS || 1	^x7F7F7Fсек. || 1	a=1151..1183 b=1166..1174 y=68
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	10% increased Movement Speed when on Low Life	10% повышение скорости передвижения при малом количестве здоровья	width=478>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	+40% of Armour also applies to Lightning Damage	+40% брони также применяется к получаемому урону от молнии	width=417>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	15% reduced Slowing Potency of Debuffs on You	15% ослабление влияния замедления от отрицательных эффектов на вас	width=480>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	15% increased Mana Cost Efficiency if you haven't Dodge Rolled Recently	15% увеличение эффективности расхода маны, если недавно вы не совершали кувырок	width=572>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	25% reduced Effect of Non-Damaging Ailments on you	25% ослабление эффекта не наносящих урон состояний на вас	width=411>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	Sacrifice 10% of maximum Life to gain that much Guard when you Dodge Roll	Жертвует 10% от максимума здоровья для получения такого же количества обороны при кувырке	width=634>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	+2% to Chaos Resistance for each Corrupted Item Equipped	+2% к сопротивлению хаосу за каждый надетый оскверненный предмет	width=465>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	15% chance when you gain an Endurance Charge to gain an additional Endurance Charge	15% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости	width=657>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward	1% повышение скорости перезарядки энергетического щита за каждые 30 максимума рунического барьера	width=696>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	When you stop Sprinting, gain Guard equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds	Когда вы перестаете бежать, вы получаете оборону в размере 4% от максимума здоровья за каждую секунду бега на 4 секунды, вплоть до 20%	width=931>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	Increases and Reductions to Movement Speed also	Повышения и снижения скорости передвижения также применяются	width=444>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	1% increased Movement Speed per 15 Spirit, up to a maximum of 40%	1% повышение скорости передвижения за каждые 15 духа, вплоть до максимума в 40%	width=569>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	Deal 10% of Overkill damage to enemies within 2 metres of the enemy killed	Наносит 10% от избыточного урона врагам в радиусе 2 м от убитого врага	width=482>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	Hits against you have no Critical Damage Bonus while on Consecrated Ground	Удары по вам на освященной земле не имеют бонуса к критическому урону	width=488>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	1% increased Movement Speed while Sprinting per Persistent Minion	1% повышение скорости передвижения во время бега за каждого постоянного приспешника	width=594>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	50% increased total Power counted by Warcries	50% увеличение итогового влияния, рассчитанного боевыми кличами	width=452>410
+DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	50% increased Runic Ward Regeneration Rate while Sprinting	50% повышение скорости регенерации рунического барьера при беге	width=452>410
+DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		Sacrifice 10% of maximum Life to gain that much Guard when you Dodge Roll	Жертвует 10% от максимума здоровья для получения такого же количества обороны при кувырке	text=1193..1607 viewport=1193..1589
+DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		15% chance when you gain an Endurance Charge to gain an additional Endurance Charge	15% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости	text=1193..1622 viewport=1193..1589
+DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward	1% повышение скорости перезарядки энергетического щита за каждые 30 максимума рунического барьера	text=1193..1645 viewport=1193..1589
+DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		When you stop Sprinting, gain Guard equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds	Когда вы перестаете бежать, вы получаете оборону в размере 4% от максимума здоровья за каждую секунду бега на 4 секунды, вплоть до 20%	text=1193..1803 viewport=1193..1589
+ENGLISH	1	items/display-9-Body_Armour		^xFFFF77Oblivion Suit^7	^xFFFF77Oblivion Suit^7	Oblivion,Suit
+OVERLAP_TEXT	1	items/display-9-Body_Armour		^x7F7F7FS || 2	^x7F7F7Fсек. || 2	a=1151..1183 b=1166..1174 y=68
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Hits against you have 50% reduced Critical Damage Bonus	50% уменьшение дополнительного критического урона от ударов по вам	width=470>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	+75% of Armour also applies to Chaos Damage while on full Energy Shield	+75% брони также применяется к получаемому урону хаосом при полном энергетическом щите	width=618>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	10% of Physical Damage prevented Recouped as Life	10% предотвращенного получаемого физического урона восполняется в виде здоровья	width=567>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	You Recoup 50% of Damage taken by your Offerings as Life	Вы восполняете 50% от получаемого вашими подношениями урона в виде здоровья	width=546>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	+3 to Deflection Rating per 10 maximum Runic Ward	+3 к отклонению за каждые 10 максимума рунического барьера	width=411>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	+50% of Armour also applies to Elemental Damage	+50% брони также применяется к получаемому урону от стихий	width=412>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Gain 5% of maximum Life as Extra maximum Runic Ward	Дарует 5% от максимума здоровья в виде дополнительного максимума рунического барьера	width=602>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half	25% получаемого урона от ударов обходит энергетический щит, если его осталось меньше половины	width=658>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	15% of Chaos Damage from Hits taken as Damage of a random Element	15% получаемого урона хаосом от ударов становится уроном от случайной стихии	width=535>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	250% of Melee Physical Damage taken reflected to Attacker	250% полученного физического урона в ближнем бою отражается атакующему	width=510>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	15% of Damage is taken from Mana before Life	15% от получаемого урона берется сначала из маны вместо здоровья	width=454>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	1% increased Maximum Life for each Corrupted Item Equipped	1% увеличение максимума здоровья за каждый надетый оскверненный предмет	width=521>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Skills have 10% chance to not remove Charges but still count as consuming them	Умения с 10% шансом могут не удалить заряды, но при этом считаться поглотившими их	width=582>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Idols socketed in this item gain the benefits of their Bonded modifiers	Размещенные в этом предмете идолы получают преимущества от своих связанных свойств	width=595>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Recover 5% of maximum Life for each Endurance Charge consumed	Восстанавливает 5% здоровья за каждый поглощенный заряд выносливости	width=498>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	200% increased Stun Threshold if you've been Stunned Recently	200% увеличение порога оглушения, если вас недавно оглушали	width=421>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Thorns Damage is Lucky against targets with Fully Broken Armour	Урон шипами удачлив по целям с полностью разрушенной броней	width=431>410
+DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Prevent +5% of Damage from Deflected Hits if you've	Предотвращает получение +5% урона от отклоненных ударов, если вы	width=460>410
+DD_CLIPPED	2	items/display-9-Body_Armour/dd:tab.displayItemRune1		+75% of Armour also applies to Chaos Damage while on full Energy Shield	+75% брони также применяется к получаемому урону хаосом при полном энергетическом щите	text=1193..1595 viewport=1193..1589
+DD_CLIPPED	2	items/display-9-Body_Armour/dd:tab.displayItemRune1		25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half	25% получаемого урона от ударов обходит энергетический щит, если его осталось меньше половины	text=1193..1623 viewport=1193..1589
+ENGLISH	1	items/display-10-Bow		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vortex,Guide
+ENGLISH	1	items/display-10-Bow		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
+ENGLISH	1	items/display-10-Bow		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge
+OVERLAP_TEXT	1	items/display-10-Bow		^x7F7F7FS || 3	^x7F7F7Fсек. || 3	a=1137..1169 b=1152..1160 y=68
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Attacks with this Weapon Penetrate 25% Elemental Resistances	Атаки этим оружием пробивают 25% вражеского сопротивления стихиям	width=473>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	50% chance when you gain an Endurance Charge to gain an additional Endurance Charge	50% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости	width=657>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge	50% шанс при получении вами заряда ярости получить дополнительный заряд ярости	width=564>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	50% chance when you gain a Power Charge to gain an additional Power Charge	50% шанс при получении вами заряда энергии получить дополнительный заряд энергии	width=577>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Projectiles have 20% chance to Chain an additional time from terrain	Снаряды с 20% шансом могут ударить по цепи при столкновении с окружающей средой	width=572>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies	Добавляет от 23 до 34 урона от огня к атакам по подожженным врагам	width=457>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Hits with this weapon have 1 to 3 Added Physical Damage per 1% Block Chance	Добавляет ударам этим оружием от 1 до 3 физического урона за каждый 1% шанса блока	width=583>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	50% increased Attack Damage against Rare or Unique Enemies	50% увеличение урона от атак по редким или уникальным врагам	width=426>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage	Атаки расходуют 5% от вашего максимума рунического барьера, если возможно, и наносят дополнительный физический урон	width=819>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Attacks Break Armour equal to 15% of maximum Runic Ward	Атаки Разрушает броню в размере 15% от максимума рунического барьера	width=491>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	+50% Surpassing chance to fire an additional Arrow	+50% к превосходящему шансу выпустить дополнительную стрелу	width=433>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers	Преобразует все свойства молнии, холода и огня на предмете в такие же свойства хаоса	width=577>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers	При размещении, преобразует все свойства огня и молнии в такие же свойства холода	width=565>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers	Преобразует все свойства холода и молнии на предмете в такие же свойства огня	width=533>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers	Преобразует все свойства холода и огня на предмете в такие же свойства молнии	width=533>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Meta Skills gain 10% increased Energy	Мета-умения получают увеличенное на 10% количество энергии	width=418>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Adds 1 to 60 Lightning Damage against Shocked Enemies	Добавляет от 1 до 60 урона от молнии по поражённым шоком врагам	width=448>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Attacks with this Weapon have 10% chance to inflict Exposure	Атаки этим оружием с 10% шансом могут наложить восприимчивость	width=452>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32	При нанесении удара по врагу, добавляет максимум урона от холода в размере значения уровня угрозы врага на 20 секунд, вплоть до 32	width=892>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage	Дарует максимум рунического щита в размере 15% максимального урона этого оружия	width=566>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Minions gain 10% of their Physical Damage as Extra Lightning Damage	Приспешники наносят 10% от ох физического урона в виде дополнительного урона от молнии	width=611>410
+DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Gain 5% of Damage as Extra Damage of all Elements	Наносит 5% от урона в виде дополнительного урона от каждой стихии	width=455>410
+DROPDOWN_SELECTED	1	items/display-10-Bow	tab.displayItemRune2	Gain 5% of Damage as Extra Damage of all Elements	Наносит 5% от урона в виде дополнительного урона от каждой стихии	width=455>398
+DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		50% chance when you gain an Endurance Charge to gain an additional Endurance Charge	50% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости	text=1179..1608 viewport=1179..1575
+DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage	Атаки расходуют 5% от вашего максимума рунического барьера, если возможно, и наносят дополнительный физический урон	text=1179..1711 viewport=1179..1575
+DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32	При нанесении удара по врагу, добавляет максимум урона от холода в размере значения уровня угрозы врага на 20 секунд, вплоть до 32	text=1179..1763 viewport=1179..1575
+DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		Minions gain 10% of their Physical Damage as Extra Lightning Damage	Приспешники наносят 10% от ох физического урона в виде дополнительного урона от молнии	text=1179..1577 viewport=1179..1575
+ENGLISH	1	items/popup-edit-text		Headhunter	Headhunter	Headhunter
+ENGLISH	1	items/popup-edit-text		Heavy Belt	Heavy Belt	Heavy,Belt
+ENGLISH	1	items/popup-edit-text		Charm Slots: 2	Charm Slots: 2	Charm,Slots
+ENGLISH	1	items/popup-edit-text		Unique ID: f7bd6ee0c31e4adf450ee1f41e8732cc091777f8f97a7ddce4e328b1ecca117f	Unique ID: f7bd6ee0c31e4adf450ee1f41e8732cc091777f8f97a7ddce4e328b1ecca117f	Unique,bd,ee,adf,ee,cc,ddce,ecca
+CLIPPED	1	items/popup-edit-text		Unique ID: f7bd6ee0c31e4adf450ee1f41e8732cc091777f8f97a7ddce4e328b1ecca117f	Unique ID: f7bd6ee0c31e4adf450ee1f41e8732cc091777f8f97a7ddce4e328b1ecca117f	text=698..1223 viewport=698..1174
+ENGLISH	1	items/popup-edit-text		Item Level: 82	Item Level: 82	Item,Level
+ENGLISH	1	items/popup-edit-text		LevelReq: 50	LevelReq: 50	LevelReq
+ENGLISH	1	items/popup-edit-text		Implicits: 4	Implicits: 4	Implicits
+ENGLISH	1	items/popup-edit-text		{enchant}18% increased Evasion Rating	{enchant}18% increased Evasion Rating	enchant,increased,Evasion,Rating
+ENGLISH	1	items/popup-edit-text		{enchant}15% increased maximum Energy Shield	{enchant}15% increased maximum Energy Shield	enchant,increased,maximum,Energy,Shield
+ENGLISH	1	items/popup-edit-text		29% increased Stun Threshold	29% increased Stun Threshold	increased,Stun,Threshold
+ENGLISH	1	items/popup-edit-text		Has 2 Charm Slots	Has 2 Charm Slots	Has,Charm,Slots
+ENGLISH	1	items/popup-edit-text		+44 to maximum Life	+44 to maximum Life	to,maximum,Life
+ENGLISH	1	items/popup-edit-text		+36 to Strength	+36 to Strength	to,Strength
+ENGLISH	1	items/popup-edit-text		+23 to Dexterity	+23 to Dexterity	to,Dexterity
+ENGLISH	1	items/popup-edit-text		When you kill a Rare monster, you gain its Modifiers for 60 seconds	When you kill a Rare monster, you gain its Modifiers for 60 seconds	When,you,kill,Rare,monster,you,gain,its,Modifiers,for,seconds
+ENGLISH	1	items/popup-edit-text		Twice Corrupted	Twice Corrupted	Twice,Corrupted
+ENGLISH	1	items/popup-anoint		^xB8DAF1Adamant Recovery	^xB8DAF1Adamant Recovery	Adamant,Recovery
+OVERLAP_TEXT	1	items/popup-anoint		^xB8DAF1Пристрастие к зелью || No Anoint	^xB8DAF1Пристрастие к зелью || Без помазания	a=758..896 b=842..938 y=726
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxContempt	Distilled Contempt	Distilled Contempt	tooltipText: Distilled,Contempt
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxDespair	Distilled Despair	Distilled Despair	tooltipText: Distilled,Despair
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxDisgust	Distilled Disgust	Distilled Disgust	tooltipText: Distilled,Disgust
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxEnvy	Distilled Envy	Distilled Envy	tooltipText: Distilled,Envy
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxFear	Distilled Fear	Distilled Fear	tooltipText: Distilled,Fear
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxFerocity	Distilled Ferocity	Distilled Ferocity	tooltipText: Distilled,Ferocity
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxGreed	Distilled Greed	Distilled Greed	tooltipText: Distilled,Greed
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxGuilt	Distilled Guilt	Distilled Guilt	tooltipText: Distilled,Guilt
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxIre	Distilled Ire	Distilled Ire	tooltipText: Distilled,Ire
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxIsolation	Distilled Isolation	Distilled Isolation	tooltipText: Distilled,Isolation
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxMelancholy	Distilled Melancholy	Distilled Melancholy	tooltipText: Distilled,Melancholy
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxParanoia	Distilled Paranoia	Distilled Paranoia	tooltipText: Distilled,Paranoia
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxSuffering	Distilled Suffering	Distilled Suffering	tooltipText: Distilled,Suffering
+BORDER	1	items/popup-corrupt	popup	^7Enchant #1:	^7Зачарование №1:	text=605..721 border=628 (Popup) allowed=87
+BORDER	1	items/popup-corrupt	popup	^7Enchant #2:	^7Зачарование №2:	text=605..721 border=628 (Popup) allowed=87
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^xFFFF30Вариант: Cast on Elemental Ailment (7 variants)^7	^xFFFF30Вариант: Cast on Elemental Ailment (7 variants)^7	Cast,on,Elemental,Ailment,variants
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^x8888FFДарует умение: Level (1-20) Cast on Elemental Ailment^7	^x8888FFДарует умение: Level (1-20) Cast on Elemental Ailment^7	Level,Cast,on,Elemental,Ailment
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^x80A080Подсказка: Hold Shift to display a tooltip for the granted skill.^7	^x80A080Подсказка: Hold Shift to display a tooltip for the granted skill.^7	Hold,to,display,tooltip,for,the,granted,skill
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		(заменяет Grim Medallion, Солнечный амулет)	(заменяет Grim Medallion, Солнечный амулет)	Grim,Medallion
+DROPDOWN_ITEM	1	items/craft-type-4-Body_Armour__Armour	popup.base	Runeforged Utzaal Cuirass	Руннокованый нагрудник из Утцааля	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-4-Body_Armour__Armour	popup.base	Runeforged Abyssal Cuirass	Руннокованый доспех кромешной тьмы	width=231>210
+DROPDOWN_ITEM	1	items/craft-type-4-Body_Armour__Armour	popup.base	Runeforged Raider Plate	Руннокованый рейдерский нагрудник	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Revered Vestments	Руннокованое одеяние досточтимого	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Wolfskin Mantle	Руннокованый покров из волчьих шкур	width=226>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Heartcarver Mantle	Руннокованая мантия вырезателя сердец	width=246>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Plated Vestments	Руннокованое пластинчатое облачение	width=233>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Gilded Vestments	Руннокованое золочёное облачение	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Tideseer Mantle	Руннокованый наряд провидца волн	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-5-Body_Armour__Armour_Energy_Shield	popup.base	Runeforged Pilgrim Vestments	Руннокованое облачение пилигрима	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-6-Body_Armour__Armour_Evasion	popup.base	Runeforged Trailblazer Armour	Руннокованая броня первопроходца	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-6-Body_Armour__Armour_Evasion	popup.base	Runeforged Mantled Mail	Руннокованый укреплённый доспех с кольцами	width=279>210
+DROPDOWN_ITEM	1	items/craft-type-6-Body_Armour__Armour_Evasion	popup.base	Runeforged Lamellar Mail	Руннокованый ламеллярный доспех	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-6-Body_Armour__Armour_Evasion	popup.base	Runeforged Explorer Armour	Руннокованая броня исследователя	width=214>210
+DD_CLIPPED	1	items/craft-type-6-Body_Armour__Armour_Evasion/dd:popup.base		Runeforged Mantled Mail	Руннокованый укреплённый доспех с кольцами	text=808..1008 viewport=808..1004
+DROPDOWN_ITEM	1	items/craft-type-7-Body_Armour__Armour_Evasion_Energy_Shield	popup.base	Runeforged Grand Regalia	Руннокованое великолепное облачение	width=235>210
+DROPDOWN_ITEM	1	items/craft-type-7-Body_Armour__Armour_Evasion_Energy_Shield	popup.base	Runeforged Sacrificial Regalia	Руннокованое жертвенное облачение	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-8-Body_Armour__Energy_Shield	popup.base	Runeforged Enlightened Robe	Руннокованый наряд просвещённого	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-8-Body_Armour__Energy_Shield	popup.base	Runeforged Vile Robe	Руннокованое нечестивое облачение	width=219>210
+DROPDOWN_ITEM	1	items/craft-type-8-Body_Armour__Energy_Shield	popup.base	Runeforged Ceremonial Robe	Руннокованое церемониальное одеяние	width=239>210
+DROPDOWN_ITEM	1	items/craft-type-8-Body_Armour__Energy_Shield	popup.base	Runeforged Adherent's Raiment	Руннокованое одеяние приверженца	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Wyrmscale Coat	Руннокованый доспех из чешуи гивра	width=220>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Exquisite Vest	Руннокованый изысканный нагрудник	width=220>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Lizardscale Coat	Руннокованый доспех из чешуи ящера	width=226>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Hardleather Coat	Руннокованая куртка из грубой кожи	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Layered Vest	Руннокованый многослойный нагрудник	width=235>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Smuggler Coat	Руннокованая куртка контрабандиста	width=219>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Serpentscale Coat	Руннокованый доспех из змеиной чешуи	width=237>210
+DROPDOWN_ITEM	1	items/craft-type-9-Body_Armour__Evasion	popup.base	Runeforged Scout's Vest	Руннокованая безрукавка разведчика	width=220>210
+DROPDOWN_ITEM	1	items/craft-type-10-Body_Armour__Evasion_Energy_Shield	popup.base	Runeforged Falconer's Jacket	Руннокованая накидка сокольничего	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-10-Body_Armour__Evasion_Energy_Shield	popup.base	Runeforged Hawker's Jacket	Руннокованая накидка ястребятника	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-10-Body_Armour__Evasion_Energy_Shield	popup.base	Runeforged Monastic Garb	Руннокованое монастырское одеяние	width=222>210
+DROPDOWN_SELECTED	1	items/craft-type-12-Boots__Armour	popup.base	Runeforged Tasalian Greaves	Руннокованые поножи Тасалио	width=183>180
+DROPDOWN_ITEM	1	items/craft-type-12-Boots__Armour	popup.base	Runeforged Monument Greaves	Руннокованые монументальные поножи	width=235>210
+DROPDOWN_ITEM	1	items/craft-type-12-Boots__Armour	popup.base	Runeforged Reefsteel Greaves	Руннокованые стальные рифлёные поножи	width=256>210
+DROPDOWN_ITEM	1	items/craft-type-12-Boots__Armour	popup.base	Runeforged Trimmed Greaves	Руннокованые подогнанные поножи	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-13-Boots__Armour_Energy_Shield	popup.base	Runeforged Gilt Leggings	Руннокованые позолоченные сапоги	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-14-Boots__Armour_Evasion	popup.base	Runeforged Blacksteel Sabatons	Руннокованые сабатоны из чёрной стали	width=242>210
+DROPDOWN_ITEM	1	items/craft-type-14-Boots__Armour_Evasion	popup.base	Runeforged Noble Sabatons	Руннокованые сабатоны дворянина	width=210>210
+DROPDOWN_ITEM	1	items/craft-type-14-Boots__Armour_Evasion	popup.base	Runeforged Stacked Sabatons	Руннокованые пластинчатые сабатоны	width=230>210
+DROPDOWN_ITEM	1	items/craft-type-14-Boots__Armour_Evasion	popup.base	Runeforged Mail Sabatons	Руннокованые кольчужные сабатоны	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-15-Boots__Armour_Evasion_Energy_Shield	popup.base	Runeforged Grand Cuisses	Руннокованые великолепные набедренники	width=259>210
+DROPDOWN_SELECTED	1	items/craft-type-16-Boots__Energy_Shield	popup.base	Runeforged Sekhema Sandals	Руннокованые сандалии Сехемы	width=194>180
+DROPDOWN_ITEM	1	items/craft-type-16-Boots__Energy_Shield	popup.base	Runeforged Sandsworn Sandals	Руннокованые сандалии хранителя песков	width=251>210
+DROPDOWN_ITEM	1	items/craft-type-16-Boots__Energy_Shield	popup.base	Runeforged Bound Sandals	Руннокованые сандалии с обмотками	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-16-Boots__Energy_Shield	popup.base	Runeforged Straw Sandals	Руннокованые соломенные сандалии	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Drakeskin Boots	Руннокованые сапоги из кожи рептилии	width=232>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Dragonscale Boots	Руннокованые сапоги из кожи дракона	width=225>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Cavalry Boots	Руннокованые кавалерийские сапоги	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Cinched Boots	Руннокованые сапоги со шнуровкой	width=210>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Serpentscale Boots	Руннокованые сапоги из змеиной кожи	width=226>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Leatherplate Boots	Руннокованые сапоги с кожаными пластинами	width=273>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Lizardscale Boots	Руннокованые сапоги из кожи ящера	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-17-Boots__Evasion	popup.base	Runeforged Steeltoe Boots	Руннокованые сапоги со стальным носком	width=250>210
+DROPDOWN_ITEM	1	items/craft-type-18-Boots__Evasion_Energy_Shield	popup.base	Runeforged Quickslip Shoes	Руннокованые ботинки быстрого шага	width=223>210
+DROPDOWN_ITEM	1	items/craft-type-18-Boots__Evasion_Energy_Shield	popup.base	Runeforged Charmed Shoes	Руннокованые зачарованные ботинки	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-18-Boots__Evasion_Energy_Shield	popup.base	Runeforged Treerunner Shoes	Руннокованые ботинки лесного гонца	width=220>210
+DROPDOWN_ITEM	1	items/craft-type-18-Boots__Evasion_Energy_Shield	popup.base	Runeforged Steelpoint Shoes	Руннокованые ботинки со стальным носком	width=257>210
+DROPDOWN_ITEM	1	items/craft-type-22-Crossbow	popup.base	Runeforged Bombard Crossbow	Руннокованый самострел бомбардира	width=226>210
+DROPDOWN_ITEM	1	items/craft-type-22-Crossbow	popup.base	Runeforged Makeshift Crossbow	Руннокованый самодельный самострел	width=235>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Massive Mitts	Руннокованые массивные рукавицы	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Ornate Mitts	Руннокованые фактурные рукавицы	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Grand Mitts	Руннокованые величественные рукавицы	width=243>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Feathered Mitts	Руннокованые оперённые рукавицы	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Detailed Mitts	Руннокованые украшенные рукавицы	width=219>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Bolstered Mitts	Руннокованые укреплённые рукавицы	width=223>210
+DROPDOWN_ITEM	1	items/craft-type-29-Gloves__Armour	popup.base	Runeforged Tempered Mitts	Руннокованые закалённые рукавицы	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Adherent Cuffs	Руннокованые манжеты приверженца	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Gleaming Cuffs	Руннокованые сверкающие манжеты	width=217>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Bound Cuffs	Руннокованые обвязанные манжеты	width=213>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Ornate Cuffs	Руннокованые изысканные манжеты	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Righteous Cuffs	Руннокованые манжеты праведника	width=212>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Kalguuran Cuffs	Руннокованые калгууранские манжеты	width=227>210
+DROPDOWN_ITEM	1	items/craft-type-30-Gloves__Armour_Energy_Shield	popup.base	Runeforged Rope Cuffs	Руннокованые верёвочные манжеты	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Blacksteel Gauntlets	Руннокованые перчатки из чёрной стали	width=238>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Ornate Gauntlets	Руннокованые изысканные перчатки	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Steelmail Gauntlets	Руннокованые стальные кольчужные перчатки	width=274>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Zealot Gauntlets	Руннокованые перчатки подвижника	width=213>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Burnished Gauntlets	Руннокованые полированные перчатки	width=230>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Doubled Gauntlets	Руннокованые двухслойные перчатки	width=220>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Layered Gauntlets	Руннокованые пластинчатые перчатки	width=226>210
+DROPDOWN_ITEM	1	items/craft-type-31-Gloves__Armour_Evasion	popup.base	Runeforged Ringmail Gauntlets	Руннокованые кольчужные перчатки	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-32-Gloves__Armour_Evasion_Energy_Shield	popup.base	Runeforged Grand Manchettes	Руннокованые великолепные манжеты	width=228>210
+DROPDOWN_SELECTED	1	items/craft-type-32-Gloves__Armour_Evasion_Energy_Shield	popup.type	Gloves: Armour/Evasion/Energy Shield	Перчатки: Броня/Уклонение/Энергетический щит	width=287>275
+DROPDOWN_SELECTED	1	items/craft-type-33-Gloves__Energy_Shield	popup.base	Runeforged Sirenscale Gloves	Руннокованые перчатки из чешуи сирены	width=243>180
+DROPDOWN_ITEM	1	items/craft-type-33-Gloves__Energy_Shield	popup.base	Runeforged Sirenscale Gloves	Руннокованые перчатки из чешуи сирены	width=243>210
+DROPDOWN_ITEM	1	items/craft-type-33-Gloves__Energy_Shield	popup.base	Runeforged Adorned Gloves	Руннокованые украшенные перчатки	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-33-Gloves__Energy_Shield	popup.base	Runeforged Pauascale Gloves	Руннокованые перчатки с перламутром	width=232>210
+DROPDOWN_ITEM	1	items/craft-type-33-Gloves__Energy_Shield	popup.base	Runeforged Intricate Gloves	Руннокованые затейливые перчатки	width=213>210
+DROPDOWN_ITEM	1	items/craft-type-33-Gloves__Energy_Shield	popup.base	Runeforged Jewelled Gloves	Руннокованые инкрустированные перчатки	width=253>210
+DROPDOWN_ITEM	1	items/craft-type-34-Gloves__Evasion	popup.base	Runeforged Polished Bracers	Руннокованые полированные наручи	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-34-Gloves__Evasion	popup.base	Runeforged Grand Bracers	Руннокованые великолепные наручи	width=217>210
+DROPDOWN_ITEM	1	items/craft-type-34-Gloves__Evasion	popup.base	Runeforged Refined Bracers	Руннокованые обрамлённые наручи	width=213>210
+DROPDOWN_SELECTED	1	items/craft-type-35-Gloves__Evasion_Energy_Shield	popup.base	Runeforged Secured Wraps	Руннокованые крепкие обмотки	width=185>180
+DROPDOWN_ITEM	1	items/craft-type-35-Gloves__Evasion_Energy_Shield	popup.base	Runeforged Adorned Wraps	Руннокованые украшенные обмотки	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Imperial Greathelm	Руннокованый имперский большой шлем	width=243>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Paragon Greathelm	Руннокованый большой шлем эталона	width=228>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Masked Greathelm	Руннокованый большой шлем с маской	width=232>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Guardian Greathelm	Руннокованый большой шлем стража	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Warmonger Greathelm	Руннокованый большой шлем зачинщика	width=243>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Noble Greathelm	Руннокованый большой шлем дворянина	width=243>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Goliath Greathelm	Руннокованый большой шлем голиафа	width=231>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Elegant Greathelm	Руннокованый элегантный большой шлем	width=248>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Sentinel Greathelm	Руннокованый большой шлем часового	width=232>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Fierce Greathelm	Руннокованый свирепый большой шлем	width=237>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Commander Greathelm	Руннокованый большой шлем командира	width=244>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Warrior Greathelm	Руннокованый большой шлем воина	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Elite Greathelm	Руннокованый большой шлем элиты	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Spired Greathelm	Руннокованый остроконечный большой шлем	width=269>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Wrapped Greathelm	Руннокованый обмотанный большой шлем	width=252>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Soldier Greathelm	Руннокованый большой шлем солдата	width=228>210
+DROPDOWN_ITEM	1	items/craft-type-37-Helmet__Armour	popup.base	Runeforged Rusted Greathelm	Руннокованый ржавый большой шлем	width=225>210
+DROPDOWN_ITEM	1	items/craft-type-38-Helmet__Armour_Energy_Shield	popup.base	Runeforged Hallowed Crown	Руннокованая корона посвящённого	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-38-Helmet__Armour_Energy_Shield	popup.base	Runeforged Spiritbone Crown	Руннокованая корона из костей духа	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-41-Helmet__Energy_Shield	popup.base	Runeforged Sandsworn Tiara	Руннокованая тиара хранителя песков	width=226>210
+DROPDOWN_ITEM	1	items/craft-type-42-Helmet__Evasion	popup.base	Runeforged Desert Cap	Руннокованый капюшон пустынника	width=212>210
+DROPDOWN_ITEM	1	items/craft-type-42-Helmet__Evasion	popup.base	Runeforged Wrapped Cap	Руннокованый обмотанный капюшон	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-42-Helmet__Evasion	popup.base	Runeforged Shabby Hood	Руннокованый потрёпанный капюшон	width=222>210
+DROPDOWN_ITEM	1	items/craft-type-43-Helmet__Evasion_Energy_Shield	popup.base	Runeforged Grinning Mask	Руннокованая ухмыляющаяся маска	width=215>210
+DROPDOWN_ITEM	1	items/craft-type-47-One_Hand_Mace	popup.base	Runeforged Kalguuran Forgehammer	Руннокованый калгууранский кузнечный молот	width=274>210
+DROPDOWN_SELECTED	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Tawhoan Tower Shield	Руннокованый ростовой щит Тахоа	width=205>180
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Fortress Tower Shield	Руннокованый крепостной ростовой щит	width=238>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Blacksteel Tower Shield	Руннокованый ростовой щит из чёрной стали	width=266>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Royal Tower Shield	Руннокованый царский ростовой щит	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Goldworked Tower Shield	Руннокованый покрытый золотом ростовой щит	width=280>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Noble Tower Shield	Руннокованый ростовой щит дворянина	width=234>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Defiant Tower Shield	Руннокованый непокорный ростовой щит	width=242>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Bulwark Tower Shield	Руннокованый фортовый ростовой щит	width=231>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Phalanx Tower Shield	Руннокованый ростовой щит фаланги	width=222>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Ancestor Tower Shield	Руннокованый ростовой щит предков	width=219>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Crucible Tower Shield	Руннокованый закалённый ростовой щит	width=241>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Stone Tower Shield	Руннокованый каменный ростовой щит	width=229>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Heraldric Tower Shield	Руннокованый геральдический ростовой щит	width=265>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Rampart Tower Shield	Руннокованый бастионный ростовой щит	width=241>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Effigial Tower Shield	Руннокованый тотемный ростовой щит	width=228>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Barricade Tower Shield	Руннокованый баррикадный ростовой щит	width=249>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Braced Tower Shield	Руннокованый окованный ростовой щит	width=234>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Painted Tower Shield	Руннокованый расписной ростовой щит	width=233>210
+DROPDOWN_ITEM	1	items/craft-type-53-Shield__Armour	popup.base	Runeforged Splintered Tower Shield	Руннокованый обшарпанный ростовой щит	width=253>210
+DROPDOWN_SELECTED	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Blacksteel Crest Shield	Гербовый щит из чёрной стали	width=182>180
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Blacksteel Crest Shield	Руннокованый гербовый щит из чёрной стали	width=267>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Sekheman Crest Shield	Руннокованый гербовый щит Сехемы	width=219>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Deified Crest Shield	Руннокованый гербовый щит божества	width=227>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Intricate Crest Shield	Руннокованый затейливый гербовый щит	width=242>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Glowering Crest Shield	Руннокованый угрожающий гербовый щит	width=246>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Quartered Crest Shield	Руннокованый расчетверённый гербовый щит	width=270>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Empyreal Crest Shield	Руннокованый небесный гербовый щит	width=230>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Dekharan Crest Shield	Руннокованый гербовый щит дехара	width=214>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Stoic Crest Shield	Руннокованый гербовый щит стоика	width=211>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Seer Crest Shield	Руннокованый гербовый щит провидца	width=229>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Wayward Crest Shield	Руннокованый неуступчивый гербовый щит	width=254>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Omen Crest Shield	Руннокованый гербовый щит знамения	width=229>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Sectarian Crest Shield	Руннокованый гербовый щит сектанта	width=224>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Jingling Crest Shield	Руннокованый звенящий гербовый щит	width=230>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Emblem Crest Shield	Руннокованый гербовый щит с эмблемой	width=242>210
+DROPDOWN_ITEM	1	items/craft-type-54-Shield__Armour_Energy_Shield	popup.base	Runeforged Sigil Crest Shield	Руннокованый гербовый щит с символикой	width=252>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Grand Targe	Руннокованый великолепный тарджет	width=224>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Mammoth Targe	Руннокованый тарджет на меху мамонта	width=237>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Polished Targe	Руннокованый полированный тарджет	width=225>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Stratified Targe	Руннокованый многослойный тарджет	width=224>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Feathered Targe	Руннокованый украшенный перьями тарджет	width=265>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Crescent Targe	Руннокованый тарджет с полумесяцем	width=228>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Studded Targe	Руннокованый тарджет с заклёпками	width=216>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Pelage Targe	Руннокованый отделанный мехом тарджет	width=250>210
+DROPDOWN_ITEM	1	items/craft-type-55-Shield__Armour_Evasion	popup.base	Runeforged Hardwood Targe	Руннокованый тарджет из твёрдой древесины	width=270>210
+DROPDOWN_ITEM	1	items/craft-type-56-Shield__Evasion	popup.base	Runeforged Gutspike Buckler	Руннокованый баклер с заострённым шипом	width=262>210
+DROPDOWN_ITEM	1	items/craft-type-56-Shield__Evasion	popup.base	Runeforged Bladeguard Buckler	Руннокованый баклер с наконечником	width=224>210
+DROPDOWN_ITEM	1	items/craft-type-56-Shield__Evasion	popup.base	Runeforged Spikeward Buckler	Руннокованый баклер с колющим шипом	width=241>210
+DROPDOWN_ITEM	1	items/craft-type-56-Shield__Evasion	popup.base	Runeforged Pearl Buckler	Руннокованый перламутровый баклер	width=224>210
+DROPDOWN_ITEM	1	items/craft-type-56-Shield__Evasion	popup.base	Runeforged Plated Buckler	Руннокованый облицованный баклер	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-57-Spear	popup.base	Runeforged Hardwood Spear	Руннокованое копьё из твёрдой древесины	width=254>210
+DROPDOWN_ITEM	1	items/craft-type-57-Spear	popup.base	Runeforged Ironhead Spear	Руннокованое копьё с железным наконечником	width=278>210
+DROPDOWN_ITEM	1	items/craft-type-59-Staff__Warstaff	popup.base	Steelpoint Quarterstaff	Боевой посох со стальным наконечником	width=243>210
+DROPDOWN_ITEM	1	items/craft-type-60-Talisman	popup.base	Runeforged Changeling Talisman	Руннокованый талисман-перевёртыш	width=221>210
+DROPDOWN_ITEM	1	items/craft-type-60-Talisman	popup.base	Runeforged Familial Talisman	Руннокованый наследственный талисман	width=245>210
+DROPDOWN_ITEM	1	items/craft-type-60-Talisman	popup.base	Runeforged Nettle Talisman	Руннокованый талисман из крапивы	width=212>210
+DROPDOWN_ITEM	1	items/craft-type-64-Two_Hand_Mace	popup.base	Runeforged Pointed Maul	Руннокованая остроконечная дубина	width=218>210
+DROPDOWN_ITEM	1	items/craft-type-64-Two_Hand_Mace	popup.base	Runeforged Leaden Greathammer	Руннокованый освинцованный молот	width=218>210
+ENGLISH	5	config/static-labels		Default	Default	Default
+DROPDOWN_SELECTED	2	config/all	tab.385	Unravelling Frost	Бесконтрольный мороз	width=112>98
+DROPDOWN_SELECTED	2	config/all	tab.743	Elemental Overload	Стихийная перегрузка	width=107>98
+CLIPPED	1	compare/default		^7No comparison build loaded.	^7Билд для сравнения не загружен.	text=173..451 viewport=312..1872
+CLIPPED	1	compare/default		^7Click ^x33FF77Import...^7 above to import a build to compare against.	^7Клик ^x33FF77Импорт...^7 выше, чтобы импортировать билд для сравнения.	text=100..524 viewport=312..1872

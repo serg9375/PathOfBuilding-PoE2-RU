@@ -1,0 +1,710 @@
+﻿# Правки по итогам обхода интерфейса (ru/tools/audit_ui.ps1): недостающие строки, укороченные подписи для тесных мест.
+# Формат: английский<TAB>русский. Перекрывает ru/ui_tr/*.tsv и ru/ui_overrides.tsv.
+"Offence/Defence" not supported.  Select a specific stat from the dropdown.	«Наступл./Защита» не поддерживается. Выберите стат. в списке.
+# (Tier #): #%	# (ранг #): #%
+# Warnings	# <1:предупреждение|предупреждения|предупреждений>
+# of Challenger Charges (if not maximum):	Зарядов претендента (не макс.):
+# of Freeze / Shock / Ignite on Enemy:	Заморозка / Шок / Поджог на враге (#):
+# of Ghost Shrouds (if not maximum):	Призрачных покровов (не макс.):
+# of Inspiration Charges (if not maximum):	Зарядов вдохновения (не макс.):
+# of Minions in your Presence:	# приспешников в присутствии:
+# of Siphoning Charges (if not maximum):	Зарядов переливания (не макс.):
+# of seconds Affected by a Warcry Buff:	Секунд под боевым кличем:
+#/# (Cannot apply to any of the active skills)	#/# (не применимо ни к одному активному умению)
+%Inc Evasion from Tree	%Укл. от древа
+("Any" will just use the first conqueror if you add it to build, more on that later)	(«Любой» при добавлении в билд просто возьмёт первого завоевателя; подробнее ниже)
+(Current)	(текущий)
+(Immune)	(иммун.)
+(e.g. class:invoker myfilename)	(напр. class:invoker имяфайла)
+(highlighted nodes will stay highlighted, and will be allocated when a node is clicked on the tree)	(подсвеченные узлы остаются подсвеченными и будут выбраны при клике по узлу на древе)
+* default of 5, some scroll bars have more or less extreme modifiers to scroll speed	* по умолчанию 5; у некоторых полос прокрутки множитель скорости больше или меньше
+* if allocating a line/path of un-allocated attribute nodes, all will be set to the selected attribute	* если выбирается цепочка невыбранных узлов характеристик, все они получат выбранную характеристику
+- If you have a set named Leveling, it will not match to other sets named Leveling	- Набор с названием ^4Leveling^7 не совпадёт с наборами, названными просто Leveling
+- If you would like a single set to be used in multiple Loadouts, you can put the identifiers in the braces separated by commas. For example, an Item Set could be named "Early Game {1,2}" and there could be Tree, Skill, and Config Sets with {1} and {2}, resulting in two loadouts linked to the same Item Set	- Чтобы один набор входил в несколько лоадаутов, перечислите идентификаторы в скобках через запятую. Например, набор предметов «Начало игры {1,2}» и наборы древа, умений и конфига с {1} и {2} дадут два лоадаута с одним набором предметов
+- The name of the Loadout in the dropdown is based on the name of the Tree Set, identifiers are shown for clarity when using sets multiple times	- Название лоадаута в списке берётся из названия набора древа; идентификаторы показываются для ясности, если наборы используются несколько раз
+- These sets can have differing colour formatting so long as the identifier texts match	- Цветовое оформление наборов может отличаться, если совпадают идентификаторы
+1% increased Movement Speed per 20 Rampage	1% повышения скорости передвижения за каждые 20 зарядов буйства
+1% increased character size per stack.	1% увеличения размера персонажа за заряд.
+1% increased movement speed	1% повышения скорости передвижения
+1) All four sets share the same name and colour formatting, e.g. "Leveling"	1) У всех четырёх наборов одинаковые название и цветовое оформление, например «Прокачка»
+10 units equals 1 metre	10 единиц равны 1 метру
+15% increased Evasion Rating	15% повышения уклонения
+2 Add. Proj. Chance	Шанс +2 снаряда
+2% increased Damage per 20 Rampage	2% повышения урона за каждые 20 зарядов буйства
+2) All four sets have the same alphanumeric identifier inside of braces { } at the end of the name, e.g. "Leveling Tree {1}", "Leveling Items {1}", "Leveling Skills {1}", "Leveling Config {1}"	2) У всех четырёх наборов в конце названия в фигурных скобках { } одинаковый буквенно-цифровой идентификатор, например «Прокачка Древо {1}», «Прокачка Предметы {1}», «Прокачка Умения {1}», «Прокачка Конфиг {1}»
+3% increased Skill Speed	3% повышения скорости умений
+3) If there is only one set for a set type (except passive tree), e.g. "Default" config set, it will be assigned to all existing loadouts.	3) Если для какого-то типа наборов (кроме древа) есть только один набор, например конфиг «По умолчанию», он назначается всем существующим лоадаутам.
+5% increased Attack Speed	5% повышения скорости атаки
+5% increased Cast Speed	5% повышения скорости сотворения чар
+A file already exists at:	Файл уже существует:
+A great way to use these is to create skill sets for different level gaps, allowing you to plan out which skills you can run at certain points in your levelling progression.	Удобно создавать наборы умений для разных промежутков уровней и планировать, какие умения можно использовать на определённых этапах прокачки.
+A minimum weight can be added for a node. This will filter results to only seeds with at least that much weight from those nodes.	Для узла можно задать минимальный вес: в результатах останутся только зёрна с таким или большим весом от этих узлов.
+A more realistic value would be to match your Arcane Cloak spend %.	Реалистичнее указать процент, расходуемый «Чародейским покровом».
+Absolution: Count skill damage once	Отпущение: считать урон один раз
+Access denied	Отказано в доступе
+Active Skill ##'s Main Minion Skill:	Осн. умение приспешника (акт. умение №#):
+Active Skill ##:	Активное умение №#:
+Add Item Text	Текст предмета
+Adding ^ and then a number or hex code before text will change the colour of the text, eg ^7 will make the following text white until the next colour marker is set.	Символ ^ и число или hex-код перед текстом меняют цвет текста, например ^^77 делает следующий текст белым до следующего цветового кода.
+Advanced tricks:	Приёмы для опытных:
+Affects the DPS of Perforate in Blood Stance.	Влияет на УВС умения «Пронзающие шипы» в стойке крови.
+Ailment Threshold	Порог состояний
+Allocate Dexterity for an unallocated Attribute node or	Выбрать Ловкость для невыбранного узла характеристики или
+Allocate Intelligence for an unallocated Attribute node or	Выбрать Интеллект для невыбранного узла характеристики или
+Allocate Strength for an unallocated Attribute node or	Выбрать Силу для невыбранного узла характеристики или
+Allow tree download	Разрешить загрузку древа
+Also implies you've crit recently if the value is 3s or below	Также подразумевает недавний крит, если значение 3 с или меньше
+Amount of Rage Sacrificed (if not maximum):	Принесено свирепости (не макс.):
+Amount of stacks of Hoarfrost applied to the enemy.	Число зарядов «Изморози», наложенных на врага.
+AncestralEmpower+	Усил. предков+
+Append	Дописать
+Applies mods that use `while stationary` and `per / every second while stationary`	Применяет моды «пока вы неподвижны» и «за каждую секунду неподвижности»
+Are you animating Lingering Blades?	Анимируете «Задерживающиеся клинки»?
+Are you out of Life Flask uses?	Нет зарядов флакона здоровья?
+Are your Minions always on Full Life?	Приспешники всегда с полным здоровьем?
+Arm. as Deflection	Броня как откл.
+Armour Break / hit	Разр. брони/удар
+Assumes calculated average if no value is specified.	Если значение не задано, берётся рассчитанное среднее.
+Attack/Cast Speed	Скор. атаки/чар
+Attribute Shortcuts:	Горячие клавиши характеристик:
+Auras with the highest effect will take priority	Приоритет у аур с наибольшим эффектом
+Auras with the highest effect will take priority, your curses will take priority over a support's	Приоритет у аур с наибольшим эффектом и ваших проклятий
+Authorize with Path of Exile	Вход через Path of Exile
+Average Hit	Среднее попадание
+Average Poison Roll	Ср. бросок яда
+Base Maximum Rage is 30, and inherently grants 1% More Attack Damage per 1 Rage	Базовый максимум свирепости - 30; каждая единица даёт 1% увеличенного урона атак
+Based on Openarl's Path of Building	На основе Path of Building от Openarl
+Beast Library	Библ. зверей
+Blade Vortex blade count:	Клинков «Вихря клинков»:
+Bleed Chance	Шанс кровотечения
+Bleed DPS	УВС кровотечения
+Block Chance	Шанс блока
+Blocked a Hit from a Unique enemy in the past 10s?	Блок удара уникального врага за 10 с?
+Boss's Face Broken refers to unique bosses defeated in the campaign that have a skull marker on the World Screen. Rare monster encounters with the skull marker do not count.	«Лицо босса разбито» относится к уникальным боссам кампании с меткой черепа на карте мира. Встречи с редкими монстрами с меткой черепа не считаются.
+Build file exported successfully to:	Файл билда успешно экспортирован:
+Builds	Билды
+Chance To Ignore PDR Mode:	Режим игнорирования снижения физ. урона:
+Chance to Rearm	Шанс перевзвода
+Check for update	Проверить обновления
+Clicking "Copy Trade URL" will copy a few results to a trade link which can be pasted into your browser.	«Копировать ссылку» копирует несколько результатов в ссылку на обмен, которую можно вставить в браузер.
+Clicking the "Find Timeless Jewel" button on the bottom bar in the tree tab will open a UI that lets you:	Кнопка «Вневр. самоцвет» в нижней панели вкладки «Древо» открывает окно, где можно:
+Close Build (gives save prompt if unsaved)	Закрыть билд (спросит о сохранении, если есть изменения)
+Combined DPS	Общий УВС
+Combo is built by successfully Striking Enemies.	Комбо накапливается успешными ударами по врагам.
+Companion Ally	Союз. компаньон
+Configure the radius of an enemy hitbox to calculate some area overlapping (shotgunning) effects.	Радиус хитбокса врага для расчёта некоторых эффектов наложения областей («дробовика»).
+Contents	Содержание
+Copy	Копир.
+Copy + Convert	Копия + конверт.
+Copy Build	Копировать билд
+Copy export xml to clipboard (hold key during export)	Скопировать экспортируемый xml в буфер (удерживайте клавишу при экспорте)
+Corrosion has no stack limit	У «Коррозии» нет предела зарядов
+Corrosion lasts 4 seconds and refreshes the duration of existing Corrosion stacks	«Коррозия» длится 4 секунды и обновляет длительность действующих зарядов
+Could not connect to the server.	Не удалось подключиться к серверу.
+Count Skill Reservation towards eHP?	Учитывать резервирование умений в EHP?
+Crit Chance	Шанс крита
+Crit Multiplier	Множитель крита
+Cruelty is a buff provided by Cruelty Support which grants	«Злость» - бафф от поддержки «Злость», дающий
+Ctrl + LMB	Ctrl + ЛКМ
+Ctrl + RMB	Ctrl + ПКМ
+Ctrl + V or RMB	Ctrl + V или ПКМ
+Ctrl + W or	Ctrl + W или
+Curse Delay	Задержка прокл.
+Custom PvP Damage multiplier percent:	Свой множитель урона PvP, %:
+Cut	Вырезать
+Default is 1; maximum is 5.	По умолчанию 1; максимум 5.
+Deflect Effect	Эфф. отклонения
+Delete equipment:	Удал. экип.:
+Delete jewels:	Очистить:
+Delete skills:	Очистить:
+Developer Information:	Для разработчиков:
+Developer Mode Shortcuts:	Горячие клавиши режима разработчика:
+Developer Use	Для разработчиков
+Disable Dev AutoSave:	Не автосохранять в ветке dev:
+Disable EHP gain on block/suppress:	Не считать EHP от блока/подавления:
+Discard	Отбросить
+Dismiss	Закрыть
+Dmg. of all Bleeds	Урон кровотеч.
+Dmg. of all Ignites	Урон поджогов
+Dmg. of all Poisons	Урон отравлений
+Do not Autosave builds while on Dev branch	Не сохранять билды автоматически в ветке dev
+Do you want to save them before exiting?	Сохранить их перед выходом?
+Do you want to save them before updating?	Сохранить их перед обновлением?
+Do you want to save them now?	Сохранить их сейчас?
+Do your Minions use Endur. Charges?	Приспешники исп. заряды выносливости?
+Do your Minions use Frenzy Charges?	Приспешники используют заряды ярости?
+Do your Minions use Power Charges?	Приспешники используют заряды энергии?
+Do your minions have Unholy Might?	У приспешников Нечестивое могущество?
+DoT DPS	УВС от DoT
+DoT taken	Получаемый DoT
+Doing this multiple times will copy later results in case the first one didn't show results.	Повторные нажатия копируют следующие результаты, если по первым ничего не нашлось.
+Dots and Build Degens:	УВС со временем и деградация:
+Double-clicking one will add the jewel with that seed and keystone to your build.	Двойной клик добавит в билд самоцвет с этим зерном и ключевым узлом.
+ENERGY SHIELD	ЭЩ
+ES Recharge started past 2 seconds?	Перезарядка ЭЩ идёт больше 2 с?
+Each Faerie Fire Debuff causes Hits against the affected target to Gain 2% of damage as Extra Damage of a random Element.	Каждый дебафф «Волшебный огонь» заставляет удары по цели получать 2% урона как дополнительный урон случайной стихии.
+Each Magic enemy grants 2 Power	Каждый магический враг даёт 2 мощи
+Each Normal enemy grants 1 Power	Каждый обычный враг даёт 1 мощь
+Each Rare enemy grants 10 Power	Каждый редкий враг даёт 10 мощи
+Each Unique enemy grants 20 Power	Каждый уникальный враг даёт 20 мощи
+Each stack of Corrosion applies -5000 to total Armour and -1000 to total Evasion Rating to the enemy.	Каждый заряд «Коррозии» даёт врагу -5000 к общей броне и -1000 к общему уклонению.
+Eff. Bolt Count	Эфф. болтов
+Eff. Maximum Hit Taken	Эфф. макс. удар
+Eff. Reload Time	Эфф. вр. перез.
+Effective DPS	Эфф. УВС
+Effective DoT Pool	Эфф. пул DoT
+Effective Hit Pool	Эфф. пул ударов
+Electrocute Buildup	Накоп. электриз.
+Enable "path trace mode"	Включить «режим трассировки пути»
+Enable / disable gems	Включить / выключить камни
+Enable / disable gems from Full DPS	Включить / выключить камни в полном УВС
+Enchant #1:	Зачарование №1:
+Enchant #2:	Зачарование №2:
+Enchant #3:	Зачарование №3:
+Enemy Max Resistance is always 75%	Макс. сопротивление врага всегда 75%
+Enemy Skill Physical Overwhelm:	Физ. подавление умения врага:
+Enemy critical strike multiplier:	Множитель крит. удара врага:
+EnemyConditions	Условия врага
+EnemyMods	Моды врага
+Energy Shield	Энергетический щит
+Energy Shield Recharge started Recently?	Перезарядка ЭЩ началась недавно?
+Energy Shield leech	Похищ. ЭЩ
+Energy Shield regen	Рег. ЭЩ
+Ensnared enemies always count as moving, and have less movement speed while trying to break the snare.	Опутанные враги всегда считаются движущимися и двигаются медленнее, пока пытаются вырваться.
+Enter the new name for this build:	Введите новое название билда:
+Enter the new name for this folder:	Введите новое название папки:
+Eva. as Deflection	Укл. как откл.
+Experience multiplier:	Множитель опыта:
+Export Selected Sets	Экспорт наборов
+Exposure Effect	Эфф. восприимч.
+FAQ	Частые вопросы
+Faster text delete	Быстрое удаление текста
+File exists	Файл уже существует
+Finally, underneath the Socket Groups window is the Gem Options box. This will let you configure the level of your skills gems as well as sort them by different types of DPS. Really useful for viewing total potential damage vs damage at different levels.	Наконец, под окном групп гнёзд находится блок «Параметры камня». В нём настраивается уровень камней умений и сортировка по разным видам УВС. Очень удобно сравнивать потенциальный урон на разных уровнях.
+Flask 1	Флакон 1
+Flask 2	Флакон 2
+For Militant Faith, if you don't want any nodes to change, you can just sort by devotion. As unchanged nodes add devotion, the ones with the most devotion will be the ones with unchanged nodes	Для «Воинствующей веры», если не нужно менять узлы, просто сортируйте по преданности: неизменённые узлы добавляют преданность, поэтому больше всего её у зёрен с неизменёнными узлами
+For best results, make sure to select your main item set, tree, and skills before opening the popup.	Для лучшего результата перед открытием окна выберите основной набор предметов, древо и умения.
+For example, you could add a socket group for Vitality and then attach Arrogance to the group as a support.	Например, можно добавить группу гнёзд для «Живучести» и подключить к ней «Высокомерие» как поддержку.
+For reference, a level 70 monster has 11148 base life, and a level 80 monster has 31065.	Для справки: у монстра 70 уровня 11148 базового здоровья, у монстра 80 уровня - 31065.
+Freeze Buildup	Накоп. заморозки
+Freeze Chance	Шанс заморозки
+From here, you can view all of the gear slots for your character, such as your weapon, chest armour, and boots. To add an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items available in your build, which are visible in the "All items" window.	Здесь видны все слоты снаряжения персонажа: оружие, нательная броня, сапоги и т. д. Чтобы добавить предмет в слот, нажмите кнопку со стрелкой справа от слота: откроется список всех предметов билда, которые видны в окне «Все предметы».
+From here, you can view all of the skills in your build. There are a few different UI elements that you can use to group your skills and make DPS calculations easier.	Здесь видны все умения билда. Для группировки умений и упрощения расчёта УВС есть несколько элементов интерфейса.
+Full DPS	Полный УВС
+Gem Level	Ур. камня
+Gem Level:	Ур. камня:
+General Shortcuts:	Общие горячие клавиши:
+Generate a code to share this build with other Path of Building users:	Создайте код, чтобы поделиться билдом с другими пользователями Path of Building:
+Green & Blue	Зел. и син.
+Guardian/Pinnacle Boss	Страж/Финал
+Has a default cap of 20 stacks.	По умолчанию максимум 20 зарядов.
+Have you stopped taking DoT recently?	Недавно перестали получать DoT?
+Have you used a Cold Skill Recently?	Недавно использовали умение холода?
+Have you used a Fire Skill Recently?	Недавно использовали умение огня?
+Have you used a Minion Skill Recently?	Недавно использовали умение присп.?
+Have you used a Movement Skill Recently?	Недавно применяли умение движения?
+Have you used a Travel Skill Recently?	Недавно применяли умение перемещения?
+Have your Herald Skills Crit Recently?	Умения-глашатаи нанесли крит недавно?
+Have your Skills Crit Recently?	Ваши умения недавно нанесли крит?
+Help >>	Справка >>
+Help File Introduction	Введение в справку
+Help:	Инфо:
+Herald of Ash's base Burning damage is equal to 25% of Overkill damage.	Базовый урон от горения «Вестника пепла» равен 25% урона от добивания.
+Hex:	Hex-цвет:
+Hide tooltips while held	Скрывать подсказки, пока клавиша зажата
+Hit DPS	УВС попадания
+Hold Shift	Удерживать Shift
+Hotkeys	Горячие клавиши
+Hotswap an allocated attribute node to Dexterity*	сменить выбранный узел характеристики на Ловкость*
+Hotswap an allocated attribute node to Intelligence*	сменить выбранный узел характеристики на Интеллект*
+Hotswap an allocated attribute node to Strength*	сменить выбранный узел характеристики на Силу*
+Hovering over a skill will display a full description of that skill and toggling the "Enabled" checkbox will enable or disable that skill from your build. You can also use the "Include in Full DPS" checkbox to include or exclude that skill from the Full DPS calculation displayed on the left panel.	При наведении на умение показывается его полное описание, а флажок «Вкл.» включает или выключает умение в билде. Флажок «В полный УВС» включает или исключает умение из расчёта полного УВС в левой панели.
+How many spells cast in the last 8 seconds?	Сколько чар за последние 8 секунд?
+Ice Crystal Life	Здор. кристалла
+If a node is in both it will only use the value from desired. The fallback weights can automatically be populated by using	Если узел есть в обоих, берётся значение из основного. Запасные веса можно заполнить автоматически:
+If allocating a non-attribute node, either the last used hotkey (if no hotkey is pressed) or one of the hotkeys above	Если выбирается узел не характеристики, то последняя использованная клавиша (если ничего не нажато) или одна из клавиш выше
+If allocating an attribute node with LMB and no hotkey, a popup to select the attribute will show	Если выбрать узел характеристики ЛКМ без горячей клавиши, появится окно выбора характеристики
+If allocating an attribute node with RMB and no hotkey, the last used hotkey will be the selected attribute	Если выбрать узел характеристики ПКМ без горячей клавиши, будет выбрана характеристика последней использованной клавиши
+If that type has already been added, then moving those sliders will change the values	Если этот тип уже добавлен, перемещение ползунков меняет значения
+If the minimum weight bar is at max, it will turn it into "required", this just means the node needs to show up at least once	Если ползунок минимального веса на максимуме, узел становится «обязательным»: он должен встретиться хотя бы один раз
+If this location is managed by OneDrive, navigate to that folder and manually try	Если это расположение управляется OneDrive, откройте эту папку и вручную попробуйте
+If you are using leveling gear/tree, it will match with other leveling builds.	Если вы используете снаряжение/древо для прокачки, оно будет сопоставлено с другими билдами для прокачки.
+If you click 1 result and shift-click another it will highlight multiple, you can then click "Copy trade URL" to search all of them	Клик по одному результату и Shift+клик по другому выделят несколько; затем «Копировать ссылку» найдёт их все
+If you click on a skill in one of your socket groups, a table will appear on the right showing you the details of that group. You can set which piece of gear the skills are socketed in, as well as the level of each skill, the variant, quality, and count.	Если щёлкнуть по умению в группе гнёзд, справа появится таблица с подробностями группы. Можно указать, в каком предмете размещены умения, а также уровень каждого умения, вариант, качество и количество.
+If you want to search for item upgrades, you can use the "Trade for these items" button to quickly search for items that can improve your gear.	Чтобы искать улучшения предметов, нажмите «Обмен на эти предметы»: так можно быстро найти предметы, которые усилят ваше снаряжение.
+If you wish to add more items, you can copy and paste items using CTRL+C (from the game or trade website) and CTRL+V into the "Shared items" window. Additionally, you can craft items using the "Craft item..." button on the top or create completely customizable items using the "Create custom..." option.	Чтобы добавить предметы, скопируйте их через Ctrl+C (из игры или с сайта обмена) и вставьте через Ctrl+V в окно «Общие предметы». Также можно создать предмет кнопкой «Крафт...» сверху или полностью настраиваемый предмет через «Свой предмет...».
+Ignite Chance	Шанс поджога
+Ignite DPS	УВС поджога
+Ignore weapon swap:	Без зап. оружия:
+Ignores values outside the 0-100 range, defaults to 100% if not specified.	Значения вне диапазона 0-100 игнорируются; если не задано, берётся 100%.
+Impale + Hit DPS	УВС прокола + удара
+Impale Chance	Шанс прокола
+In addition to allowing 'against Maimed Enemies' modifiers to apply,	Помимо применения модификаторов «против покалеченных врагов»,
+Inc. Quiver Effect	Эфф. колчана +%
+Inc. Reload Speed	Повыш. перезар.
+Incision applies 10% chance to Bleed the enemy, up to 10 stacks.	«Разрез» даёт 10% шанс вызвать кровотечение у врага, до 10 зарядов.
+It will fetch the builds most similar to your character and sort them by the latest league and match score.	Оно загружает билды, наиболее похожие на вашего персонажа, и сортирует их по последней лиге и степени совпадения.
+Item Req Mod	Мод. требований
+Items Tab	Вкладка «Предметы»
+Jump to calcs tab	Перейти на вкладку «Расчёты»
+Jump to config tab	Перейти на вкладку «Конфиг»
+Jump to import tab	Перейти на вкладку «Импорт»
+Jump to items tab	Перейти на вкладку «Предметы»
+Jump to notes tab	Перейти на вкладку «Заметки»
+Jump to party tab	Перейти на вкладку «Группа»
+Jump to skills tab	Перейти на вкладку «Умения»
+Jump to tree tab	Перейти на вкладку «Древо»
+Killed a Rare or Unique enemy Recently?	Недавно убили редкого/уник. врага?
+Killed a Shocked enemy in the last 3 Seconds?	Убили шокированного врага за 3 с?
+Killed a poisoned enemy in the last 2 Seconds?	Убили отравленного врага за 2 с?
+Killed enemy affected by your DoT Recently?	Убили врага под вашим DoT недавно?
+Knockback Chance	Шанс отбрасыв.
+LMB / RMB + 1 / I	ЛКМ / ПКМ + 1 / I
+LMB / RMB + 2 / S	ЛКМ / ПКМ + 2 / S
+LMB / RMB + 3 / D	ЛКМ / ПКМ + 3 / D
+Lastly is the search results box. This will list seeds from the best to the worst based on your search parameters.	Наконец, поле результатов поиска: в нём зёрна перечислены от лучшего к худшему по вашим параметрам.
+Life Leech/Flame	Здор. за пламя
+Life leech	Похищ. здоровья
+Life per Remnant	Здор./остаток
+Life regen	Рег. здоровья
+Light Radius	Радиус света
+Limit of Node distance to search (lower = faster)	Дальность поиска узлов (меньше = быстрее)
+Links skills use stats from party members if they are exported	Умения-связи используют характеристики участников группы, если они экспортированы
+Loadouts can be selected from the dropdown in the top middle of the screen. Selecting a Loadout will load all four sets at once. These are automatically registered based on one of three conditions:	Лоадауты выбираются в списке вверху по центру экрана. Выбор лоадаута загружает сразу все четыре набора. Они определяются автоматически по одному из трёх условий:
+Lost a Non-Vaal Guard Skill buff recently?	Недавно потерян бафф охранного умения?
+Lost an Endurance Charge in the past 8s?	Потеряли заряд выносливости за 8 с?
+MH Crit Bifurcates	Раздв. крита ОсР
+Make sure your cloud provider is running then restart Path of Building (PoE2) and try again.	Убедитесь, что облачный сервис запущен, затем перезапустите Path of Building (PoE2) и повторите попытку.
+Mana Leech/Flame	Мана за пламя
+Mana leech	Похищ. маны
+Mana regen	Рег. маны
+Manage Trees (Tree tab only)	Управление древами (только вкладка «Древо»)
+Manage trees... (ctrl-m)	Управл. древами (ctrl-m)
+Mark Effect Mod	Мод. эфф. метки
+Maximum is limited by the number of Projectiles.	Максимум ограничен числом снарядов.
+Maximum is limited by the number of Projectiles., default of 1, if Arrow nova then default of maximum projectiles	Максимум ограничен числом снарядов; по умолчанию 1, для «Стрел-новы» - максимум снарядов
+Maximum is limited by the number of Spikes of Perforate.	Максимум ограничен числом шипов умения «Пронзающие шипы».
+Melee avoid chance	Избег. ближнего боя
+Militant Faith jewels also have the option to select the other mods on the jewel	У самоцветов «Воинствующая вера» можно также выбрать остальные моды самоцвета
+Minion Armour	Присп. броня
+Minion Attack/Cast Speed	Присп. скор. атаки/чар
+Minion Average Hit	Присп. среднее попадание
+Minion Bleed Chance	Присп. шанс кровотечения
+Minion Bleed DPS	Присп. УВС кровотечения
+Minion Block Chance	Присп. шанс блока
+Minion Combined DPS	Присп. общий УВС
+Minion Crit Chance	Присп. шанс крита
+Minion Crit Multiplier	Присп. множитель крита
+Minion Dexterity	Присп. ловкость
+Minion DoT DPS	Присп. УВС от DoT
+Minion Eff. Maximum Hit Taken	Присп. эфф. макс. удар
+Minion Effective Hit Pool	Присп. эфф. пул ударов
+Minion Energy Shield	Присп. энергетический щит
+Minion Energy Shield leech	Присп. похищ. ЭЩ
+Minion Energy Shield regen	Присп. рег. ЭЩ
+Minion Evasion	Присп. уклонение
+Minion Freeze Chance	Присп. шанс заморозки
+Minion Full DPS	Присп. полный УВС
+Minion Hit DPS	Присп. УВС попадания
+Minion Ignite Chance	Присп. шанс поджога
+Minion Ignite DPS	Присп. УВС поджога
+Minion Impale + Hit DPS	Присп. УВС прокола + удара
+Minion Intelligence	Присп. интеллект
+Minion Life	Присп. здоровье
+Minion Life leech	Присп. похищ. здоровья
+Minion Life regen	Присп. рег. здоровья
+Minion Light Radius	Присп. радиус света
+Minion Mana	Присп. мана
+Minion Mana leech	Присп. похищ. маны
+Minion Mana regen	Присп. рег. маны
+Minion Melee avoid chance	Присп. избег. ближнего боя
+Minion Move speed	Присп. скор. передвижения
+Minion Poison DPS	Присп. УВС яда
+Minion Projectile avoid chance	Присп. избег. снарядов
+Minion Rarity of Items found	Присп. редкость предметов
+Minion Recoverable ES	Присп. восст. ЭЩ
+Minion Revival Time	Возрожд. присп.
+Minion Runic Ward	Присп. рун. барьер
+Minion Shock Chance	Присп. шанс шока
+Minion Skill Stat Set	Свойства присп.
+Minion Spell Block Chance	Присп. шанс блока чар
+Minion Spell Suppression Chance	Присп. шанс подавл. чар
+Minion Spell avoid chance	Присп. избег. чар
+Minion Spirit	Присп. дух
+Minion Strength	Присп. сила
+Minion Taken Chaos dmg	Присп. получ. урон хаосом
+Minion Taken Cold dmg	Присп. получ. урон холодом
+Minion Taken Fire dmg	Присп. получ. урон огнём
+Minion Taken Lightning dmg	Присп. получ. урон молнией
+Minion Taken Phys dmg	Присп. получ. физ. урон
+Minion Total Attributes	Присп. сумма характеристик
+Minion is always on Full Energy Shield?	Приспешник всегда с полным ЭЩ?
+Molten Shell reflects damage to the enemy,	«Расплавленный панцирь» отражает урон во врага
+More Reload Speed	Больше перезар.
+Mouse 4	Кнопка мыши 4
+Mouse 4/5	Кнопка мыши 4/5
+Move speed	Скор. передвижения
+Names	Имя
+New build (in build selection menu)	Новый билд (в списке билдов)
+Next, a node change/addition can be selected with the "search for node" dropdown,	Далее изменение/добавление узла выбирается в списке «поиск узла»,
+No Ammo Consume	Экономия боепр.
+No such file or directory	Нет такого файла или каталога
+No summoned Totems in the past 2 seconds?	Нет призванных тотемов за 2 секунды?
+Note: `count` numeric value scales the DPS of associated skill by a scalar.	Примечание: числовое значение «количество» умножает УВС связанного умения на коэффициент.
+Number of Purple Flames of Chayula collected (max 10).	Собрано пурпурных пламён Чаюлы (макс. 10).
+Number of different Ammunition types used in tha past 10s	Число разных типов боеприпасов, использованных за последние 10 с
+Number of different Grenade types used in tha past 10s	Число разных типов гранат, использованных за последние 10 с
+Number of recently applied ailments	Число недавно наложенных состояний
+Number of seconds the enemy has been in your presence.	Число секунд, которое враг провёл в вашем присутствии.
+Number of times you've Blocked in the past 10s	Блоков за последние 10 с
+OH Crit Bifurcates	Раздв. крита ОР
+Offence/Defence	Наступл./защита
+Offensive power shows as red, defensive power as blue.	Наступательная сила показана красным, оборонительная - синим.
+Offerings created by culling enemies gain 1% increased effect per Power.	Подношения, созданные добиванием врагов, получают 1% повышения эффекта за единицу мощи.
+On an equipped item will open it on the edit menu on the right.	На надетом предмете открывает его в меню правки справа.
+Only non-instant spells you cast count	Считаются только неинстантные чары, которые вы применили
+Only the number of different spells you cast count	Считается только число разных чар, которые вы применили
+Open item/gem/etc in poe2wiki.net, or if nothing to open, opens help file	Открыть предмет/камень и т. п. на poe2wiki.net; если открывать нечего, открывается справка
+Open the BuildPlanner export folder.	Открыть папку экспорта BuildPlanner.
+Other Notable Things	Прочее
+Otherwise, specify a new location for your Settings.xml:	Иначе укажите новое расположение для вашего Settings.xml:
+Overflowed Energy Shield is allowed, up to 150%.	Переполненный энергетический щит допускается до 150%.
+Override number of bolts reloaded in the past 6 seconds.	Своё число болтов, перезаряженных за последние 6 секунд.
+Override number of bolts reloaded in the past 8 seconds.	Своё число болтов, перезаряженных за последние 8 секунд.
+Override to the percent chance for the secondary projectiles to hit, default of 60% or 80% with helm enchant. (20% per secondary projectile)	Своё значение шанса попадания вторичных снарядов; по умолчанию 60% или 80% с зачарованием шлема (по 20% за вторичный снаряд).
+Overrides the automatically calculated total Life of your damageable Companions	Заменяет автоматически рассчитанное здоровье ваших компаньонов,
+Overrides the automatically calculated total Life of your damageable Spectres that can be taken before yours	Заменяет автоматически рассчитанное здоровье ваших призраков, которое может быть потеряно раньше вашего
+Parry Duration	Длит. парир.
+Parry Effect Mod	Мод. парирования
+Parry Range	Дальн. парир.
+Parry Range Proj	Парир. снарядов
+Party Tab	Вкладка «Группа»
+Passive Tree Shortcuts:	Горячие клавиши древа пассивных умений:
+Paste	Вставить
+Path of Building has an inbuilt tool in the tree tab to search through seeds to find stats that would be good for your build.	В Path of Building на вкладке «Древо» есть встроенный инструмент перебора зёрен, чтобы найти характеристики, полезные вашему билду.
+Perfect Timing	Идеал. момент
+Permission denied	Отказано в доступе
+PgUp/PgDn/MWheel	PgUp/PgDn/колесо
+Pin Buildup	Накоп. пригвожд.
+Player and Minion Attacks incur an Accuracy penalty based on distance from the origin of the damage to the target,	Атаки игрока и приспешников получают штраф к меткости в зависимости от расстояния от источника урона до цели,
+Points	Оч.
+Poison DPS	УВС яда
+Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.	Мощь определяет силу баффов боевых кличей и зависит от суммарной силы ближайших врагов.
+Power is assumed to be 20 if your target is a Boss, but you can override it here if necessary.	Если цель - босс, мощь считается равной 20, но здесь её можно задать вручную.
+Presence Radius	Рад. присутствия
+Projectile avoid chance	Избег. снарядов
+PvP Tvalue override (ms):	Своё значение T для PvP (мс):
+Quality:	Кач.:
+Rage is capped at Minion's Maximum Rage.	Свирепость ограничена максимумом приспешника.
+Rampage grants the following, up to 1000 stacks:	«Буйство» даёт следующее, до 1000 зарядов:
+Rarity of Items found	Редкость предметов
+Rarity:	Редк.:
+Re-import Current	Повторный импорт
+Rebuild mod cache (hold key during reload / refresh)	Пересобрать кэш модов (удерживайте клавишу при перезагрузке)
+Recoverable ES	Восст. ЭЩ
+Red & Blue	Кр. и син.
+Red & Green	Кр. и зел.
+Redo	Повторить
+Reload Time	Время перезар.
+Remnant Effect Mod	Мод. эфф. ост.
+Rename Build	Переименовать билд
+Rename Folder	Переименовать папку
+Rename item, set, etc.	Переименовать предмет, набор и т. п.
+Restart	Перезапуск
+Roll Ranges	Диапазоны
+Run garbage collector	Запустить сборщик мусора
+Rune #1	Руна №1
+Rune #2	Руна №2
+Rune #3	Руна №3
+Rune #4	Руна №4
+Rune #5	Руна №5
+Rune #6	Руна №6
+Runic Ward	Рун. барьер
+Runic Ward % Cost	Цена барьера, %
+Runic Ward Cost	Цена барьера
+Runic Ward on Block	Барьер за блок
+Rupture applies more bleed damage and faster bleeds for 3 seconds, up to 3 stacks	«Разрывание» усиливает урон от кровотечения и ускоряет его на 3 секунды, до 3 зарядов
+S	S
+Save build to file	Сохранить билд в файл
+Save changes?	Сохранить изменения?
+Save location: ...\Path of Exile 2\BuildPlanner\Unnamed Build [0.4].build	Место сохранения: ...\Path of Exile 2\BuildPlanner\Unnamed Build [0.4].build
+Save this build as a .build file the in-game build planner can load.	Сохранить билд как файл .build для планировщика билдов игры.
+Seconds since last reset. Stoicism I: 1%/s (full 20s). Stoicism II: 2%/s (full 10s).	Секунд с последнего сброса. Стойкость I: 1%/с (полная за 20 с). Стойкость II: 2%/с (полная за 10 с).
+Select all	Выделить всё
+Select previous/next tree respectively	Выбрать предыдущее / следующее древо
+Select which jewel type, which jewel socket to search for, and which conqueror from that jewel	Выбрать тип самоцвета, гнездо для поиска и завоевателя этого самоцвета
+Set the default level of your builds. If this is higher than 1, manual level mode will be enabled by default in new builds.	Уровень по умолчанию для билдов. Если он больше 1, в новых билдах по умолчанию включается ручной режим уровня.
+Set the default quality that can be overwritten by build-related quality settings in the skill panel.	Качество по умолчанию; его можно переопределить настройками качества билда на панели умений.
+Set the default quality that will be applied to newly created or pasted items.	Качество по умолчанию для новых и вставленных предметов.
+Sets the EHP calc to pretend its unlucky and reduce the effects of random events such as	Расчёт EHP исходит из невезения и снижает эффект случайных событий, таких как
+Sets the Minion's current Rage.	Задаёт текущую свирепость приспешника.
+Sets the blade count for Blade Vortex skills used by spectres.	Задаёт число клинков для умений «Вихрь клинков», используемых призраками.
+Sets the maximum Life of the Skeleton that is being targeted.	Задаёт максимальное здоровье скелета, выбранного целью.
+Sets the maximum life of the target corpse for Detonate Dead and similar skills.	Задаёт максимальное здоровье трупа-цели для «Подрыва трупа» и подобных умений.
+Sets the number of active Spectral Wolves.	Задаёт число активных призрачных волков.
+Sets the number of active Spiraling Conspiracy.	Задаёт число активных «Вьющихся заговоров».
+Sets the number of enemies affected by Siphoning Trap.	Задаёт число врагов, затронутых «Ловушкой переливания».
+Sets the total Resonance Count.	Задаёт общее число резонанса.
+Shock Chance	Шанс шока
+Show Advanced Info	Доп. сведения
+Show All Beasts	Показывать всех зверей
+Show All Beasts:	Показывать всех зверей:
+Show All Spectres	Показывать всех призраков
+Show All Spectres:	Показывать всех призраков:
+Show advanced mod breakdown / passing	Показать подробный разбор модов
+Show find / search box (e.g. unique item / tree)	Показать поиск (например, уникальный предмет / древо)
+Show full path	Полный путь
+Show tooltip for unsupported mods :	Подсказка для неподдерживаемых модов:
+Shrink with PoEURL	Сократить через PoEURL
+Similar Builds Popup	Окно «Похожие билды»
+Skill Movement Speed	Скор. передв. умения
+Skill sets can be thought of as collections of socket groups. There is a select box above the socket groups window that will let you switch between them.	Наборы умений — это коллекции групп гнёзд. Переключаться между ними можно в списке над окном групп гнёзд.
+Skills Tab	Вкладка «Умения»
+Some Enemy conditions and Modifiers may not be properly exported, please let us know if something is broken	Некоторые условия и модификаторы врага могут экспортироваться неверно; если что-то сломалось, сообщите нам
+Some auras like Mines which use a stack value for their effect will not apply as their stack value is missing	Некоторые ауры (например, мины), эффект которых зависит от числа зарядов, не применятся, так как значение зарядов отсутствует
+Some skills and effects require a certain Combo count to use.	Для некоторых умений и эффектов нужно определённое число комбо.
+Sort by Armour	Сорт.: Броня
+Sort by Attack/Cast Speed	Сорт.: Скор. атаки/чар
+Sort by Average Hit	Сорт.: Среднее попадание
+Sort by Bleed Chance	Сорт.: Шанс кровотечения
+Sort by Bleed DPS	Сорт.: УВС кровотечения
+Sort by Block Chance	Сорт.: Шанс блока
+Sort by Class	По классу
+Sort by Combined DPS	Сорт.: Общий УВС
+Sort by Crit Chance	Сорт.: Шанс крита
+Sort by Crit Multiplier	Сорт.: Множитель крита
+Sort by Dexterity	Сорт.: Ловкость
+Sort by DoT DPS	Сорт.: УВС от DoT
+Sort by Eff. Maximum Hit Taken	Сорт.: Эфф. макс. удар
+Sort by Effective Hit Pool	Сорт.: Эфф. пул ударов
+Sort by Energy Shield	Сорт.: Энергетический щит
+Sort by Energy Shield leech	Сорт.: Похищ. ЭЩ
+Sort by Energy Shield regen	Сорт.: Рег. ЭЩ
+Sort by Evasion	Сорт.: Уклонение
+Sort by Freeze Chance	Сорт.: Шанс заморозки
+Sort by Full DPS	Сорт.: Полный УВС
+Sort by Hit DPS	Сорт.: УВС попадания
+Sort by Ignite Chance	Сорт.: Шанс поджога
+Sort by Ignite DPS	Сорт.: УВС поджога
+Sort by Impale + Hit DPS	Сорт.: УВС прокола + удара
+Sort by Intelligence	Сорт.: Интеллект
+Sort by Last Edited	По изменению
+Sort by Level	По уровню
+Sort by Life	Сорт.: Здоровье
+Sort by Life leech	Сорт.: Похищ. здоровья
+Sort by Life regen	Сорт.: Рег. здоровья
+Sort by Light Radius	Сорт.: Радиус света
+Sort by Mana	Сорт.: Мана
+Sort by Mana leech	Сорт.: Похищ. маны
+Sort by Mana regen	Сорт.: Рег. маны
+Sort by Melee avoid chance	Сорт.: Избег. ближнего боя
+Sort by Minion Armour	Сорт.: Присп. броня
+Sort by Minion Attack/Cast Speed	Сорт.: Присп. скор. атаки/чар
+Sort by Minion Average Hit	Сорт.: Присп. среднее попадание
+Sort by Minion Bleed Chance	Сорт.: Присп. шанс кровотечения
+Sort by Minion Bleed DPS	Сорт.: Присп. УВС кровотечения
+Sort by Minion Block Chance	Сорт.: Присп. шанс блока
+Sort by Minion Combined DPS	Сорт.: Присп. общий УВС
+Sort by Minion Crit Chance	Сорт.: Присп. шанс крита
+Sort by Minion Crit Multiplier	Сорт.: Присп. множитель крита
+Sort by Minion Dexterity	Сорт.: Присп. ловкость
+Sort by Minion DoT DPS	Сорт.: Присп. УВС от DoT
+Sort by Minion Eff. Maximum Hit Taken	Сорт.: Присп. эфф. макс. удар
+Sort by Minion Effective Hit Pool	Сорт.: Присп. эфф. пул ударов
+Sort by Minion Energy Shield	Сорт.: Присп. энергетический щит
+Sort by Minion Energy Shield leech	Сорт.: Присп. похищ. ЭЩ
+Sort by Minion Energy Shield regen	Сорт.: Присп. рег. ЭЩ
+Sort by Minion Evasion	Сорт.: Присп. уклонение
+Sort by Minion Freeze Chance	Сорт.: Присп. шанс заморозки
+Sort by Minion Full DPS	Сорт.: Присп. полный УВС
+Sort by Minion Hit DPS	Сорт.: Присп. УВС попадания
+Sort by Minion Ignite Chance	Сорт.: Присп. шанс поджога
+Sort by Minion Ignite DPS	Сорт.: Присп. УВС поджога
+Sort by Minion Impale + Hit DPS	Сорт.: Присп. УВС прокола + удара
+Sort by Minion Intelligence	Сорт.: Присп. интеллект
+Sort by Minion Life	Сорт.: Присп. здоровье
+Sort by Minion Life leech	Сорт.: Присп. похищ. здоровья
+Sort by Minion Life regen	Сорт.: Присп. рег. здоровья
+Sort by Minion Light Radius	Сорт.: Присп. радиус света
+Sort by Minion Mana	Сорт.: Присп. мана
+Sort by Minion Mana leech	Сорт.: Присп. похищ. маны
+Sort by Minion Mana regen	Сорт.: Присп. рег. маны
+Sort by Minion Melee avoid chance	Сорт.: Присп. избег. ближнего боя
+Sort by Minion Move speed	Сорт.: Присп. скор. передвижения
+Sort by Minion Poison DPS	Сорт.: Присп. УВС яда
+Sort by Minion Projectile avoid chance	Сорт.: Присп. избег. снарядов
+Sort by Minion Rarity of Items found	Сорт.: Присп. редкость предметов
+Sort by Minion Recoverable ES	Сорт.: Присп. восст. ЭЩ
+Sort by Minion Runic Ward	Сорт.: Присп. рун. барьер
+Sort by Minion Shock Chance	Сорт.: Присп. шанс шока
+Sort by Minion Spell Block Chance	Сорт.: Присп. шанс блока чар
+Sort by Minion Spell Suppression Chance	Сорт.: Присп. шанс подавл. чар
+Sort by Minion Spell avoid chance	Сорт.: Присп. избег. чар
+Sort by Minion Spirit	Сорт.: Присп. дух
+Sort by Minion Strength	Сорт.: Присп. сила
+Sort by Minion Taken Chaos dmg	Сорт.: Присп. получ. урон хаосом
+Sort by Minion Taken Cold dmg	Сорт.: Присп. получ. урон холодом
+Sort by Minion Taken Fire dmg	Сорт.: Присп. получ. урон огнём
+Sort by Minion Taken Lightning dmg	Сорт.: Присп. получ. урон молнией
+Sort by Minion Taken Phys dmg	Сорт.: Присп. получ. физ. урон
+Sort by Minion Total Attributes	Сорт.: Присп. сумма характеристик
+Sort by Move speed	Сорт.: Скор. передвижения
+Sort by Name	По названию
+Sort by Poison DPS	Сорт.: УВС яда
+Sort by Projectile avoid chance	Сорт.: Избег. снарядов
+Sort by Rarity of Items found	Сорт.: Редкость предметов
+Sort by Recoverable ES	Сорт.: Восст. ЭЩ
+Sort by Runic Ward	Сорт.: Рун. барьер
+Sort by Shock Chance	Сорт.: Шанс шока
+Sort by Spell Block Chance	Сорт.: Шанс блока чар
+Sort by Spell Suppression Chance	Сорт.: Шанс подавл. чар
+Sort by Spell avoid chance	Сорт.: Избег. чар
+Sort by Spirit	Сорт.: Дух
+Sort by Strength	Сорт.: Сила
+Sort by Taken Chaos dmg	Сорт.: Получ. урон хаосом
+Sort by Taken Cold dmg	Сорт.: Получ. урон холодом
+Sort by Taken Fire dmg	Сорт.: Получ. урон огнём
+Sort by Taken Lightning dmg	Сорт.: Получ. урон молнией
+Sort by Taken Phys dmg	Сорт.: Получ. физ. урон
+Sort by Total Attributes	Сорт.: Сумма характеристик
+Soul Eater grants the following, up to a base of 45 stacks:	«Пожиратель душ» даёт следующее, до 45 базовых зарядов:
+Source rate for Intuitive Link	Скорость источника Интуитивной связи
+Spectre Library	Библ. призраков
+Spell Block Chance	Шанс блока чар
+Spell Proj. Evade Ch.	Укл. снар. чар
+Spell Suppression Chance	Шанс подавл. чар
+Spell avoid chance	Избег. чар
+Steel Wards are gained from using Shattering Steel of Ammunition with at least 2 Steel Shards.	Стальные барьеры даёт «Дробящая сталь» боеприпаса, если есть хотя бы 2 стальных осколка.
+Stun Buildup	Накоп. оглушения
+Tailwind grants the following, up to a base of 10 stacks:	«Попутный ветер» даёт следующее, до 10 базовых зарядов:
+Taken Chaos dmg	Получ. урон хаосом
+Taken Cold dmg	Получ. урон холодом
+Taken Fire Damage from enemy Hit Recently?	Получали урон огнём от удара врага?
+Taken Fire dmg	Получ. урон огнём
+Taken Lightning dmg	Получ. урон молнией
+Taken Phys dmg	Получ. физ. урон
+The "New Loadout" option allows the user to create all four sets from a single popup for convenience.	Пункт «Новый лоадаут» позволяет создать все четыре набора в одном окне.
+The "Sync" option is a backup option to force the UI to update in case the user has changed this data behind the scenes.	Пункт «Синхр.» принудительно обновляет интерфейс, если данные были изменены в обход него.
+The Debuff lasts 8 seconds, and up to 10 can be applied to each target.	Дебафф длится 8 секунд; на каждую цель можно наложить до 10.
+The Item Tab in Path of Building allows you to plan out the gear you will use for your character. To access the Item Tab, click on the "Items" tab located at the top of the screen.	Вкладка «Предметы» в Path of Building нужна, чтобы спланировать снаряжение персонажа. Чтобы открыть её, нажмите «Предметы» вверху экрана.
+The LuTs for the timeless jewels come from https://github.com/Regisle/TimelessJewelData	Таблицы для вневременных самоцветов взяты из https://github.com/Regisle/TimelessJewelData
+The Party tab Allows you to import support characters and have their auras and curses apply	Вкладка «Группа» позволяет импортировать персонажей поддержки, чтобы их ауры и проклятия применялись к вам
+The Similar Builds Popup allows you to search for builds similar to your current character.	Окно «Похожие билды» ищет билды, похожие на вашего текущего персонажа.
+The Timeless jewels determine what effect they have on a node based on the "Look up Tables" in \src\Data\TimelessJewelData	Эффект вневременных самоцветов на узел определяется по «таблицам поиска» в \src\Data\TimelessJewelData
+The amount of valour consumed for the placed banner	Количество доблести, потраченное на установленное знамя
+The default and minimum level for pinnacle bosses and uber pinnacle bosses is 82.	Уровень по умолчанию и минимальный для финальных боссов и сверхфинальных боссов - 82.
+The default is 1.5 times the enemy's base damage, which is the same value	По умолчанию это 1,5 базового урона врага, то же значение,
+The default level of normal enemies and bosses scales with player level unless manually set.	Уровень обычных врагов и боссов по умолчанию растёт вместе с уровнем игрока, если не задан вручную.
+The default location is	Папка по умолчанию
+The filter nodes option makes it only check nodes that are allocated when searching a jewel socket.	Параметр «фильтр узлов» проверяет при поиске по гнезду самоцвета только выбранные узлы.
+The item sets section located at the top of the screen can be used to save multiple sets of items and easily switch between them. You can add, remove, rename, and copy new sets using the "Manage..." button.	Раздел наборов предметов вверху экрана позволяет хранить несколько наборов предметов и быстро переключаться между ними. Кнопка «Управл...» добавляет, удаляет, переименовывает и копирует наборы.
+The maximum level for normal enemies and all bosses is 85.	Максимальный уровень обычных врагов и всех боссов - 85.
+The maximum number of Spectral Wolves is 10.	Максимум призрачных волков - 10.
+The maximum number of Spiraling Conspiracy is 30.	Максимум «Вьющихся заговоров» - 30.
+The percentage of the roll range the enemy hits for	Процент диапазона урона, которым бьёт враг
+The skills tab allows you to plan out the skills you will use for your character. To access this tab, click on "Skills" in the tab at the top left of the screen next to "Tree" and "Items".	Вкладка «Умения» нужна, чтобы спланировать умения вашего персонажа. Чтобы открыть её, нажмите «Умения» в левом верхнем углу экрана рядом с «Древо» и «Предметы».
+The top left window lets you view Socket Groups. Skills can be organized into Socket Groups to show which support gems are applied to certain skills. You can add a socket group by clicking New and selecting a skill from the drop-down.	В левом верхнем окне показаны группы гнёзд. Умения объединяются в группы гнёзд, чтобы показать, какие камни поддержки применяются к каким умениям. Чтобы добавить группу, нажмите «Новая» и выберите умение в списке.
+The total life of your Vaal Rejuvenation Totems that can be taken before yours	Суммарное здоровье ваших тотемов восполнения ваал, которое может быть потеряно раньше вашего
+The tree has been converted to #.	Древо преобразовано в версию #.
+The values for the stats added are controlled by primary/secondary (in the case of 2 stats from 1 node) node weights	Значения добавляемых характеристик задаются основным/дополнительным весом узла (если узел даёт 2 характеристики)
+There are 2 different boxes these weights can be entered into, a basic one, and the "fallback" weights.	Веса можно вводить в два поля: основное и «запасное».
+These can be generated if that repo is out of date (see RELEASE.md)	Их можно сгенерировать, если репозиторий устарел (см. RELEASE.md)
+These can then be copied from the fallback nodes box to the desired nodes box if you want to generate a different type	Затем их можно скопировать из поля запасных узлов в поле желаемых, если нужно создать другой тип
+These values can also be edited directly in the "Desired Nodes" box	Эти значения также можно править прямо в поле «Желаемые узлы»
+They also show other effects they add, like when physical damage reduction is applied by an aurabot with the Guardian node	Также показываются другие добавляемые эффекты, например снижение физического урона от аура-бота с узлом «Страж»
+They are also a nice way to showcase different skill options for your build. One set could show the skills you run to maximize DPS, while another could show a better setup for survivability or maybe mapping. Click Manage next to the select box to add, remove, rename, and copy skill sets.	Также наборы позволяют показать разные варианты умений билда: один — для максимального УВС, другой — для выживаемости или картографии. Кнопка «Управл...» рядом со списком добавляет, удаляет, переименовывает и копирует наборы умений.
+This also implies that you are Poisoned.	Это также подразумевает, что вы отравлены.
+This also implies that you are channelling	Это также подразумевает, что вы направляете умение
+This also implies that you have Killed Recently.	Это также подразумевает, что вы недавно совершили убийство.
+This also implies that you have Suppressed Recently.	Это также подразумевает, что вы недавно подавили урон.
+This also implies that you have a Totem summoned.	Это также подразумевает, что у вас призван тотем.
+This also implies that your Minions have Killed Recently.	Это также подразумевает, что ваши приспешники недавно совершили убийство.
+This also implies that your Totems have Killed Recently.	Это также подразумевает, что ваши тотемы недавно совершили убийство.
+This can be avoided by connecting ascendancy nodes.	Этого можно избежать, соединив узлы восхождения.
+This can be useful for seeing how much damage you are getting from specific skills as well as specific groups of skills in your gear. You may also want to make a socket group simply for display purposes and then you can exclude that from DPS calculations.	Это помогает увидеть, сколько урона дают отдельные умения и группы умений на снаряжении. Можно также создать группу гнёзд только для отображения и исключить её из расчёта УВС.
+This does not add the auras, curses or links into the skills tab, but they do show up on calcs tab under "aura and buff skills" as well as "curses and debuffs" respectively	Ауры, проклятия и связи не добавляются на вкладку «Умения», но видны на вкладке «Расчёты» в разделах «Ауры и баффы» и «Прокл. и дебафы» соответственно
+This file contains a list of shortcuts and other misc information about PoB functionality	В этом файле собраны горячие клавиши и прочие сведения о возможностях PoB.
+This multiplies the damage of a given skill in pvp, for instance any with damage multiplier specific to pvp (from skill or support or item like sire of shards)	Умножает урон умения в PvP, например для умений с множителем урона, специфичным для PvP (от умения, поддержки или предмета вроде «Повелителя осколков»)
+This overrides the default damage amount used to estimate your damage reduction from armour.	Заменяет урон по умолчанию, по которому оценивается снижение урона бронёй.
+This overrides the default enemy level used to estimate your hit, evade chance, and damage reduction.	Заменяет уровень врага по умолчанию, по которому оцениваются ваш шанс попадания, шанс уклонения и снижение урона.
+This skill cannot be used with the weapons equipped in Set #.	Это умение нельзя использовать с оружием из набора оружия #.
+This will affect all 'per Summoned Totem' modifiers, even for non-Totem skills.	Влияет на все модификаторы «за каждый призванный тотем», даже для умений без тотемов.
+This will override the number of Mines per throw	Заменяет число мин за бросок
+This will override the number of Traps per throw	Заменяет число ловушек за бросок
+Timeless Jewels	Вневременные самоцветы
+Timeless jewels modify nodes in a radius based on their seed, the same seed will apply the same changes to the same small/notable nodes so that is the number you look for. The Conqueror (name on the jewel) only affects the keystone.	Вневременные самоцветы меняют узлы в радиусе в зависимости от зерна: одно и то же зерно вносит одни и те же изменения в одни и те же малые и заметные узлы, поэтому искать нужно именно это число. Завоеватель (имя на самоцвете) влияет только на ключевой узел.
+To access the Similar Builds Popup, click on the "Similar Builds" button located at the top of the screen.	Чтобы открыть окно, нажмите кнопку «Похожие билды» вверху экрана.
+To be used with totems, minions, shot-gunning of projectiles (e.g., VD, magma-orbs),	Используется для тотемов, приспешников, «дробовика» из снарядов (напр., VD, магматические сферы),
+To import a build it must be exported with "Export support" enabled in the import/export tab	Билд должен быть экспортирован с «Экспортом поддержки» на вкладке импорта/экспорта
+To import a build it must be exported with "Export support" enabled in the import/export tab and must be imported in the party tab	Чтобы импортировать билд, его нужно экспортировать с включённым параметром «Экспорт поддержки» на вкладке импорта/экспорта и импортировать на вкладке «Группа»
+To search for multiple terms: (increased.fire.damage|increased.area.of.effect|etc)	Несколько терминов: (increased.fire.damage|increased.area.of.effect|и т. д.)
+To use a build newer than the current supported game version, you may have to update.	Чтобы использовать билд новее поддерживаемой версии игры, возможно, придётся обновить программу.
+To use a build older than the current supported game version, we recommend loading it	Чтобы использовать билд старее поддерживаемой версии игры, рекомендуем загрузить его
+Toggle console (console supports most standard editing shortcuts)	Показать/скрыть консоль (поддерживает большинство стандартных клавиш правки)
+Toggle node power	Показ силы узлов
+Toggle profiling	Включить/выключить профилирование
+Toggle stat diff display (Passive Tree tab / Items tab)	Показ разницы характеристик (вкладки «Древо» и «Предметы»)
+Toggling this option will give you:	Включение этой опции даст:
+Total Attributes	Сумма характеристик
+Total Firing Time	Время стрельбы
+Total Vaal Rejuvenation Totem Life:	Здоровье Восполняющего тотема:
+Total life pool of Sentinel of Radiance	Здоровье Стража сияния
+Tvalue in milliseconds. This overrides the Tvalue of a given skill, for instance any with fixed Tvalues, or modified Tvalues	Значение T в миллисекундах. Заменяет значение T умения, например для умений с фиксированным или изменённым значением T
+Undo	Отменить
+Undo / Redo path respectively (in build selection menu)	Отменить / повторить путь (в списке билдов)
+Unique	Уникальный
+Unique enemies always have 20 Power.	У уникальных врагов всегда 20 мощи.
+Unnamed Build	Без имени
+Up/Down arrow	Стрелка вверх/вниз
+Use system default	Как в системе
+Use this to override the count if you do not have all your minions summoned	Используйте, чтобы задать число вручную, если призваны не все приспешники
+Used a Warcry in the past 8 seconds?	Применяли боевой клич за 8 секунд?
+Used in calculations for Silks of Veneration and The Mutable Star.	Используется в расчётах для Шелка преклонения и Изменчивой звезды.
+Used to calculate damage bonus from Fresh Clip I support.	Используется для расчёта бонуса к урону от поддержки «Сменный магазин I».
+Used to calculate damage bonus from Fresh Clip II support.	Используется для расчёта бонуса к урону от поддержки «Сменный магазин II».
+Vaal Molten Shell reflects damage to the enemy,	«Расплавленный панцирь ваал» отражает урон во врага
+Weap. Swap Speed	Ск. смены оруж.
+When creating an item either through item creator or adding an item pressing ctrl will add it to the first slot	При создании предмета в конструкторе или при добавлении предмета Ctrl добавит его в первый слот,
+While ensnared, enemies take increased Projectile Damage from Attack Hits	Пока враги опутаны, они получают повышенный урон снарядами от ударов атак
+While holding shift scroll bars in the help section and version history will jump to the previous/next section while scrolling	При зажатом Shift полосы прокрутки в справке и истории версий переходят к предыдущему/следующему разделу.
+While scrolling on a slider makes it 5* times faster	При прокрутке ползунка ускоряет её в 5* раз
+While scrolling on a slider makes it 5* times slower	При прокрутке ползунка замедляет её в 5* раз
+Withered applies 5% increased Chaos Damage Taken to the enemy, up to 10 stacks.	«Истощение» повышает получаемый врагом урон хаосом на 5% за заряд, до 10 зарядов.
+Withered applies 5% increased Chaos Damage Taken to the self, up to 10 stacks.	«Истощение» повышает получаемый вами урон хаосом на 5% за заряд, до 10 зарядов.
+You are trying to load a build created for a version of Path of Exile that is	Вы пытаетесь загрузить билд, созданный для версии Path of Exile, которая
+You can add sets to this list by dragging them	Добавляйте наборы сюда,
+You can also add labels and organize your skills by type (auras, mobility, damage, etc). This is a great way to keep track of skill changes across skill sets as you level.	Можно также добавлять метки и раскладывать умения по типам (ауры, мобильность, урон и т. д.). Так удобно следить за изменениями умений между наборами по мере прокачки.
+You can also set it to append to a section rather than replace it (curses and links are always replaced if new one has a curse/link)	Можно также дописывать в раздел, а не заменять его (проклятия и связи всегда заменяются, если в новом есть проклятие/связь)
+You can be considered to be on Full Life if you have at least 100% Life left.	Считается, что вы на полном здоровье, если у вас осталось не менее 100% здоровья.
+You can have up to 6 Steel Wards, and each grants +8% chance to Block Projectile Attack Damage.	Можно иметь до 6 стальных барьеров; каждый даёт +8% к шансу блокировать урон от атак снарядами.
+You can import a specific type like aura or curse, or import to all	Можно импортировать отдельный тип (ауры или проклятия) или всё сразу
+You can use Ctrl +/- (or Ctrl+Scroll) to zoom in and out and Ctrl+0 to reset.	Ctrl +/- (или Ctrl+колесо) - масштаб, Ctrl+0 - сброс.
+You have 1% less damage taken from hits per stack of fortification:	Вы получаете на 1% меньше урона от ударов за каждый заряд укрепления:
+You lose 5 Rage every second if you have not been Hit or gained Rage in the last 4 seconds.	Вы теряете 5 свирепости каждую секунду, если за последние 4 секунды вас не ударили и вы не получили свирепость.
+You lose Rampage if you do not get a Kill within 5 seconds.	Буйство теряется, если вы не совершили убийство в течение 5 секунд.
+You will automatically be considered to be on Full Life if you have Chaos Inoculation,	Вы автоматически считаетесь на полном здоровье, если у вас есть «Иммунитет к хаосу»,
+You will automatically be considered to be on Low Life if you have at least 65% Life reserved	Вы автоматически считаетесь на малом здоровье, если зарезервировано не менее 65% здоровья,
+Your curses will take priority over a support's	Ваши проклятия приоритетнее проклятий поддержки
+Zoom in / Out / Reset	Приблизить / отдалить / сбросить масштаб
+Zoom in / out (hold with shift to increase the amount of zoom x 3)	Приблизить / отдалить (с Shift масштаб меняется втрое быстрее)
+Zoom in on mouse cursor position	Приблизить к положению курсора
+and ctrl+shift will add it to the second slot e.g. offhand for a weapon.	а Ctrl+Shift — во второй слот (например, во вторую руку для оружия).
+and must be imported in the party tab	и импортировать на вкладке «Группа»
+and scroll bars in help section and version history will jump to the previous/next section	а полосы прокрутки в справке и истории версий переходят к предыдущему/следующему разделу
+based on the amount of damage it has mitigated in the last second.	в зависимости от количества урона, смягчённого за последнюю секунду.
+based on the amount of damage it has mitigated.	в зависимости от количества смягчённого урона.
+but you can use this option to force it if necessary.	но при необходимости это можно включить принудительно этой опцией.
+eg at 100% the enemy deals its maximum damage	например, при 100% враг наносит максимальный урон
+eg. If you want to sort by combined dps and ehp, you generate one, copy it over and then generate the other	например, чтобы сортировать по общему УВС и EHP, создайте один набор, скопируйте его и создайте другой
+from the build's set list.	перетаскивая их из списка билда.
+in an older version of Path of Building Community instead.	в старой версии Path of Building Community.
+multi-hit projectiles (e.g. ball-lightning), traps, mines.	снарядов с несколькими попаданиями (напр., шаровая молния), ловушек, мин.
+not supported by us. You will have to convert it to the current game version to load it.	не поддерживается. Чтобы загрузить его, преобразуйте билд в текущую версию игры.
+that can be taken before yours (e.g. Starkonja's Head, Loyalty)	которое может быть потеряно раньше вашего (например, «Голова Старконжи», «Преданность»)
+the fallback weight mode, selecting a method of determining the weights (a stat to sort by) and clicking generate.	включите режим запасных весов, выберите способ расчёта весов (характеристику для сортировки) и нажмите «Создать».
+to open Settings.xml in a text editor before re-opening Path of Building	открыть Settings.xml в текстовом редакторе, прежде чем снова запускать Path of Building
+up to 40% more damage over time to the skills it supports.	до 40% увеличенного урона с течением времени поддерживаемым умениям.
+used in-game to calculate the estimate shown on the character sheet.	что игра использует для оценки на листе персонажа.
+will allocate any attribute nodes in the path to the selected attribute	установит выбранную характеристику всем узлам характеристик на пути
+with no penalty for targets within 2 metres and up to 90% less Accuracy for targets further than 12 metres away-	без штрафа для целей ближе 2 метров и до 90% меньшей меткости для целей дальше 12 метров -

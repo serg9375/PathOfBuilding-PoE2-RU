@@ -23,6 +23,7 @@ local pairs = pairs
 local ipairs = ipairs
 local tonumber = tonumber
 local t_insert = table.insert
+local t_remove = table.remove
 local t_concat = table.concat
 local s_find = string.find
 local s_sub = string.sub
@@ -334,6 +335,38 @@ end
 
 local lookup
 
+-- Русское склонение по числу: 1 предупреждение / 2 предупреждения / 5 предупреждений
+local function ruPlural(n, one, few, many)
+	n = math.abs(math.floor(n))
+	local m100, m10 = n % 100, n % 10
+	if m100 >= 11 and m100 <= 19 then
+		return many
+	elseif m10 == 1 then
+		return one
+	elseif m10 >= 2 and m10 <= 4 then
+		return few
+	end
+	return many
+end
+russian.Plural = ruPlural
+
+-- В переводе строки с числами форма слова задаётся тегом <N:один|два|пять>, где N - номер числа в строке
+-- ("# <1:предупреждение|предупреждения|предупреждений>")
+local function applyPlural(text, tokens)
+	if not s_find(text, "<%d+:") then
+		return text
+	end
+	return (s_gsub(text, "<(%d+):([^|>]*)|([^|>]*)|([^|>]*)>", function(i, one, few, many)
+		local token = tokens[tonumber(i)]
+		local n = token and tonumber((token:gsub("[,%+]", ""):match("^%-?%d+%.?%d*"))) or 0
+		-- Дробные числа склоняются как "много" ("1.5 секунды" - отдельный случай, здесь не нужен)
+		if n ~= math.floor(n) then
+			return few
+		end
+		return ruPlural(n, one, few, many)
+	end))
+end
+
 -- Строки интерфейса с числами: в словаре записаны с "#" или "{0}" на месте чисел ("Downloading #/#")
 local function templateLookup(body)
 	local key, tokens = normalizeNumbers(body)
@@ -343,10 +376,10 @@ local function templateLookup(body)
 	local template = uiStrings[key] or names[key]
 	if template then
 		local index = 0
-		return (s_gsub(template, "#", function()
+		return applyPlural((s_gsub(template, "#", function()
 			index = index + 1
 			return tokens[index] or "#"
-		end))
+		end)), tokens)
 	end
 	local index = -1
 	local braced = s_gsub(key, "#", function()
@@ -355,9 +388,9 @@ local function templateLookup(body)
 	end)
 	template = uiStrings[braced] or names[braced]
 	if template then
-		return (s_gsub(template, "{(%d+)}", function(i)
+		return applyPlural((s_gsub(template, "{(%d+)}", function(i)
 			return tokens[tonumber(i) + 1] or "{" .. i .. "}"
-		end))
+		end)), tokens)
 	end
 end
 
@@ -497,6 +530,70 @@ local compositeRules = {
 	{ "^Grants Level (%S+) (.+)$", function(lvl, gem)
 		local ru = names[gem]
 		return ru and ("Дарует умение " .. ru .. " " .. lvl .. " уровня")
+	end },
+	-- Список сборок: "Level 96 Gemling Legionnaire" -> "Ур. 96 Легионер каменитов"
+	{ "^Level (%d+) (.+)$", function(lvl, cls)
+		local ru = lookup(cls)
+		return ru and ("Ур. " .. lvl .. " " .. ru)
+	end },
+	-- Версии древа в PoB записаны через "_" ("0_5"): показываем "0.5"
+	{ "^Convert to (%d+)_(%d+)$", function(a, b)
+		return "Преобразовать в " .. a .. "." .. b
+	end },
+	{ "^Convert all trees to (%d+)_(%d+)$", function(a, b)
+		return "Преобразовать все древа в " .. a .. "." .. b
+	end },
+	{ "^Convert to Version (%d+)_(%d+)$", function(a, b)
+		return "Преобразовать в версию " .. a .. "." .. b
+	end },
+	{ "^Convert all to Version (%d+)_(%d+)$", function(a, b)
+		return "Преобразовать все в версию " .. a .. "." .. b
+	end },
+	{ "^Convert will replace all trees that are not Version (%d+)_(%d+)%.$", function(a, b)
+		return "Преобразование заменит все древа, версия которых не " .. a .. "." .. b .. "."
+	end },
+	-- Названия наборов с версией и число очков: "[0_4] Default (Amazon, 109 points)"
+	{ "^%[(%d+)_(%d+)%] (.+)$", function(a, b, rest)
+		local ru = lookup(rest)
+		return ru and ("[" .. a .. "." .. b .. "] " .. ru)
+	end },
+	{ "^(.-) %((.-), (%d+) points%)$", function(name, cls, n)
+		return (lookup(name) or name) .. " (" .. (lookup(cls) or cls) .. ", " .. n .. " " .. russian.Plural(tonumber(n), "очко", "очка", "очков") .. ")"
+	end },
+	-- Моды в квадратных скобках (подсказки списков модов): "[+(312-351) to Armour]"
+	{ "^%[(.+)%]$", function(inner)
+		local ru = lookup(inner)
+		return ru and ("[" .. ru .. "]")
+	end },
+	-- Настройки
+	{ "^Expected format is 0x000000%. The default value is (0x%x+)%.?$", function(value)
+		return "Формат: 0x000000. Значение по умолчанию: " .. value .. "."
+	end },
+	-- Сообщения с подставленными именами
+	{ "^Couldn't rename '(.-)' to '(.-)': (.*)$", function(from, to, err)
+		return "Не удалось переименовать '" .. from .. "' в '" .. to .. "': " .. (lookup(err) or err)
+	end },
+	{ "^(.+) is currently equipped in (.+)%.$", function(item, slot)
+		return (lookup(item) or item) .. " сейчас надет в слоте «" .. (lookup(slot) or slot) .. "»."
+	end },
+	{ "^Are you sure you want to delete '(.+)'%?$", function(name)
+		return "Вы уверены, что хотите удалить «" .. (lookup(name) or name) .. "»?"
+	end },
+	{ "^Changing class to (.+) will reset your passive tree%.$", function(cls)
+		return "Смена класса на «" .. (lookup(cls) or cls) .. "» сбросит ваше древо пассивных умений."
+	end },
+	-- Справка: "Hotkeys (4)" и "3. FAQ" в содержании
+	{ "^(%d+)%. (.+)$", function(n, title)
+		local ru = lookup(title)
+		return ru and (n .. ". " .. ru)
+	end },
+	{ "^(.-) %((%d+)%)$", function(title, n)
+		local ru = title ~= "" and lookup(title)
+		return ru and (ru .. " (" .. n .. ")")
+	end },
+	-- О программе: "Path of Building Community Fork v0.23.1"
+	{ "^Path of Building Community Fork (v.+)$", function(v)
+		return "Path of Building (PoE2), русская версия " .. v
 	end },
 	-- Подсказки сравнения предметов: слот подставляется в шаблон
 	{ "^Equipping this item in (.+) will give you:$", function(slot)
@@ -908,9 +1005,10 @@ local cacheSize = 0
 
 -- Переводит строку целиком, сохраняя цветовые коды ^7 и ^xRRGGBB
 local translate
-local passThrough = os.getenv("POB_RU_EN") ~= nil -- Dev-only: английский оригинал для сравнения скриншотов
+-- Dev-only: английский оригинал для сравнения скриншотов (POB_RU_EN) или чисел (POB_RU_OFF=1, см. Audit.lua)
+russian.off = os.getenv("POB_RU_EN") ~= nil or os.getenv("POB_RU_OFF") == "1"
 function russian.Translate(text)
-	if passThrough or type(text) ~= "string" or text == "" then
+	if type(text) ~= "string" or text == "" or russian.off then
 		return text
 	end
 	local cached = cache[text]
@@ -1054,12 +1152,13 @@ russian.fitReport = os.getenv("POB_RU_SHOTS") and { } or nil
 -- (мыло и рваные интервалы между буквами), поэтому уменьшаем только до этих значений
 local atlasHeights = { 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 32, 36, 40, 48, 56, 64 }
 
--- Самый крупный размер атласа не больше height, при котором текст влезает в maxWidth (минимум 10)
-local function fitHeight(height, font, text, maxWidth)
-	local fit = math.min(atlasHeights[1], height)
+-- Самый крупный размер атласа не больше height, при котором текст влезает в maxWidth (минимум floor, по умолчанию 10)
+local function fitHeight(height, font, text, maxWidth, floor)
+	floor = floor or atlasHeights[1]
+	local fit = math.min(floor, height)
 	for i = #atlasHeights, 1, -1 do
 		local h = atlasHeights[i]
-		if h <= height then
+		if h <= height and h >= floor then
 			fit = h
 			if drawStringWidth(h, font, text) <= maxWidth then
 				break
@@ -1069,7 +1168,32 @@ local function fitHeight(height, font, text, maxWidth)
 	return fit
 end
 
+-- Левая граница для подписей, которые не должны выходить за свой раздел (Конфиг, Расчёты): задаётся обёртками
+-- Draw соответствующих контролов. leftBoundFloor - наименьший допустимый размер шрифта (читаемость)
+russian.leftBound = nil
+russian.leftBoundFloor = 12
+-- Подпись слева от поля (LabelControl): если она длиннее, чем помещается между границей и полем, шрифт уменьшается
+russian.labelBound = nil
+
+-- Область отсечения, заданная последним SetViewport (нужна, чтобы ужать подпись выбранного пункта списка)
+local setViewport = SetViewport
+local currentViewport
+function SetViewport(x, ...)
+	if x then
+		currentViewport = { x, ... }
+		return setViewport(x, ...)
+	end
+	currentViewport = nil
+	return setViewport()
+end
+
+-- Dev-only: Audit.lua получает каждый вывод строки уже после перевода и ужатия (russian.drawHook)
+russian.drawHook = nil
+-- Пока true, идёт отрисовка выпадающего списка: подпись выбранного пункта ужимается под поле
+russian.inDropDown = false
+
 function DrawString(left, top, align, height, font, text)
+	local orig = text
 	if russian.suspend == 0 then
 		text = translate(text)
 	end
@@ -1081,14 +1205,35 @@ function DrawString(left, top, align, height, font, text)
 		end
 		top = top + math.floor((height - fit) / 2)
 		height = fit
+	elseif russian.inDropDown and currentViewport and left == 0 and align == "LEFT" and type(text) == "string"
+		and drawStringWidth(height, font, text) > currentViewport[3] - 2 then
+		-- Подпись выбранного пункта в поле списка (поле фиксированной ширины) и слишком длинные пункты раскрытого списка
+		local fit = fitHeight(height, font, text, currentViewport[3] - 2)
+		top = top + math.floor((height - fit) / 2)
+		height = fit
 	elseif align == "RIGHT_X" and type(text) == "string" then
-		-- Подпись, выровненная по правому краю, не должна уходить за левый край экрана
+		-- Подпись, выровненная по правому краю, не должна уходить за левый край экрана или раздела
 		local width = drawStringWidth(height, font, text)
-		if left - width < 0 then
-			local fit = fitHeight(height, font, text, left)
+		local bound = russian.leftBound or 0
+		if left - width < bound then
+			local fit = fitHeight(height, font, text, left - bound, russian.leftBound and russian.leftBoundFloor or nil)
 			top = top + math.floor((height - fit) / 2)
 			height = fit
 		end
+	elseif align == "LEFT" and russian.labelBound and type(text) == "string" then
+		-- Подпись слева от поля: правый край (left + ширина) закреплён у поля, левый не должен выходить за границу
+		local width = drawStringWidth(height, font, text)
+		if left < russian.labelBound then
+			local fit = fitHeight(height, font, text, left + width - russian.labelBound, russian.leftBoundFloor)
+			local fitted = drawStringWidth(fit, font, text)
+			left = left + width - fitted
+			top = top + math.floor((height - fit) / 2)
+			height = fit
+		end
+	end
+	local hook = russian.drawHook
+	if hook then
+		hook(left, top, align, height, font, text, orig)
 	end
 	return drawString(left, top, align, height, font, text)
 end
@@ -1107,10 +1252,36 @@ function DrawStringCursorIndex(height, font, text, cursorX, cursorY)
 	return drawStringCursorIndex(height, font, text, cursorX, cursorY)
 end
 
+-- Форк запускается из каталога репозитория (режим разработчика), поэтому предупреждение
+-- "Developer Mode active!" при каждом запуске только мешает: убираем его из очереди уведомлений
+local mainInit = main.Init
+function main:Init(...)
+	local ret = mainInit(self, ...)
+	for i = #self.toastMessages, 1, -1 do
+		if self.toastMessages[i]:find("Developer Mode active", 1, true) then
+			t_remove(self.toastMessages, i)
+		end
+	end
+	return ret
+end
+
 -- Переносим строки уже переведёнными, иначе разбиение по английскому тексту рвёт фразы
 local wrapString = main.WrapString
 function main:WrapString(str, height, width)
-	return wrapString(self, translate(str), height, width)
+	return wrapString(self, translate(str), height, width and (width - (russian.wrapSlack or 0)))
+end
+-- Справка: русская строка может оказаться на пару пикселей шире подсчитанного, оставляем запас
+do
+	local openAbout = main.OpenAboutPopup
+	function main:OpenAboutPopup(...)
+		russian.wrapSlack = 16
+		local ok, ret = pcall(openAbout, self, ...)
+		russian.wrapSlack = nil
+		if not ok then
+			error(ret, 0)
+		end
+		return ret
+	end
 end
 
 -- Нижний регистр кириллицы (UTF-8)
@@ -1142,6 +1313,21 @@ function editClass:Draw(...)
 	self.prompt, self.placeholder, self.buf = prompt, placeholder, buf
 	if not ok then
 		error(err, 0)
+	end
+end
+
+-- Подсказка поля ввода рисуется изнутри EditControl:Draw, где перевод отключён ради содержимого поля:
+-- на время подсказки возвращаем перевод
+local editTooltip = editClass.DrawTooltip
+if editTooltip then
+	function editClass:DrawTooltip(...)
+		local saved = russian.suspend
+		russian.suspend = 0
+		local ok, err = pcall(editTooltip, self, ...)
+		russian.suspend = saved
+		if not ok then
+			error(err, 0)
+		end
 	end
 end
 
@@ -1216,7 +1402,17 @@ function treeViewClass:AddNodeName(tooltip, node, build)
 		error(err, 0)
 	end
 end
-
+-- Подписи в разделах Конфига и Расчётов растут влево от фиксированного поля: русский текст длиннее английского и
+-- вылезает за рамку раздела, поэтому его ужимают (не меньше 12 px), а слишком длинные подписи сокращаются в переводе
+local function withBound(bound, labelBound, fn, ...)
+	local prevBound, prevLabel = russian.leftBound, russian.labelBound
+	russian.leftBound, russian.labelBound = bound, labelBound
+	local ok, err = pcall(fn, ...)
+	russian.leftBound, russian.labelBound = prevBound, prevLabel
+	if not ok then
+		error(err, 0)
+	end
+end
 local treeAddNodeTooltip = treeViewClass.AddNodeTooltip
 function treeViewClass:AddNodeTooltip(tooltip, node, ...)
 	local flavour = node.iname and passiveNames["flavour:" .. node.iname]
@@ -1269,6 +1465,202 @@ function treeViewClass:DoesNodeMatchSearchParams(build, node)
 	end
 	return result
 end
+LoadModule("Classes/CheckBoxControl")
+LoadModule("Classes/LabelControl")
+LoadModule("Classes/CalcSectionControl")
+do
+	-- Левая граница раздела Конфига, в котором лежит поле (nil, если контрол не в разделе)
+	local function sectionBound(control)
+		local anchor = control.anchor
+		local section = anchor and anchor.other
+		if section and section._className == "SectionControl" then
+			return (section:GetPos()) + 8
+		end
+	end
+	-- Левая граница верхнего окна, если контрол лежит в нём
+	local function popupBound(control)
+		local popup = main.popups and main.popups[1]
+		if popup and popup.controls then
+			for _, c in pairs(popup.controls) do
+				if c == control then
+					return (popup:GetPos()) + 8
+				end
+			end
+		end
+	end
+	local checkClass = common.classes.CheckBoxControl
+	local checkDraw = checkClass.Draw
+	function checkClass:Draw(...)
+		local bound = not self.labelRight and (sectionBound(self) or popupBound(self))
+		if not bound then
+			return checkDraw(self, ...)
+		end
+		return withBound(bound, nil, checkDraw, self, ...)
+	end
+	local labelClass = common.classes.LabelControl
+	local labelDraw = labelClass.Draw
+	function labelClass:Draw(...)
+		local anchor = self.anchor
+		local field = anchor and anchor.point == "RIGHT" and anchor.other
+		local bound = field and ((field.anchor and sectionBound(field)) or popupBound(self))
+		if not bound then
+			return labelDraw(self, ...)
+		end
+		return withBound(nil, bound, labelDraw, self, ...)
+	end
+	local calcClass = common.classes.CalcSectionControl
+	local calcContent = calcClass.DrawContent
+	function calcClass:DrawContent(drawX, ...)
+		return withBound(drawX + 4, nil, calcContent, self, drawX, ...)
+	end
+end
+
+-- Списки (ListControl) обрезают длинные строки сами: считают ширину по переведённому тексту, а режут английский
+-- ("Level 96 Gemling Legion..."). Переводим значение строки до обрезки.
+LoadModule("Classes/ListControl")
+do
+	local listClass = common.classes.ListControl
+	local listDraw = listClass.Draw
+	function listClass:Draw(...)
+		if not self.ruRowWrapped then
+			self.ruRowWrapped = true
+			local getRowValue = self.GetRowValue
+			if getRowValue then
+				self.GetRowValue = function(list, ...)
+					local text, rest = getRowValue(list, ...)
+					if type(text) == "string" then
+						return translate(text), rest
+					end
+					return text, rest
+				end
+			end
+		end
+		return listDraw(self, ...)
+	end
+end
+
+-- Выпадающие списки: ширина раскрытого списка подгоняется под самый длинный пункт (по умолчанию она равна
+-- ширине поля, и длинные русские названия обрезаются)
+LoadModule("Classes/DropDownControl")
+do
+	local dropClass = common.classes.DropDownControl
+	local dropCtor = dropClass.DropDownControl
+	rawset(dropClass, "DropDownControl", function(self, ...)
+		local ret = dropCtor(self, ...)
+		self.maxDroppedWidth = math.max(self.maxDroppedWidth or 300, 700)
+		self:CheckDroppedWidth(true)
+		return ret
+	end)
+	-- Полоса прокрутки (списки длиннее 20 строк) занимает 22 px справа, а ширину по тексту считают без неё
+	local checkWidth = dropClass.CheckDroppedWidth
+	function dropClass:CheckDroppedWidth(enable)
+		checkWidth(self, enable)
+		if self.enableDroppedWidth and self.list and #self.list > 20 and not self.dropped then
+			self.droppedWidth = math.min(self.droppedWidth + self.controls.scrollBar.width, self.maxDroppedWidth)
+			self.controls.scrollBar.x = self.droppedWidth - self.width - 1
+		end
+	end
+	local dropDraw = dropClass.Draw
+	function dropClass:Draw(...)
+		if self.dropped and self.droppedWidth and self.droppedWidth > self.width then
+			-- Раскрытый список не должен выходить за правый край экрана
+			local x = self:GetPos()
+			local room = main.screenW - x - 6
+			if self.droppedWidth > room then
+				self.droppedWidth = math.max(self.width, room)
+				self.controls.scrollBar.x = self.droppedWidth - self.width - 1
+			end
+		end
+		local prev = russian.inDropDown
+		russian.inDropDown = true
+		local ok, err = pcall(dropDraw, self, ...)
+		russian.inDropDown = prev
+		if not ok then
+			error(err, 0)
+		end
+	end
+end
+
+-- Окна подтверждения: ширина окна считается по тексту сообщения, а кнопки берут ширину по подписи
+-- (русские подписи шире), поэтому две кнопки могли вылезать за рамку окна
+do
+	local openConfirm = main.OpenConfirmPopup
+	function main:OpenConfirmPopup(title, msg, confirmLabel, onConfirm, extraLabel, onExtra)
+		local popup = openConfirm(self, title, msg, confirmLabel, onConfirm, extraLabel, onExtra)
+		if popup and not (extraLabel and onExtra) then
+			local confirmWidth = math.max(80, DrawStringWidth(16, "VAR", confirmLabel) + 10)
+			local need = confirmWidth * 2 + 30
+			if popup.width < need then
+				popup.width = need
+				popup.x = function()
+					return math.floor((self.screenW - popup.width) / 2)
+				end
+			end
+		end
+		return popup
+	end
+end
+
+-- Окна: подписи, привязанные к верху окна, на русском шире рамки - расширяем окно по самой широкой подписи
+do
+	local openPopup = main.OpenPopup
+	function main:OpenPopup(...)
+		local popup = openPopup(self, ...)
+		if popup and popup.controls then
+			local need = 0
+			for _, c in pairs(popup.controls) do
+				local a = c.anchor
+				if c._className == "LabelControl" and a and a.point == "TOP" and a.otherPoint == "TOP" and a.other == popup then
+					local ok, label = pcall(c.GetProperty, c, "label")
+					local h = c.height
+					if type(h) == "function" then ok, h = pcall(h) end
+					local x = c.x
+					if type(x) == "function" then x = x() end
+					if ok and type(label) == "string" and type(h) == "number" and type(x) == "number" then
+						local text = russian.Translate(label)
+						local widest = 0
+						for line in (text .. "\n"):gmatch("(.-)\n") do
+							widest = math.max(widest, DrawStringWidth(h, "VAR", line))
+						end
+						need = math.max(need, 2 * (math.max(math.abs(x - widest / 2), math.abs(x + widest / 2)) + 14))
+					end
+				end
+			end
+			if popup.width < need and need < 1200 then
+				popup.width = math.ceil(need)
+				popup.x = function()
+					return math.floor((self.screenW - popup.width) / 2)
+				end
+			end
+		end
+		return popup
+	end
+end
+
+-- Верхняя панель сборки: поля класса/восхождения/наборов фиксированной ширины, русские названия длиннее
+local function fitTopBar(build)
+	if not (build and build.controls and build.controls.classDrop) then
+		return
+	end
+	for name, minWidth in pairs({ classDrop = 90, ascendDrop = 120, buildLoadouts = 190 }) do
+		local drop = build.controls[name]
+		if drop and drop.list and drop.height then
+			local need = minWidth
+			for _, line in ipairs(drop.list) do
+				local label = type(line) == "table" and line.label or line
+				if type(label) == "string" then
+					need = math.max(need, drawStringWidth(drop.height - 4, "VAR", translate(label)) + 28)
+				end
+			end
+			drop.rectStart = drop.rectStart or { }
+			if drop.width ~= need then
+				drop.width = need
+				drop:CheckDroppedWidth(true)
+			end
+		end
+	end
+end
+russian.FitTopBar = fitTopBar
 
 -- ============================================================ непереведённые строки
 
@@ -1317,6 +1709,9 @@ function launch:OnFrame(...)
 		nextSave = GetTime() + 5000
 		russian.SaveMissing()
 	end
+	if main.mode == "BUILD" and not main.newMode then
+		fitTopBar(main.modes.BUILD)
+	end
 	return launchFrame(self, ...)
 end
 
@@ -1351,6 +1746,17 @@ local function count(t)
 	return n
 end
 ConPrintf("Russian: интерфейс %d, названий %d, шаблонов статов %d", count(uiStrings), count(names), count(statDescriptions))
+
+-- Dev-only: обход интерфейса (POB_RU_AUDIT=<каталог>), см. Russian/Audit.lua
+if os.getenv("POB_RU_AUDIT") then
+	russian.fitReport = russian.fitReport or { }
+	local ok, err = pcall(LoadModule, "Russian/Audit", russian, main)
+	if not ok then
+		ConPrintf("Russian: Audit: %s", tostring(err))
+		local f = io.open(os.getenv("POB_RU_AUDIT") .. "/load-error.txt", "w")
+		if f then f:write(tostring(err), "\n") f:close() end
+	end
+end
 
 -- Dev-only: скриптовые скриншоты (POB_RU_SHOTS=<каталог>), см. Russian/Shots.lua
 if os.getenv("POB_RU_SHOTS") then
