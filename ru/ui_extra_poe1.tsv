@@ -1,0 +1,737 @@
+"Socketed in" item must be set in order to add an imbued support.	Чтобы добавить воплощённую поддержку, необходимо указать предмет «Вставлено в».
+# Carrion Golem = # Chaos Golem	# Трупный голем = # Голем хаоса
+# Carrion Golem = # Chaos Golem:	# Трупный голем = # Голем хаоса:
+# Chaos Golem = # Stone Golem	# Голем хаоса = # Каменный голем
+# Chaos Golem = # Stone Golem:	# Голем хаоса = # Каменный голем:
+# Mana, # Life, # Energy Shield	# маны, # здоровья, # энергетического щита
+# Stone Golem = # Carrion Golem	# Каменный голем = # Трупный голем
+# Stone Golem = # Carrion Golem:	# Каменный голем = # Трупный голем:
+# of Active Arrows:	Активных стрел:
+# of Active Spectral Tigers	Активных призрачных тигров
+# of Active Spectral Tigers:	Активных призрачных тигров:
+# of Active Spectral Wolves:	Активных призрачных волков:
+# of Barkskin Stacks	Стаков дубовой кожи
+# of Barkskin Stacks:	Стаков дубовой кожи:
+# of Bleeds on enemy (if not maximum)	Кровотечений на враге (если не макс.)
+# of Bleeds on enemy (if not maximum):	Кровотечений на враге (если не макс.):
+# of Blitz Charges (if not maximum):	Зарядов разгона (если не макс.):
+# of Blood Charges (if not maximum):	Зарядов крови (если не макс.):
+# of Bloodsoaked Banner stacks on enemy	Стаков Окровавленного знамени на враге
+# of Blooms nearby (if not maximum)	Цветков рядом (если не макс.)
+# of Blooms nearby (if not maximum):	Цветков рядом (если не макс.):
+# of Brands attached to enemy (if not maximum)	Клейм на враге (если не макс.)
+# of Brands attached to enemy (if not maximum):	Клейм на враге (если не макс.):
+# of Brine Charges (if not maximum)	Морских зарядов (если не макс.)
+# of Brine Charges (if not maximum):	Морских зарядов (если не макс.):
+# of Casts currently waiting:	Ожидающих сотворений чар:
+# of Challenger Charges (if not maximum):	Зарядов претендента (если не макс.):
+# of Cinderflame stacks on enemy	Стаков Угольного пламени на враге
+# of Cinderflame stacks on enemy:	Стаков Угольного пламени на враге:
+# of Corpses Consumed Recently:	Поглощено трупов недавно:
+# of Corrosion Stacks:	Стаков коррозии:
+# of Corrupting Cry stacks on enemy	Стаков Оскверняющего клича на враге
+# of Crab Barriers (if not maximum):	Крабовых барьеров (если не макс.):
+# of Empty Blue Sockets	Пустых синих гнёзд
+# of Empty Green Sockets	Пустых зелёных гнёзд
+# of Empty Red Sockets	Пустых красных гнёзд
+# of Empty White Sockets	Пустых белых гнёзд
+# of Endurance Charges (if not maximum):	Зарядов выносливости (если не макс.):
+# of Endurance Charges lost Recently:	Потеряно зарядов выносливости недавно:
+# of Enemies Killed Recently:	Убито врагов недавно:
+# of Enemies Killed by Minions Recently:	Убито врагов приспешниками недавно:
+# of Enemies Killed by Totems Recently:	Убито врагов тотемами недавно:
+# of Enemies affected:	Затронуто врагов:
+# of Ensnare Stacks:	Стаков западни:
+# of Fleshrend stacks on enemy	Стаков Разрывания плоти на враге
+# of Fleshrend stacks on enemy:	Стаков Разрывания плоти на враге:
+# of Fortification Stacks (if not maximum):	Стаков укрепления (если не макс.):
+# of Fragile Regrowth Stacks:	Стаков Хрупкого восстановления:
+# of Freeze / Shock / Ignite on enemy	Заморозка / Шок / Поджог на враге (#)
+# of Freeze / Shock / Ignite on enemy:	Заморозка / Шок / Поджог на враге (#):
+# of Frenzy Charges (if not maximum):	Зарядов ярости (если не макс.):
+# of Gale Force	Силы шторма
+# of Gale Force:	Силы шторма:
+# of Ghost Shrouds (if not maximum):	Призрачных покровов (если не макс.):
+# of Grasping Vines affecting enemy:	Цепких лоз на враге:
+# of Hits Suppressed Recently:	Подавлено ударов недавно:
+# of Ignites applied Recently	Наложено поджогов недавно
+# of Ignites applied Recently:	Наложено поджогов недавно:
+# of Impales on enemy (if not maximum):	Проколов на враге (если не макс.):
+# of Inspiration Charges (if not maximum):	Зарядов вдохновения (если не макс.):
+# of Intensity:	Напряжённости:
+# of Life spent Recently	Потрачено здоровья недавно
+# of Life spent Recently:	Потрачено здоровья недавно:
+# of Lunar Protection	Лунной защиты
+# of Lunar Protection:	Лунной защиты:
+# of Lunar Resistance	Лунного сопротивления
+# of Lunar Resistance:	Лунного сопротивления:
+# of Mana spent Recently	Потрачено маны недавно
+# of Mana spent Recently:	Потрачено маны недавно:
+# of Mania Stacks	Стаков мании
+# of Mines Detonated Recently:	Взорвано шахт недавно:
+# of Mines per throw:	Шахт за бросок:
+# of Minion Soul Eater Stacks	Стаков Пожирателя душ у приспешников
+# of Minion Soul Eater Stacks:	Стаков Пожирателя душ у приспешников:
+# of Momentum (if not average)	Импульса (если не среднее)
+# of Momentum (if not average):	Импульса (если не среднее):
+# of Nearby Allies:	Союзников рядом:
+# of Nearby Bleeding Enemies:	Кровоточащих врагов рядом:
+# of Nearby Corpses:	Трупов рядом:
+# of Nearby Non-Golem Minions:	Приспешников-не-големов рядом:
+# of Non-Instant Spells Cast Recently:	Сотворено неммгновенных чар недавно:
+# of Non-Shocked Enemies Shocked Recently	Не поражённых шоком врагов, поражённых шоком недавно
+# of Non-Shocked Enemies Shocked Recently:	Не поражённых шоком врагов, поражённых шоком недавно:
+# of Otherworldly Pressure Stacks	Стаков Потустороннего натиска
+# of Otherworldly Pressure Stacks:	Стаков Потустороннего натиска:
+# of Overlapping Beams:	Перекрывающихся лучей:
+# of Overlapping Pods:	Перекрывающихся коконов:
+# of Overlapping Spikes:	Перекрывающихся шипов:
+# of Overloaded Intensity	Перегруженной интенсивности
+# of Overloaded Intensity:	Перегруженной интенсивности:
+# of Permanent Minions (if not maximum)	Постоянных приспешников (если не макс.)
+# of Permanent Minions (if not maximum):	Постоянных приспешников (если не макс.):
+# of Poison on You:	Ядов на вас:
+# of Poison on enemy	Ядов на враге
+# of Poison on enemy:	Ядов на враге:
+# of Poisons applied Recently:	Наложено ядов недавно:
+# of Power Charges (if not maximum):	Зарядов энергии (если не макс.):
+# of Rampage Kills:	Убийств Буйства:
+# of Recently Applied Ailments:	Недавно наложенных состояний:
+# of Sextants affecting the area	Секстантов, влияющих на область
+# of Shocked Enemies Killed Recently	Убито поражённых шоком врагов недавно
+# of Shocked Enemies Killed Recently:	Убито поражённых шоком врагов недавно:
+# of Shotgunning Projectiles:	Снарядов-дроби:
+# of Siphoning Charges (if not maximum):	Зарядов переливания (если не макс.):
+# of Skills Used Recently:	Использовано умений недавно:
+# of Snipe stages	Стадий Прицельного выстрела
+# of Snipe stages:	Стадий Прицельного выстрела:
+# of Soul Eater Stacks:	Стаков Пожирателя душ:
+# of Spider's Web Stacks:	Стаков Паучьей паутины:
+# of Spiders:	Пауков:
+# of Spirit Charges:	Зарядов духа:
+# of Spirit Infusions	Насыщений духом
+# of Spirit Infusions:	Насыщений духом:
+# of Summoned Minions (if not maximum):	Призванных приспешников (если не макс.):
+# of Summoned Totems (if not maximum):	Установленных тотемов (если не макс.):
+# of Sunscald Stacks	Стаков Солнечного ожога
+# of Sunscald Stacks:	Стаков Солнечного ожога:
+# of Traps Triggered Recently:	Сработало ловушек недавно:
+# of Traps per throw:	Ловушек за бросок:
+# of Trauma Stacks:	Стаков травмы:
+# of Vaal Skills used in the past 8 Seconds	Умений ваал за последние 8 секунд
+# of Vaal Skills used in the past 8 Seconds:	Умений ваал за последние 8 секунд:
+# of Virulence Stacks:	Стаков заразности:
+# of Warcries Used Recently:	Использовано боевых кличей недавно:
+# of Weeping Black stacks on enemy	Стаков Чёрного Плача на враге
+# of Weeping Black stacks on enemy:	Стаков Чёрного Плача на враге:
+# of Withered Stacks on you:	Стаков истощения на вас:
+# of Withered Stacks:	Стаков истощения:
+# of active Brands:	Активных клейм:
+# of burning debuffs on enemy	Горящих эффектов на враге
+# of burning debuffs on enemy:	Горящих эффектов на враге:
+# of linked Targets:	Связанных целей:
+# of nearby Enemies:	Врагов рядом:
+# of nearby Rare or Unique Enemies:	Редких и уникальных врагов рядом:
+# of non-vaal skill Summoned Minions	Приспешников от умений не ваал
+# of non-vaal skill Summoned Minions:	Приспешников от умений не ваал:
+# of seconds Affected by a Warcry Buff:	Секунд под действием боевого клича:
+# of times Skill has Chained:	Раз умение цепляло:
+# of times Skill has Forked:	Раз умение раздваивалось:
+# of times Skill has Pierced:	Раз умение пронзало:
+# of times you have been Hit Recently:	Раз вас ударили недавно:
+# of times your Attacks have Crit Recently	Раз ваши атаки критовали недавно
+# of times your Attacks have Crit Recently:	Раз ваши атаки критовали недавно:
+# to #	# - #
+# to Melee Strike Range	# к дальности ударов в ближнем бою
+# to Weapon Range	# м к дальности оружия
+# to number of Sacred Wisps Summoned	# к числу призываемых Священных огоньков
+#% Chance to Avoid all Damage from Hits	#% шанс избежать всего урона от ударов
+#% Chance to Block Attack and Spell Damage	#% к шансу блокировать урон от атак и чар
+#% additional Physical Damage Reduction for each Enemy within # metres, up to #%	#% дополнительного снижения физического урона за каждого врага в радиусе # м, до #%
+#% additional Physical Damage Reduction while there is only one Enemy within # metres	#% дополнительного снижения физического урона, пока в радиусе # м только один враг
+#% chance that if you would gain Endurance Charges, you instead gain up to your maximum number of Endurance Charges	#% шанс, что при получении зарядов выносливости вы получите их до максимума
+#% chance that if you would gain Power Charges, you instead gain up to your maximum number of Power Charges	#% шанс, что при получении зарядов энергии вы получите их до максимума
+#% chance to Avoid Elemental Damage from Hits during Soul Gain Prevention	#% шанс избежать стихийного урона от ударов во время предотвращения получения душ
+#% chance to gain an Frenzy Charge on Kill	#% шанс получить заряд ярости при убийстве
+#% chance to gain an Power Charge on Kill	#% шанс получить заряд энергии при убийстве
+#% faster start of Energy Shield Recharge,	#% быстрее начало перезарядки энергетического щита,
+#% inc Damage Taken per stack	#% увеличение получаемого урона за стак
+#% increased Attack, Cast and Movement Speed	#% повышение скорости атаки, сотворения чар и передвижения
+#% increased Critical Strike Chance for Spells	#% повышение шанса критического удара чарами
+#% increased Damage per # Rampage	#% повышение урона за каждые # ед. Буйства
+#% increased Effect of Curses	#% увеличение эффекта проклятий
+#% increased Mine Laying Speed	#% повышение скорости установки мин
+#% increased Minion Attack and Cast Speed	#% повышение скорости атаки и сотворения чар приспешников
+#% increased Movement Speed for each Enemy within # metres, up to #%	#% повышение скорости передвижения за каждого врага в радиусе # м, до #%
+#% increased Movement Speed for you and nearby Allies	#% повышение скорости передвижения у вас и союзников рядом
+#% increased Movement Speed per # Rampage	#% повышение скорости передвижения за каждые # ед. Буйства
+#% increased chance to be Critically Hit	#% повышение шанса получить критический удар
+#% increased character size per stack.	#% увеличение размера персонажа за стак.
+#% increased effect of Flasks	#% повышение эффекта флаконов
+#% increased effect of Lightning and Cold Ailments on them and	#% повышение эффекта состояний от молнии и холода на них и
+#% less Effect of Curses from Socketed Hex Skills	#% меньше эффекта проклятий от умений порчи в гнёздах
+#% less to enemy Damage taken	#% меньше получаемого врагом урона
+#% maximum Life (#% with the Low Life mastery), accounting for reservation.	#% максимума здоровья (#% с искусностью малого здоровья) с учётом удержания.
+#% more Minion Damage	#% больше урона приспешников
+#% of Curse Expired on enemy:	% проклятия истекло на враге:
+#% of Life Regenerated per second	#% здоровья регенерируется в секунду
+#% of Mana Regenerated per second	#% маны регенерируется в секунду
+#% of Physical Damage taken as Chaos Damage	#% получаемого физического урона превращается в урон хаосом
+#% of monster Armour	#% от брони монстра
+#% of monster Damage of each type	#% от урона монстра каждого типа
+#% of monster Damage total	#% от общего урона монстра
+#% of monster Evasion	#% от уклонения монстра
+#% penetration	#% пробивания
+#% reduced Action Speed per stack	#% уменьшение скорости действий за стак
+#% reduced Elemental Damage taken if you haven't been Hit Recently	#% уменьшение получаемого стихийного урона, если вас недавно не ударяли
+#% reduced Flask charges gained and #% reduced Flask Effect per stack	#% уменьшение получаемых зарядов флаконов и #% уменьшение эффекта флаконов за стак
+#% reduced Life and Energy Shield Recovery Rate per stack	#% уменьшение скорости восстановления здоровья и энергетического щита за стак
+#% reduced Life and Energy Shield recovery rate per stack	#% уменьшение скорости восстановления здоровья и энергетического щита за стак
+#% reduced Reflected Damage taken during Effect	#% уменьшение получаемого отражённого урона во время действия эффекта
+#% to enemy Chaos Resistance	#% к сопротивлению врага хаосу
+#% to enemy Elemental Resistances	#% к сопротивлениям врага стихиям
+#m AoE Radius	# м радиуса области действия
+#s Totem Placement Time	# с времени установки тотема
+(#% chance to apply Wither on Hit)	(#% шанс наложить Увядание при ударе)
+(Active)	(Активно)
+(Elemental Ailments are Ignited, Scorched, Chilled, Frozen, Brittled, Shocked, and Sapped)	(Стихийные состояния: поджог, опаление, охлаждение, заморозка, хрупкость, шок и ослабление)
+(Enemies affected by Barnacles Convert #% of Physical Damage to Cold and have #% increased duration of Chill and Freeze on them.	(Враги под действием Моллюсков превращают #% физического урона в урон холодом, и длительность охлаждения и заморозки на них увеличена на #%.
+(Grants #% of Physical Damage as Extra Chaos Damage)	(Дарует #% физического урона как дополнительный урон хаосом)
+(Grants #% of Physical Damage converted to Chaos Damage)	(Дарует #% физического урона, превращённого в урон хаосом)
+(Grants #% of the skill's mana cost as Physical Damage and causes you to take physical damage over time equal to a percentage of the skill's mana cost.)	(Дарует #% расхода маны умения как физический урон и наносит вам физический урон со временем, равный проценту от расхода маны умения.)
+(Guard)	(защита)
+(When you cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage	(При сотворении чар приносит в жертву всю ману и даёт добавленный максимальный урон от молнии
+(ailment threshold is about equal to life, except on bosses that have specific ailment thresholds)	(порог состояний примерно равен здоровью, кроме боссов с особыми порогами состояний)
+(crit every 6th use)	(крит каждое 6-е использование)
+(non-repeated casts per second)	(неповторяющихся сотворений в секунду)
+(refunded every second use)	(возврат каждое второе использование)
+(repeated attacks/casts do not count)	(повторные атаки/сотворения не считаются)
+(the above table shows that when the enemy has X ailment threshold, you	(таблица выше показывает, что при пороге состояний врага X вы
+, capped at 100% resistance	, ограничено 100% сопротивления
+- You can generate and perform searches for the private leagues you are participating.	- Можно создавать и выполнять поиск для частных лиг, в которых вы участвуете.
+- You can search, compare, and quickly import items without leaving Path of Building.	- Можно искать, сравнивать и быстро импортировать предметы, не выходя из Path of Building.
+- You can select an item and search it directly.	- Можно выбрать предмет и сразу искать его.
+-X% maximum Res	-X% макс. сопр.
+/ Players have to amount of Suppressed Spell Damage Prevented	меньше подавленного урона чар
+Act	Акт
+Action Speed cannot be Slowed below Base Value if you've cast Temporal Chains in the past # seconds	Скорость действий не может быть снижена ниже базового значения, если вы накладывали Путы времени за последние # с
+Active	Активное
+Additional Crafted Modifier	доп. созданное свойство
+Additional Crafting Modifier	доп. свойство создания
+After you finish importing a character, make sure you update the bandit choice,	После импорта персонажа не забудьте обновить выбор бандитов,
+Ailment Modifier Effect	эффект свойств состояний
+All of these effects can be found in the Calcs tab	Все эти эффекты можно найти во вкладке «Расчёты»
+Allocates # if you have the matching modifier on Forbidden Flame	Дарует умение «#», если у вас есть аналогичное свойство на Запретном пламени
+Allocates # if you have the matching modifier on Forbidden Flesh	Дарует умение «#», если у вас есть аналогичное свойство на Запретной плоти
+Allocating Cosmic Wounds increases the penetration to #% (Applied on Uber) and adds # projectiles	при выбранных «Космических ранах» пробивание повышается до #% (на убер) и добавляется # снаряда
+Allocating Insatiable Appetite causes the beam to always shock for at least #%	при выбранном «Ненасытном аппетите» луч всегда шокирует не менее чем на #%
+Allocating Throw the Gauntlet increases Damage by a further #% (Applied on Uber) and causes the fireball to have # Fire penetration (Applied on Uber)	при выбранном «Брошенном вызове» урон дополнительно повышается на #% (на убер), а шар получает # пробивания огня (на убер)
+Allows you to manually set the Stack Potential value for a skill.	Позволяет вручную задать потенциал стаков для умения.
+An explicit value, including 0, overrides this assumption.	Явное значение, включая 0, отменяет это допущение.
+Animated Weapons are transformed into random Unique	Живое оружие превращается в случайные уникальные
+Applies the full effect to one Empowered spell.	Применяет полный эффект к одним усиленным чарам.
+Arm	Рука
+At #% effect	При эффекте #%
+At #% effect:	При эффекте #%:
+Attack skills can have # additional Totem Summoned at a time	Умения атак могут иметь на # тотем больше, одновременно установленный
+Attacks Exerted by this Skill cannot be Exerted by other Skills	Атаки, усиленные этим умением, не могут быть усилены другими умениями
+Attribute Modifier Effect	эффект свойств атрибутов
+Attribute Requirement	требование атрибутов
+Attribute Requirement Penalty	штраф к требованиям атрибутов
+Attribute Requirements	требования атрибутов
+Attribute Requirements Penalty	штраф к требованиям атрибутов
+Atziri Flameblast: The Uber variant has # Fire penetration (Applied on Pinnacle And Uber)	Огненный взрыв Атзири: у убер-варианта # пробивания огня (применяется на верховном и убер)
+Auras with the highest effect will take priority, your curses will take priority over a support's	Ауры с наибольшим эффектом имеют приоритет, ваши проклятия приоритетнее проклятий поддержки
+Available Items	Доступные предметы
+Average: Averages out Warcry usage with cast time, attack speed and warcry cooldown.	Среднее: усредняет использование боевых кличей с учётом времени сотворения, скорости атаки и перезарядки клича.
+Average: Averages the effect based on Pact uptime.	Среднее: усредняет эффект по времени действия Договора.
+Average: Damage Reduction from Defending with Double Armour is proportional to chance	Среднее: снижение урона от защиты двойной бронёй пропорционально шансу
+Average: Modifiers will grant one third of their value to Fire, Cold, and Lightning simultaneously	Среднее: свойства дают треть значения огню, холоду и молнии одновременно
+Average: damage is based on the average application	Среднее: урон рассчитывается по среднему наложению
+Average: damage is based on the average application, including both crits and non-crits	Среднее: урон рассчитывается по среднему наложению, включая крит. и обычные удары
+Average: includes burst regen, averaged based on uptime	Среднее: включает всплеск регенерации, усреднённый по времени действия
+Average: includes chance gains, averaged based on uptime	Среднее: включает шансовые приросты, усреднённые по времени действия
+Average: uses the Average of all typed damage types (except Damage Over Time and Untyped)	Среднее: берёт среднее по всем типам урона (кроме урона со временем и без типа)
+Averages out Warcry usage with cast time, attack speed and warcry cooldown.	Усредняет использование боевых кличей с учётом времени сотворения, скорости атаки и перезарядки клича.
+Averages the effect based on Pact uptime.	Усредняет эффект по времени действия Договора.
+Avian Twins Talisman (Cold-To-Fire)	Талисман пернатых близнецов (холод в огонь)
+Avian Twins Talisman (Cold-To-Lightning)	Талисман пернатых близнецов (холод в молнию)
+Avian Twins Talisman (Fire-To-Cold)	Талисман пернатых близнецов (огонь в холод)
+Avian Twins Talisman (Fire-To-Lightning)	Талисман пернатых близнецов (огонь в молнию)
+Avian Twins Talisman (Lightning-To-Cold)	Талисман пернатых близнецов (молния в холод)
+Avian Twins Talisman (Lightning-To-Fire)	Талисман пернатых близнецов (молния в огонь)
+Base Movement Speed	Базовая скорость передвижения
+Bathed in the blood of # sacrificed in the name of Doryani	Омыто кровью # жертв, принесённых во имя Дориани
+Bathed in the blood of # sacrificed in the name of Mazcotl	Омыто кровью # жертв, принесённых во имя Мазкотля
+Bathed in the blood of # sacrificed in the name of Xibaqua	Омыто кровью # жертв, принесённых во имя Шибаквы
+Bathed in the blood of # sacrificed in the name of Zerphi	Омыто кровью # жертв, принесённых во имя Зерфи
+Blank assumes full unreserved Life, or Petrified Blood's non-flask recovery limit	Пусто - полное неудержанное здоровье или предел невосполнения от флаконов Окаменевшей крови
+Blank assumes full unreserved Life, or Petrified Blood's non-flask recovery limit:	Пусто - полное неудержанное здоровье или предел невосполнения от флаконов Окаменевшей крови:
+Blightcore	Ядро Скверны
+Body	Тело
+Bonfires fire an additional projectile at a target for each burning debuff on it after the first.	Костры выпускают дополнительный снаряд в цель за каждый горящий эффект на ней после первого.
+Boss Inc Damage / Speed	Босс: ув. урон / скорость
+Bosses	Боссы
+Bosses' armour and evasion multiplier are calculated using the average of the boss type	Множители брони и уклонения боссов рассчитываются по среднему для типа босса
+Bosses' damage is monster damage scaled to an average damage of their attacks	Урон боссов - урон монстра, масштабированный до среднего урона их атак
+Buff has a base duration of #s with a #s Cooldown	Базовая длительность эффекта - #с, перезарядка - #с
+Burst	Всплеск
+Burst: includes full burst regen	Всплеск: включает полный всплеск регенерации
+By default, this tool only searches for 4 or 10 (depending on conqueror) seeds at once to preserve sorting.	По умолчанию инструмент ищет только 4 или 10 зёрен за раз (в зависимости от завоевателя), чтобы сохранить сортировку.
+Can Consume # Uncorrupted Support Gems	Может поглотить неосквернённых камней поддержки: #
+Can Store # Use (# Souls)	Может хранить использований: # (# душ)
+Cannot Leech	Нельзя похищать
+Cannot Regen	Нет регенерации
+Cannot be Blocked, Dodged, or Suppressed.	нельзя блокировать, уклониться или подавить.
+Cannot be Evaded.  Allocating Cosmic Wounds increases Damage by a further #% (Applied on Uber) and cannot be blocked or dodged	нельзя уклониться. При выбранных «Космических ранах» урон дополнительно повышается на #% (на убер), нельзя блокировать или уклониться
+Carved to glorify # new faithful converted by High Templar Avarius	Высечено во славу # новых верующих, обращённых верховным жрецом Аварием
+Carved to glorify # new faithful converted by High Templar Dominus	Высечено во славу # новых верующих, обращённых верховным жрецом Владыкой
+Carved to glorify # new faithful converted by High Templar Maxarius	Высечено во славу # новых верующих, обращённых верховным жрецом Макерием
+Caster Damage Modifier Effect	эффект свойств урона чарами
+Channelling Spells deal #% more Damage and	Подготавливаемые чары наносят на #% больше урона и
+Channelling Spells have #% more Cost	Подготавливаемые чары расходуют на #% больше ресурсов
+Chaos Modifier Effect	эффект свойств хаоса
+Charges/s	Зарядов/с
+Cold Modifier Effect	эффект свойств холода
+Commissioned # coins to commemorate Cadiro	Заказано # монет в память о Кадиро
+Commissioned # coins to commemorate Caspiro	Заказано # монет в память о Каспиро
+Commissioned # coins to commemorate Chitus	Заказано # монет в память о Хитусе
+Commissioned # coins to commemorate Victario	Заказано # монет в память о Викторио
+Configure the radius of an enemy hitbox which is used in calculating some area multi-hitting (shotgunning) effects.	Радиус хитбокса врага, используемый при расчёте некоторых эффектов многократного попадания по области.
+Consecrated Ground grants #% Life Regeneration to players and allies.	Освящённая земля даёт игрокам и союзникам регенерацию здоровья: #%.
+Consumed 8 Steel Shards Recently?	Потрачено 8 стальных осколков недавно?
+Consumes # Charge per Projectile Fired from # Flask of each valid type, if possible	Расходует # заряд за каждый выпущенный снаряд из # флакона каждого подходящего типа, если возможно
+Controls how life regeneration is calculated	Определяет, как рассчитывается регенерация здоровья
+Controls how life regeneration is calculated:	Определяет, как рассчитывается регенерация здоровья:
+Controls which types of damage the EHP calculation uses:	Определяет, какие типы урона использует расчёт эффективного здоровья:
+Copy Config Set	Копировать набор конфигурации
+Copy Item Set	Копировать набор предметов
+Copy Loadout	Копировать набор
+Copy Skill Set	Копировать набор умений
+Copy from Config Set	Копировать из набора конфигурации
+Copy from Item Set	Копировать из набора предметов
+Copy from Skill Set	Копировать из набора умений
+Copy from Tree	Копировать из древа
+Corpse Only	Только трупы
+Corrosion lasts # seconds and refreshes the duration of existing Corrosion stacks	Коррозия длится # с и обновляет длительность существующих стаков коррозии
+Cortex Ground Degen	Урон от земли Коры
+Cortex Ground Degen: Damage Over Time skill	Урон от земли Коры: умение урона со временем
+Cost	Расход
+Cost: # Mana, # Life, # Energy Shield	Расход: # маны, # здоровья, # энергетического щита
+Create Config Set	Создать набор конфигурации
+Create Custom Loadout	Создать свой набор
+Create Item Set	Создать набор предметов
+Create Skill Set	Создать набор умений
+Create custom...	Свой предмет...
+Creates # caught Projectiles per second	Создаёт # пойманных снарядов в секунду
+Creates a weighted search to find the highest Stat Value items for this slot.	Создаёт взвешенный поиск предметов с наибольшей ценностью характеристик для этого слота.
+Creates up to # caught Projectiles immediately	Сразу создаёт до # пойманных снарядов
+Critical Modifier Effect	эффект свойств критов
+Critical Modifier Effect Penalty	штраф к эффекту свойств критов
+Crits Only: damage is based solely on Ailments inflicted with crits	Только криты: урон рассчитывается только по состояниям, наложенным критами
+Custom PvP Damage multiplier percent:	Свой множитель урона PvP, %:
+Damage Buff.	Усиление урона.
+Damage Modifier Effect Penalty	штраф к эффекту свойств урона
+Damage Over Time skill	умение урона со временем
+Decaying Capacity	вместимость распада
+Decaying Duration	длительность распада
+Decaying Effect	эффект распада
+Decaying Efficiency	эффективность распада
+Default is #; maximum is #.	По умолчанию #; максимум #.
+Defence Modifier Effect	эффект свойств защиты
+Defence Modifier Effect Penalty	штраф к эффекту свойств защиты
+Delete Loadout	Удалить набор
+Delete Skill Set	Удалить набор умений
+Denoted service of # dekhara in the akhara of Asenath	Засвидетельствована служба # дехара в акхаре Асенат
+Denoted service of # dekhara in the akhara of Deshret	Засвидетельствована служба # дехара в акхаре Дешрет
+Denoted service of # dekhara in the akhara of Nasima	Засвидетельствована служба # дехара в акхаре Насимы
+Diluting Touch	Разбавляющее касание
+Diluting Touch: #% reduced Flask charges gained and #% reduced Flask Effect per stack	Разбавляющее касание: #% уменьшение получаемых зарядов флаконов и #% уменьшение эффекта флаконов за стак
+Disable EHP gain when hit	Отключить прирост ЭЗ при ударе
+Disable EHP gain when hit:	Отключить прирост ЭЗ при ударе:
+Do you use Brine Charges?	Используете морские заряды?
+Does not change other Full/Low Life settings.	Не меняет другие настройки полного/малого здоровья.
+Doppelganger Guise	Облик двойника
+Duelist	Дуэлянт
+Duelist: # to Melee Strike Range	Дуэлянт: # к дальности ударов в ближнем бою
+EHP calc unlucky:	Расчёт ЭЗ (невезение):
+Each Magic enemy grants # Power	Каждый магический враг даёт # ед. влияния
+Each Normal enemy grants # Power	Каждый обычный враг даёт # ед. влияния
+Each Rare enemy grants # Power	Каждый редкий враг даёт # ед. влияния
+Each Unique enemy grants # Power	Каждый уникальный враг даёт # ед. влияния
+Each instance of Barnacles lasts # seconds and can be inflicted up to # times)	Каждое наложение Моллюсков длится # с и накладывается до # раз)
+Each stack causes the enemy to take #% increased Damage over Time.	Каждый стак увеличивает получаемый врагом урон со временем на #%.
+Earlier ones with less walls do less damage. Allocating The Perfect Storm increases Damage by a further #% (Applied on Uber)	ранние метеоры с меньшим числом стен наносят меньше урона. При выбранной «Идеальной буре» урон дополнительно повышается на #% (на убер)
+Eater Beam	Луч Пожирателя
+Eater Beam: Allocating Insatiable Appetite causes the beam to always shock for at least #%	Луч Пожирателя: при выбранном «Ненасытном аппетите» луч всегда шокирует не менее чем на #%
+Elemental Ailments on Hit	Стихийные состояния при ударе
+Enchantment	Зачарование
+Enemies Deal #% Increased Damage	Враги наносят на #% больше урона
+Enemies killed explode dealing #% of their Life as Fire Damage	Убитые враги взрываются, нанося урон огнём в размере #% их здоровья
+Enemies on the Cursed Ground from a Supported Skill are Cursed with that Hex	Враги на проклятой земле от поддерживаемого умения получают эту порчу
+Enemies on your Brine Ground have	Враги на вашей Морской земле имеют
+Enemies take #% Less Damage	Враги получают на #% меньше урона
+Enemy Cannot Be Slowed	Врага нельзя замедлить
+Enemy Critical Strike	Крит врага
+Enemy Impale	Прокол врага
+Enemy Inc Damage	Враг: ув. урон
+Enemy Inc Speed	Враг: ув. скорость
+Enemy Phys As Chaos	Враг: физ. как хаос
+Enemy Phys As Cold	Враг: физ. как холод
+Enemy Phys As Fire	Враг: физ. как огонь
+Enemy Phys As Lightning	Враг: физ. как молния
+Enemy Phys D R	Враг: физ. снижение урона
+Enemy Resist	Сопротивления врага
+Enemy has inc. Accuracy	Меткость врага ув. / Игроки
+Enemy has inc. Accuracy: / Players have to amount of Suppressed Spell Damage Prevented	Меткость врага ув. / Игроки: меньше подавленного урона чар
+Enemy is Hexproof?	Враг защищён от порчи?
+Enemy takes red. Extra Crit Damage	Враг получает ум. доп. крит. урона
+Enemy takes red. Extra Crit Damage:	Враг получает ум. доп. крит. урона:
+Enter name for new config set	Введите название нового набора конфигурации
+Enter name for new item set	Введите название нового набора предметов
+Enter name for new skill set	Введите название нового набора умений
+Eroding Touch	Разъедающее касание
+Eroding Touch: #% inc Damage Taken per stack	Разъедающее касание: #% увеличение получаемого урона за стак
+Estimated Progress	Ожидаемый прогресс
+Exarch Ball	Шар Экзарха
+Exarch Ball: Spawns ## waves of balls depending on which fight and which ball phase, Cannot be Blocked, Dodged, or Suppressed	Шар Экзарха: создаёт ## волн шаров в зависимости от боя и фазы; нельзя блокировать, уклониться или подавить
+Explosion (# of fuses)	Взрыв (запалов: #)
+Explosive Toad has an additional #% chance to Trigger when you kill an Enemy	У Взрывной жабы дополнительный шанс срабатывания при убийстве врага: #%
+Extra Skillpoints	Доп. очки умений
+Final Burst cannot Knockback	Финальный взрыв не отбрасывает
+Final Burst has #% more Radius	Финальный взрыв имеет на #% больше радиуса
+Fire / Cold / Lightning	Огонь / Холод / Молния
+Fire / Cold / Lightning: Modifiers will grant their full value as the specified element	Огонь / Холод / Молния: свойства дают полное значение указанной стихии
+Fire Modifier Effect	эффект свойств огня
+For recovery scaling per missing unreserved Life.	Для масштабирования восстановления за недостающее неудержанное здоровье.
+For reference, a level # monster has # base life, and a level # monster has #.	Для справки: у монстра #-го уровня # базового здоровья, у монстра #-го уровня - #.
+Front	Спереди
+Gain # Momentum every # seconds while Channelling a Supported Skill	Вы получаете # Импульс каждые # с, подготавливая поддерживаемое умение
+Gain an Endurance Charge every second if you've been Hit Recently	Вы получаете заряд выносливости каждую секунду, если вас недавно ударили
+Grants your Sentinel Minion as Aura that grants	Дарует вашему приспешнику-часовому ауру, которая даёт
+Guardian / Pinnacle Boss adds the following modifiers	Страж / верховный босс добавляет следующие свойства
+Guardian / Pinnacle Boss adds the following modifiers:	Страж / верховный босс добавляет следующие свойства:
+Has a default cap of # stacks.	По умолчанию предел - # стаков.
+Has not Consumed any Gems	Не поглотил ни одного камня
+Have you used a Retaliation Skill Recently?	Использовали умение возмездия недавно?
+Herald of Ash's base Burning damage is equal to #% of Overkill damage.	Базовый урон от горения Вестника пепла равен #% излишнего урона.
+Hexes from Supported Skills have no Duration	Порчи от поддерживаемых умений не имеют длительности
+Hits against Brittle enemies have up to #% Critical Strike Chance.	Удары по хрупким врагам имеют до #% к шансу критического удара.
+Hits always Ignites	Удары всегда поджигают
+Huge sets the radius to #.	Огромный задаёт радиус #.
+Hunger of Ghorr periodically triggers Fleshrend, whose debuff stacks up to # times.	Голод Горра периодически вызывает Разрывание плоти, эффект которого суммируется до # раз.
+Ignores values outside the ## range, defaults to #% if not specified.	Игнорирует значения вне диапазона ##; если не задано, берётся #%.
+Import...	Импорт...
+In addition to allowing any 'against Shocked Enemies' modifiers to apply,	Помимо применения любых свойств «против врагов под шоком»,
+In addition to allowing any 'while you have Tailwind' modifiers to apply,	Помимо применения любых свойств «пока действует Попутный ветер»,
+In high tier maps, 'of Elemental Weakness' applies level #.	На картах высоких тиров «Слабость к стихиям» накладывается на уровне #.
+In high tier maps, 'of Enfeeblement' applies level #.	На картах высоких тиров «Ослабление» накладывается на уровне #.
+In high tier maps, 'of Temporal Chains' applies level #.	На картах высоких тиров «Оковы времени» накладываются на уровне #.
+In high tier maps, 'of Vulnerability' applies level #.	На картах высоких тиров «Уязвимость» накладывается на уровне #.
+In mid tier maps, 'of Elemental Weakness' applies level #.	На картах средних тиров «Слабость к стихиям» накладывается на уровне #.
+In mid tier maps, 'of Enfeeblement' applies level #.	На картах средних тиров «Ослабление» накладывается на уровне #.
+In mid tier maps, 'of Temporal Chains' applies level #.	На картах средних тиров «Оковы времени» накладываются на уровне #.
+In mid tier maps, 'of Vulnerability' applies level #.	На картах средних тиров «Уязвимость» накладывается на уровне #.
+Include in Mana spent Recently?	Учитывать в потраченной недавно мане?
+Includes corruption implicit modifiers in the weighted sum.	Включает осквернённые неявные свойства во взвешенную сумму.
+Inspiration Charges	Заряды вдохновения
+It is three separate hits, and has a large DoT effect.  Neither is taken into account here.	Это три отдельных удара с сильным эффектом урона со временем. Здесь ни то, ни другое не учитывается.
+Itemised Corpses obtainable through trade or Rituals.	Трупы-предметы, получаемые через торговлю или ритуалы.
+Karui Stone Hook	Каруйский каменный крюк
+Keep regular + presence	Оставить обычные + присутствие
+Large sets the radius to #.	Большой задаёт радиус #.
+Leave blank for default calculation.	Оставьте пустым для расчёта по умолчанию.
+Leg	Нога
+Less Accuracy	Меньше меткости
+Less Area of Effect	Меньше области действия
+Less Area of Effect:	Меньше области действия:
+Less Cooldown Recovery	Меньше восст. перезарядки
+Less Curse effect	Меньше эффекта проклятий
+Less Recovery Rate of Life and Energy Shield	Меньше скорости восст. здоровья и ЭЩ
+Less Recovery Rate of Life and Energy Shield:	Меньше скорости восст. здоровья и ЭЩ:
+Life Modifier Effect	эффект свойств здоровья
+Life Modifier Effect Penalty	штраф к эффекту свойств здоровья
+Lightning Modifier Effect	эффект свойств молнии
+Load]	Загрузка]
+Lose a Blood Charge when an Enemy Dies while affected by this Skill's Debuff	Теряет заряд крови, когда умирает враг под действием отрицательного эффекта этого умения
+Lose all Momentum if you Move	Вы теряете весь Импульс, если двигаетесь
+Maelstrom Staff	Посох бури
+Mana Burn Applies a #% of mana degen per stack	Сжигание маны даёт #% потери маны за стак
+Mana Modifier Effect	эффект свойств маны
+Manage	Управление
+Manage Loadouts	Управление наборами
+Maven Fireball	Огненный шар Мейвен
+Maven Fireball: Allocating Throw the Gauntlet increases Damage by a further #% (Applied on Uber) and causes the fireball to have # Fire penetration (Applied on Uber)	Огненный шар Мейвен: при выбранном «Брошенном вызове» урон дополнительно повышается на #% (на убер), а шар получает # пробивания огня (на убер)
+Maven Memory Game	Игра на память Мейвен
+Maven Memory Game: Cannot be Blocked, Dodged, or Suppressed.	Игра на память Мейвен: нельзя блокировать, уклониться или подавить.
+Max Effect: always ignores if you have any chance	Макс. эффект: всегда игнорирует, если шанс есть
+Max Effect: damage is based on maximum effect	Макс. эффект: урон рассчитывается по максимальному эффекту
+Max Hit: Applies the full effect to one Empowered spell.	Макс. удар: полный эффект применяется к одним усиленным чарам.
+Max Hit: Shows maximum hit for lining up all warcries.	Макс. удар: показывает максимальный удар при совмещении всех боевых кличей.
+Maximum	Максимум
+Maximum # stacks	Максимум # стаков
+Maximum: always Defend with Double Armour	Максимум: всегда защита двойной бронёй
+Maximum: treats all chances as certain	Максимум: все шансы считаются гарантированными
+Mazcotl (Immortal Ambition)	Мазкотль (Бессмертные амбиции)
+Medium sets the radius to #.	Средний задаёт радиус #.
+Medved (The Unbreaking Circle)	Медведь (Неразмыкаемый круг)
+Minimum: does not include burst regen	Минимум: не включает всплеск регенерации
+Minimum: does not include chances	Минимум: не включает шансы
+Minimum: never Defend with Double Armour	Минимум: никогда не защищается двойной бронёй
+Minimum: never ignores unless chance is at least #%	Минимум: никогда не игнорирует, если шанс не ниже #%
+Minion Stats	Характеристики приспешника
+Minions Convert #% of their Maximum Life to Maximum Energy Shield per #% Chaos Resistance they have	Приспешники превращают #% максимума здоровья в максимум энергетического щита за каждые #% сопротивления хаосу
+Missing unreserved Life % (override)	Недостающее неудержанное здоровье, % (своё)
+Missing unreserved Life % (override):	Недостающее неудержанное здоровье, % (своё):
+Modifiers will grant one third of their value to Fire, Cold, and Lightning simultaneously	свойства дают треть значения огню, холоду и молнии одновременно
+Modifiers will grant their full value as the specified element	свойства дают полное значение указанной стихии
+Monkey Paw Talisman (Frenzy)	Талисман обезьяньей лапы (ярость)
+Monkey Paw Talisman (Power)	Талисман обезьяньей лапы (энергия)
+Monster Stats	Характеристики монстра
+More Recovery Rate	Больше скорости восстановления
+Most monsters and the players' character are this size.	Таков размер большинства монстров и персонажей игроков.
+New Config Set	Новый набор конфигурации
+New Item Set	Новый набор предметов
+New Skill Set	Новый набор умений
+New/Copy Custom	Новый / копия
+No Blue Sockets	без синих гнёзд
+No Green Sockets	без зелёных гнёзд
+No Red Sockets	без красных гнёзд
+No changes from allocating this node.	Выбор этого узла ничего не меняет.
+Non-Damaging Elemental Ailments you inflict spread to nearby enemies within # metres	Безуронные стихийные состояния, которые вы накладываете, распространяются на врагов в радиусе # м
+Notable positions (relative to entrance)	Расположение выдающихся умений (относительно входа)
+Note that even if you are authenticated, you can click this button again to show the search link.	Даже если вы авторизованы, можно снова нажать эту кнопку, чтобы показать ссылку поиска.
+Note that there is a maximum search filter count which means this might cause other weights to not be included.	Учтите, что число фильтров поиска ограничено, поэтому некоторые веса могут не войти в запрос.
+Offensive power shows as	Сила нападения показывается как
+Only Blue Sockets	только синие гнёзда
+Only Green Sockets	только зелёные гнёзда
+Only Red Sockets	только красные гнёзда
+Only affects Passives in #	Влияет только на пассивные умения в «#»
+Only one imbued support is allowed per item.	На предмет допускается только одна воплощённая поддержка.
+Paralysing Touch	Парализующее касание
+Paralysing Touch: #% reduced Action Speed per stack	Парализующее касание: #% уменьшение скорости действий за стак
+Passive Skills in radius of # can be allocated without being connected to your tree	Пассивные умения в радиусе «#» могут быть выбраны без связи с остальным деревом
+Passives in radius are Conquered by the Templars	Пассивные умения в радиусе завоёваны Жрецами
+Physical Modifier Effect	эффект свойств физики
+Players have minus #% to all maximum Resistances	У игроков минус #% ко всем максимальным сопротивлениям
+Players have minus #% to amount of Suppressed Spell Damage Prevented	У игроков минус #% к доле предотвращённого подавлением урона от чар
+Poison On Hit	Яд при ударе
+Power is assumed to be # if your target is a Boss, but you can override it here if necessary.	Влияние считается равным #, если цель - босс, но здесь его можно изменить.
+Projectiles Return to you from final target	Снаряды возвращаются к вам от последней цели
+Projectiles from Attacks have #% chance to Maim on Hit while you have a Bestial Minion	Снаряды атак с шансом #% накладывают Увечье при ударе, пока у вас есть Звериный приспешник
+Projectiles from Attacks have #% chance to Poison on Hit while you have a Bestial Minion	Снаряды атак с шансом #% отравляют при ударе, пока у вас есть Звериный приспешник
+Projectiles from Attacks have #% chance to inflict Bleeding on Hit while you have a Bestial Minion	Снаряды атак с шансом #% накладывают кровотечение при ударе, пока у вас есть Звериный приспешник
+PvP Tvalue override (ms):	Своё значение T для PvP (мс):
+PvP damage scaling in effect	Действует масштабирование урона PvP
+Questpoints	Квестовые очки
+Recently refers to the past # seconds.	«Недавно» означает последние # с.
+Reduced Aura Effect	Ум. эффект аур
+Reduced Block Chance / less Armour	Ум. шанс блока / меньше брони
+Reduced Block Chance / less Armour:	Ум. шанс блока / меньше брони:
+Regenerate # Life over # second for each Spell you Cast	Восстанавливает # здоровья за # с за каждые сотворённые чары
+Rename Config Set	Переименовать набор конфигурации
+Rename Item Set	Переименовать набор предметов
+Rename Loadout	Переименовать набор
+Rename Skill Set	Переименовать набор умений
+Requires Level #	Требуется уровень #
+Reservation Eff.	Эфф. удержания
+Resistance Modifier Effect	эффект свойств сопротивлений
+Resistance Modifier Effect Penalty	штраф к эффекту свойств сопротивлений
+Return type is not a table	Возвращаемый тип - не таблица
+Ring2	Кольцо 2
+Ring3	Кольцо 3
+Scorched enemies have lowered elemental resistances, up to #%.	У врагов в состоянии опаления снижены сопротивления стихиям, до #%.
+Score Breakdown	Разбор оценки
+Scroll Down = Move left	Прокрутка вниз = влево
+Scroll Up = Move right	Прокрутка вверх = вправо
+Sets current number of Bleeds on the enemy if using the Crimson Dance keystone.	Задаёт текущее число кровотечений на враге при ключевом умении «Багровый танец».
+Sets the EHP calc to not apply gain on block, suppress or Defiance of Destiny effects	Расчёт ЭЗ не будет применять эффекты получения при блоке, подавлении или Вызова судьбе
+Sets the level of # to apply to the player.	Задаёт уровень умения «#», накладываемого на игрока.
+Sets the maximum life of the target corpse for Detonate Dead and similar skills.	Задаёт максимум здоровья целевого трупа для «Подрыва трупа» и подобных умений.
+Sets the maximum life of the target minion for Communion.	Задаёт максимум здоровья целевого приспешника для «Причастия».
+Sets the number of active #.	Задаёт количество активных существ: #.
+Sets the number of active Spectral Tigers.	Задаёт число активных призрачных тигров.
+Sets the number of active Spiders.	Задаёт число активных пауков.
+Shaper Ball	Шар Создателя
+Shaper Ball: Allocating Cosmic Wounds increases the penetration to #% (Applied on Uber) and adds # projectiles	Шар Создателя: при выбранных «Космических ранах» пробивание повышается до #% (на убер) и добавляется # снаряда
+Shaper Beam	Луч Создателя
+Shaper Beam: Damage Over Time skill	Луч Создателя: умение урона со временем
+Shaper Slam	Удар Создателя
+Shaper Slam: Cannot be Evaded.  Allocating Cosmic Wounds increases Damage by a further #% (Applied on Uber) and cannot be blocked or dodged	Удар Создателя: нельзя уклониться. При выбранных «Космических ранах» урон дополнительно повышается на #% (на убер), нельзя блокировать или уклониться
+Shock nearby Enemies for # Seconds when you Focus	Поражает шоком врагов рядом на # с при использовании Фокуса
+Shows maximum hit for lining up all warcries.	Показывает максимальный удар при совмещении всех боевых кличей.
+Sirus Meteor	Метеор Сируса
+Sirus Meteor: Earlier ones with less walls do less damage. Allocating The Perfect Storm increases Damage by a further #% (Applied on Uber)	Метеор Сируса: ранние метеоры с меньшим числом стен наносят меньше урона. При выбранной «Идеальной буре» урон дополнительно повышается на #% (на убер)
+Small sets the radius to #.	Малый задаёт радиус #.
+Socket ##	Гнездо #
+Socket Penalty	штраф к гнёздам
+Socketed Gems have #% reduced Mana Cost	Камни в гнёздах имеют на #% меньше расхода маны
+Socketed Gems have #% reduced Mana Reservation Efficiency	Камни в гнёздах имеют на #% меньше эффективности удержания маны
+Socketed Lightning Spells deal #% increased Spell Damage if Triggered	Чары молнии в гнёздах наносят на #% больше урона чарами, если вызваны
+Sockets Are Linked	гнёзда связаны
+Sockets.	Гнёзда.
+Sort by Attack Speed	Сортировать по скорости атаки
+Sort by Base Damage	Сортировать по базовому урону
+Sort by Chaos Resistance	Сортировать по сопротивлению хаосу
+Sort by Cold Resistance	Сортировать по сопротивлению холоду
+Sort by Fire Resistance	Сортировать по сопротивлению огню
+Sort by Life + ES	Сортировать по здоровью + ЭЩ
+Sort by Lightning Resistance	Сортировать по сопротивлению молнии
+Sort by Movement Speed	Сортировать по скорости передвижения
+Sort by Names	Сортировать по названию
+Sort by Total Resistance	Сортировать по суммарному сопротивлению
+Spawns	Появления
+Spawns ## waves of balls depending on which fight and which ball phase, Cannot be Blocked, Dodged, or Suppressed	создаёт ## волн шаров в зависимости от боя и фазы; нельзя блокировать, уклониться или подавить
+Speed Modifier Effect	эффект свойств скорости
+Speed Modifier Effect Penalty	штраф к эффекту свойств скорости
+Stack Potential equates to the number of times you are able to inflict a Bleed on an enemy before the duration of your first Bleed expires	Потенциал стаков равен числу раз, которое вы можете наложить кровотечение на врага до истечения первого кровотечения
+Stack Potential equates to the number of times you are able to inflict an Ignite on an enemy before the duration of your first Ignite expires	Потенциал стаков равен числу раз, которое вы можете наложить поджог на врага до истечения первого поджога
+Standard Boss adds the following modifiers	Обычный босс добавляет следующие свойства
+Standard Boss adds the following modifiers:	Обычный босс добавляет следующие свойства:
+Stat Tester	Проверка характеристик
+Steel Wards are gained from using Shattering Steel of Ammunition with at least # Steel Shards.	Стальные барьеры даются за использование «Дробящей стали» с боеприпасами не менее чем с # стальными осколками.
+Strike if Intelligence is your highest Attribute	удар, если интеллект - ваш высший атрибут
+Subjugating # souls in the thrall of Amanamu	Покорено # душ в рабстве у Аманаму
+Subjugating # souls in the thrall of Kurgal	Покорено # душ в рабстве у Кургала
+Subjugating # souls in the thrall of Tecrod	Покорено # душ в рабстве у Текрода
+Subjugating # souls in the thrall of Ulaman	Покорено # душ в рабстве у Уламана
+Summon Chaos Golem of the Maelstrom	Призыв голема хаоса бури
+Supports	Поддержки
+Templar	Жрец
+Templar: #% Chance to Block Attack and Spell Damage	Жрец: #% к шансу блокировать урон от атак и чар
+The Uber variant has # Fire penetration (Applied on Pinnacle And Uber)	у убер-варианта # пробивания огня (применяется на верховном и убер)
+The base maximum number of Spectral Tigers is #.	Базовый максимум призрачных тигров - #.
+The base maximum number of Spectral Wolves is #.	Базовый максимум призрачных волков - #.
+The base maximum number of Spiders is #.	Базовый максимум пауков - #.
+The debuff is short, so # stacks is a peak rather than a sustained value.	Эффект короткий, поэтому # стака - пик, а не устойчивое значение.
+The default calculation assumes enabled gems in skill socket groups fill the item in socket order disregarding gem colour.	В расчёте по умолчанию включённые камни в группах гнёзд заполняют предмет по порядку гнёзд без учёта цвета камня.
+The default is # times the enemy's base damage, which is the same value	По умолчанию - # базового урона врага, это то же значение,
+The default level for normal enemies and standard bosses is #.	Уровень по умолчанию для обычных врагов и обычных боссов - #.
+The default level for pinnacle bosses is #, and the default level for uber pinnacle bosses is #.	Уровень по умолчанию для верховных боссов - #, для убер верховных боссов - #.
+The enemy will automatically be considered to be Unique if they are a Boss,	Враг автоматически считается уникальным, если он босс,
+The trade site will filter out listings with other currencies,	Торговый сайт отфильтрует лоты с другими валютами,
+Their default level is capped by your character level.	Их уровень по умолчанию ограничен уровнем вашего персонажа.
+Their default level is not capped by your character level.	Их уровень по умолчанию не ограничен уровнем вашего персонажа.
+This also applies Weeping Wounds if the Keystone is Allocated	Также накладывает Кровоточащие раны, если выбран ключевой пассив
+This also implies that the enemy is Bleeding.	Это также подразумевает, что враг кровоточит.
+This also implies that you have used a Skill Recently..	Это также подразумевает, что вы недавно использовали умение.
+This is automatically enabled if you have a tincture active,	Включается автоматически, если у вас действует настойка,
+This is divided by # to represent # damage types + some (#% as much) chaos	Делится на #, что соответствует # типам урона и ещё части (#%) урона хаосом
+This is for low tolerance, but will limit you to only applying poison a single time	Для низкой переносимости, но позволит наложить яд только один раз
+This is the size of most humanoid bosses (i.e. The Maven; The Shaper; Izaro)	Таков размер большинства гуманоидных боссов (Мейвен, Создатель, Изаро)
+This is the size of some larger bosses (i.e. King Kaom; Vaal Oversoul)	Таков размер некоторых крупных боссов (король Каом, Сверхдуша ваал)
+This is the size of some of the largest bosses (i.e. Nucleus of the Maven; Tsoagoth, The Brine King)	Таков размер самых крупных боссов (Ядро Мейвен, Цоагот, Морской король)
+This option allows you to override the default calculation for the number of Empty Blue Sockets.	Позволяет заменить расчёт по умолчанию числа пустых синих гнёзд.
+This option allows you to override the default calculation for the number of Empty Green Sockets.	Позволяет заменить расчёт по умолчанию числа пустых зелёных гнёзд.
+This option allows you to override the default calculation for the number of Empty Red Sockets.	Позволяет заменить расчёт по умолчанию числа пустых красных гнёзд.
+This option allows you to override the default calculation for the number of Empty White Sockets.	Позволяет заменить расчёт по умолчанию числа пустых белых гнёзд.
+This option enables Manastorm's Lightning Damage Buff.	Включает усиление урона молнией от Бури маны.
+This option searches up to 180 or 60 seeds at once if you don't care about the sorting.	Эта опция ищет до 180 или 60 зёрен за раз, если порядок сортировки неважен.
+This option will also allow you to input the effect of Brittle.	Также позволяет задать эффект Хрупкости.
+This option will also allow you to input the effect of Scorched.	Также позволяет задать эффект Опаления.
+This overrides the default damage amount used to estimate your damage reduction from armour.	Заменяет размер урона по умолчанию, по которому оценивается снижение урона бронёй.
+This overrides the default enemy level used to estimate your hit and evade chance.	Заменяет уровень врага по умолчанию, по которому оцениваются шансы попасть и уклониться.
+This setting has no effect if you have #% chance to Defend with Double Armour.	Эта настройка не действует, если у вас #% шанс защититься двойной бронёй.
+This will enable the # buff on your minions.	Включает положительный эффект «#» у ваших приспешников.
+This will enable the # buff.	Включает положительный эффект: #.
+To import a build it must be exported with "Export support" enabled in the import/export tab	Чтобы импортировать билд, он должен быть экспортирован с включённым «Поддержка экспорта» во вкладке импорта/экспорта
+To search for multiple terms	Чтобы искать по нескольким терминам
+Total DPS calculation since # cannot inherently shotgun.	Для расчёта суммарного УВС, так как «#» не может поражать цель несколькими снарядами.
+Trauma lasts # seconds	Травма длится # с
+Trigger Socketed Spells when you Focus	Вызывает чары в гнёздах при использовании Фокуса
+Two-Stone Ring (Cold/Lightning)	Кольцо с двумя камнями (холод/молния)
+Two-Stone Ring (Fire/Cold)	Кольцо с двумя камнями (огонь/холод)
+Two-Stone Ring (Fire/Lightning)	Кольцо с двумя камнями (огонь/молния)
+URL is malformed	Некорректный URL
+Uber Pinnacle Boss adds the following modifiers	Убер верховный босс добавляет следующие свойства
+Uber Pinnacle Boss adds the following modifiers:	Убер верховный босс добавляет следующие свойства:
+Uhtred (Celestial Mathematics)	Утред (Небесная математика)
+Ulaman (Weighted Exchange)	Уламан (Взвешенный обмен)
+Use (# Souls)	использований (# душ)
+Variant: Maxarius (Transcendence)	Вариант: Макерий (Непостижимость)
+Variant: Mazcotl (Immortal Ambition)	Вариант: Мазкотль (Бессмертные амбиции)
+Variant: Medved (The Unbreaking Circle)	Вариант: Медведь (Неразмыкаемый круг)
+Variant: Nasima (Second Sight)	Вариант: Насима (Ясновидение)
+Variant: Rakiata (Tempered by War)	Вариант: Ракиата (Закалённые войной)
+Variant: Uhtred (Celestial Mathematics)	Вариант: Утред (Небесная математика)
+Variant: Ulaman (Weighted Exchange)	Вариант: Уламан (Взвешенный обмен)
+Variant: Victario (Supreme Grandstanding)	Вариант: Викторио (Величайшее тщеславие)
+Variant: Vorana (Black Scythe Training)	Вариант: Ворана (Подготовка Чёрной косы)
+Variant: Xibaqua (Divine Flesh)	Вариант: Шибаква (Божественная плоть)
+Viscera DB unrecognised item	Нераспознанный предмет базы внутренностей
+Vorana (Black Scythe Training)	Ворана (Подготовка Чёрной косы)
+Wasting Touch	Иссушающее касание
+Wasting Touch: #% reduced Life and Energy Shield recovery rate per stack	Иссушающее касание: #% уменьшение скорости восстановления здоровья и энергетического щита за стак
+Weapons with Level Requirement between # and #	Оружие с требованием уровня от # до #
+When enabled, an estimate of the offensive and defensive strength of	Если включено, оценка наступательной и оборонительной силы
+When taking Damage from Hits, #% of Life loss below half Life is Prevented, then #% of Life loss prevented this way is lost over # seconds	При получении урона от ударов предотвращается #% потери здоровья ниже половины, затем #% предотвращённой потери теряется в течение # с
+When you Kill a Shocked Enemy, inflict an equivalent Shock on each nearby Enemy	При убийстве врага под шоком накладывает такой же шок на каждого врага рядом
+Whisper for	Шёпот для
+White Socket	белое гнездо
+White Sockets	белые гнёзда
+Witch	Ведьма
+Witch: #% of Mana Regenerated per second	Ведьма: #% маны регенерируется в секунду
+With a Ghastly Eye Jewel Socketed, Minions have #% chance to gain Unholy Might on Hit with Spells	Если в гнезде Самоцвет призрачного глаза, приспешники с шансом #% получают Нечестивое могущество при ударе чарами
+With at least # Strength in Radius, Heavy Strike has a	При наличии не менее # силы в радиусе Тяжёлый удар имеет
+World area not found	Область мира не найдена
+You can have up to # Steel Wards, and each grants #% chance to Block Projectile Attack Damage.	У вас может быть до # стальных барьеров, каждый даёт #% к шансу блокировать урон снарядов от атак.
+You cannot be Stunned if you've been Stunned or Blocked a Stunning Hit in the past # seconds	Вас нельзя оглушить, если вы были оглушены или блокировали оглушающий удар за последние # с
+You lose # Rage every second if you have not been Hit or gained Rage in the last # seconds.	Вы теряете # ед. Свирепости каждую секунду, если вас не ударяли и вы не получали Свирепость последние # с.
+You lose Rampage if you do not get a Kill within # seconds.	Вы теряете Буйство, если не совершаете убийство в течение # с.
+You will automatically be considered to be on Low Energy Shield if you have at least #% ES reserved,	Вы автоматически считаетесь на малом энергетическом щите, если удержано не менее #% ЭЩ,
+You will automatically be considered to be on Low Mana if you have at least #% mana reserved,	Вы автоматически считаетесь на малой мане, если удержано не менее #% маны,
+You will automatically be considered to have unbroken Ward if you have Olroth's Resolve active or	Вы автоматически считаетесь имеющим неразрушенный барьер, если действует Решимость Олрота или
+Your # Skill Damage will not be scaled with Count setting.	Урон умения «#» не масштабируется настройкой количества.
+an Iron Flask with enough Flask Charges gained on Ward Break.	Железный флакон с достаточным числом зарядов, полученных при разрушении барьера.
+as it can only be imported by logging in above.	так как его можно импортировать только после входа выше.
+avoid Elemental Ailments	Избегание стихийных состояний
+avoid Elemental Ailments:	Избегание стихийных состояний:
+avoid Poison and Bleed	Избегание яда и кровотечения
+avoid Poison and Bleed:	Избегание яда и кровотечения:
+each unallocated passive is calculated and displayed visually.	каждого невыбранного пассивного умения рассчитывается и показывается на древе.
+eg at #% the enemy deals its maximum damage	например, при #% враг наносит максимальный урон
+eldritch implicits are removed and ignored in the search.	неявные свойства Древних удаляются и игнорируются при поиске.
+equal to #% of Sacrificed Mana for # seconds)	равный #% принесённой в жертву маны в течение # с)
+global modifiers	глобальные свойства
+have #% reduced Armour and Evasion Rating.	имеют на #% меньше брони и уклонения.
+i.e. Hits before death should be more than # to survive	т.е. для выживания число ударов до смерти должно быть больше #
+if anything other than "Chaos Orb Equivalent" is chosen and a maximum is specified.	если выбрано что-либо кроме «эквивалента сфер хаоса» и задан максимум.
+if the account name contains non-ASCII characters it must be pasted into the textbox,	если имя аккаунта содержит символы не из ASCII, его нужно вставить в текстовое поле,
+implicits in weights are skipped and augments are replaced with the	неявные свойства в весах пропускаются, а улучшения заменяются на
+inf Chaos Max Hit	∞ максимальный удар хаосом
+never ignores unless chance is at least #%	никогда не игнорирует, если шанс не ниже #%
+not typed manually.	не вводимые вручную.
+or try again later.	или повторите попытку позже.
+radius of # metres of the first Enemy struck	радиусе # м от первого поражённого врага
+raising up to #% as they stay in the Aura for # seconds	повышаясь до #% по мере пребывания в ауре # с
+reduced Flask Charges	Ум. заряды флаконов
+relevant for generating search weights.	имеет значение при создании весов поиска.
+resetting your passive tree or removing all tattoos cannot be undone.	сброс древа пассивных умений или удаление всех татуировок нельзя отменить.
+seconds per attack	с на атаку
+seconds per throw	с на бросок
+similar or better items for this build	похожие или лучшие предметы для этого билда
+single poison damage per second	урон одного яда в секунду
+socket colour	цвет гнезда
+some or all of the passives may be de-allocated due to changes in the tree.	часть или все пассивные умения могут быть сняты из-за изменений в древе.
+source rate)	исходная скорость)
+spent Recently.	потрачено недавно.
+spent Recently?	потрачено недавно?
+starting nodes to your tree.	стартовых узлов в ваше древо.
+suffix modifiers? allowed	суффиксы разрешены?
+summoned per trigger)	призывается за срабатывание)
+the strongest one will apply instead unless this option would apply a stronger Sap.	вместо этого применяется сильнейший, если только эта опция не наложит более сильное истощение.
+the strongest one will apply instead unless this option would apply a stronger Shock.	вместо этого применяется сильнейший, если только эта опция не наложит более сильный шок.
+this will allow you to input the effect of the Shock applied to the enemy.	здесь можно задать эффект шока, наложенного на врага.
+this will enable the Arcane Surge buff itself. (Grants #% increased cast speed and #% increased Mana Regeneration rate)	включает сам эффект «Колдовской выброс». (Даёт #% повышение скорости сотворения чар и #% повышение скорости регенерации маны)
+this will enable the Elusive buff itself:	включает сам эффект «Неуловимость»:
+this will enable the Onslaught buff itself. (Grants #% increased Attack, Cast, and Movement Speed)	включает сам эффект «Боевой раж». (Даёт #% повышение скорости атаки, сотворения чар и передвижения)
+this will enable the Tailwind buff itself. (Grants #% increased Action Speed)	включает сам эффект «Попутный ветер». (Даёт #% повышение скорости действий)
+to be applied.	чтобы применить.
+up to #% more damage over time to the skills it supports.	до #% больше урона со временем для поддерживаемых умений.
+used in-game to calculate the estimate shown on the character sheet.	используется в игре для расчёта оценки на листе персонажа.
+weights are generated and implicits are kept, but conditional	веса создаются, неявные свойства сохраняются, но условные
+weights are generated and implicits are kept. Not	веса создаются, неявные свойства сохраняются. Не
+wielding a Bow, with a # second Cooldown	с луком в руках, перезарядка # с
+will be added to the value provided in # of Mana spent Recently.	будет добавлено к значению из «Потрачено маны недавно».
+you can add them, copy the link here, and press "Price Item" to evaluate the items.	их можно добавить, скопировать сюда ссылку и нажать «Оценить предмет» для оценки предметов.
+you inflict Poison with this weapon	вы накладываете яд этим оружием

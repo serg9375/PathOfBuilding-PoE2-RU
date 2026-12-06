@@ -1,0 +1,2448 @@
+" not supported.  Select a specific stat from the dropdown.	" не поддерживается.  Выберите конкретный параметр из списка.
+# of	# из
+# of Active Arrows	Кол-во активных стрел
+# of Active Spectral Wolves	Кол-во активных призрачных волков
+# of Blitz Charges (if not maximum)	Кол-во зарядов разгона (если не максимум)
+# of Blood Charges (if not maximum)	Кол-во зарядов крови (если не максимум)
+# of Casts currently waiting	Кол-во ожидающих сотворений
+# of Challenger Charges (if not maximum)	Кол-во зарядов претендента (если не максимум)
+# of Corpses Consumed Recently	Кол-во недавно поглощённых трупов
+# of Corrosion Stacks	Кол-во стаков Коррозии
+# of Crab Barriers (if not maximum)	Кол-во крабовых барьеров (если не максимум)
+# of Empowered	# усилений
+# of Endurance Charges (if not maximum)	Кол-во зарядов выносливости (если не максимум)
+# of Endurance Charges lost Recently	Кол-во недавно потерянных зарядов выносливости
+# of Enemies Killed Recently	Кол-во недавно убитых врагов
+# of Enemies Killed by Minions Recently	Кол-во врагов, недавно убитых приспешниками
+# of Enemies Killed by Totems Recently	Кол-во врагов, недавно убитых тотемами
+# of Enemies affected	Кол-во затронутых врагов
+# of Ensnare Stacks	Кол-во стаков Западни
+# of Fortification Stacks (if not maximum)	Кол-во стаков Укрепления (если не максимум)
+# of Fragile Regrowth Stacks	Кол-во стаков Хрупкого восстановления
+# of Frenzy Charges (if not maximum)	Кол-во зарядов ярости (если не максимум)
+# of Ghost Shrouds (if not maximum)	Кол-во Призрачных покровов (если не максимум)
+# of Grasping Vines affecting enemy	Кол-во Цепких лиан на враге
+# of Hits Suppressed Recently	Кол-во недавно подавленных ударов
+# of Impales on enemy (if not maximum)	Кол-во проколов на враге (если не максимум)
+# of Inspiration Charges (if not maximum)	Кол-во зарядов вдохновения (если не максимум)
+# of Intensity	Кол-во Напряженности
+# of Mines Detonated Recently	Кол-во недавно сдетонировавших мин
+# of Mines per throw	Кол-во мин за бросок
+# of Nearby Allies	Кол-во союзников поблизости
+# of Nearby Bleeding Enemies	Кол-во истекающих кровью врагов поблизости
+# of Nearby Corpses	Кол-во трупов поблизости
+# of Nearby Non-Golem Minions	Кол-во приспешников поблизости, не являющихся големами
+# of Non-	# не-
+# of Non-Instant Spells Cast Recently	Кол-во недавно сотворённых неинстантных чар
+# of Overlapping Beams	Кол-во пересекающихся лучей
+# of Overlapping Pods	Кол-во пересекающихся коконов
+# of Overlapping Spikes	Кол-во пересекающихся шипов
+# of Poison on You	Кол-во отравлений на вас
+# of Poisons applied Recently	Кол-во недавно наложенных отравлений
+# of Power Charges (if not maximum)	Кол-во зарядов энергии (если не максимум)
+# of Rampage Kills	Кол-во убийств в Буйстве
+# of Recently Applied Ailments	Кол-во недавно наложенных недугов
+# of Rupture stacks?	# зарядов Разрывания?
+# of Shotgunning Projectiles	Кол-во снарядов дробовика
+# of Siphoning Charges (if not maximum)	Кол-во зарядов переливания (если не максимум)
+# of Skills Used Recently	Кол-во недавно использованных умений
+# of Soul Eater Stacks	Кол-во стаков Пожирателя душ
+# of Spider's Web Stacks	Кол-во стаков Паучьей паутины
+# of Spiders	Кол-во пауков
+# of Spirit Charges	Кол-во зарядов духа
+# of Summoned Minions (if not maximum)	Кол-во призванных приспешников (если не максимум)
+# of Summoned Totems (if not maximum)	Кол-во призванных тотемов (если не максимум)
+# of Traps Triggered Recently	Кол-во недавно сработавших ловушек
+# of Traps per throw	Кол-во ловушек за бросок
+# of Trauma Stacks	Кол-во стаков Травмы
+# of Virulence Stacks	Кол-во стаков Заразности
+# of Warcries Used Recently	Кол-во недавно использованных боевых кличей
+# of Withered Stacks	Кол-во стаков Истощения
+# of Withered Stacks on you	Кол-во стаков Истощения на вас
+# of active Brands	Кол-во активных клейм
+# of linked Targets	Кол-во связанных целей
+# of nearby Enemies	Кол-во врагов поблизости
+# of nearby Rare or Unique Enemies	Кол-во редких или уникальных врагов поблизости
+# of seconds Affected by a Warcry Buff	Кол-во секунд под действием эффекта боевого клича
+# of times Skill has Chained	Кол-во цепных переходов умения
+# of times Skill has Forked	Кол-во разветвлений умения
+# of times Skill has Pierced	Кол-во пронзаний умением
+# of times you have been Hit Recently	Кол-во недавних попаданий по вам
+#% of Curse Expired on enemy	#% истёкшего проклятия на враге
+% Wave of Conviction duration expired	% длительности Волны осуждения истекло
+% chance for second proj to hit	% шанс попадания второго снаряда
+% increased	% повышение
+% less	% понижение
+% more	% больше
+% of	% от
+% of Energy Shield	% от энергетического щита
+% of Mana	% от маны
+% reduced	% понижение
+% to not Consume	% не расходуется
+% to use	% для использования
+%+g base	%+g базового
+%- Unscalable Value$	%- нескалируемое значение$
+%.0f to %.0f	%.0f - %.0f
+%.1f incoming damage	%.1f входящего урона
+%.2f sec	%.2f сек
+%.2f%% of ailment stacks use maximum damage	%.2f%% стаков состояний используют максимальный урон
+%.2f%% of ailment stacks use non-maximum damage	%.2f%% стаков состояний используют немаксимальный урон
+%.2fs / %.2fs	%.2fс / %.2fс
+%.2fs / (%.2fs + %.2fs)	%.2fс / (%.2fс + %.2fс)
+%.2fs, maximum: %.2fs)	%.2fс, максимум: %.2fс)
+%.3f casts per second	%.3f применений в секунду
+%Inc Armour from Tree	%Повыш. брони от древа
+%Inc ES from Tree	%Повыш. ЭЩ от древа
+%Inc Evasion from Tree	%Повыш. уклонения от древа
+%Inc Mana from Tree	%Повыш. маны от древа
+' from the shared item list?	' из общего списка предметов?
+' from the shared item set list?	' из общего списка наборов предметов?
+' to '	' в '
+'Changing Stance' occurs by activating a Stance skill while it's toggled on	«Смена стойки» происходит при активации умения стойки, пока оно включено
+'Input' element missing name attribute	У элемента 'Input' отсутствует атрибут name
+'Input' element missing number, string or boolean attribute	У элемента 'Input' отсутствует атрибут number, string или boolean
+'Placeholder' element missing name attribute	У элемента 'Placeholder' отсутствует атрибут name
+'Placeholder' element missing number	У элемента 'Placeholder' отсутствует number
+'Section' element missing id attribute	У элемента 'Section' отсутствует атрибут id
+'Socket' element missing 'itemId' attribute	У элемента 'Socket' отсутствует атрибут 'itemId'
+'Socket' element missing 'nodeId' attribute	У элемента 'Socket' отсутствует атрибут 'nodeId'
+'URL' element missing content	У элемента 'URL' отсутствует содержимое
+'s Main Minion Skill	основное умение приспешника
+'s Trigger	триггер
+'s attack Trigger	триггер атаки
+(1 - chance to avoid stun)	(1 - шанс избежать оглушения)
+(1 / duration - trauma per second * increased attack speed per trauma / 100)	(1 / длительность - травма в секунду * повышение скорости атаки за травму / 100)
+(Assuming player uses focus exactly when its cooldown of %.2fs expires)	(Предполагается, что игрок использует фокус ровно по истечении его перезарядки %.2fс)
+(Base Damage)	(Базовый урон)
+(Base chance)	(Базовый шанс)
+(Can be allocated without pathing to it)	(Можно взять без прокладывания пути)
+(Cannot apply to any of the active skills)	(Нельзя применить ни к одному из активных умений)
+(Chance to even be hit)	(Шанс вообще быть пораженным)
+(DPS multiplier for this skill)	(Множитель УВС для этого умения)
+(Damage per Instance)	(Урон за применение)
+(Damage taken multi)	(Множитель получаемого урона)
+(Effective chance to trigger)	(Эффективный шанс срабатывания)
+(Effective source rate)	(Эффективная частота источника)
+(Estimated impact of linked spells)	(Примерное влияние связанных чар)
+(Estimated impact of skill rotation, cooldown alignment and trigger chance)	(Примерное влияние ротации умений, выравнивания перезарядок и шанса срабатывания)
+(Forced Active)	(Принудительно активно)
+(Highest) Stat Value	(Наибольшее) значение стата
+(Highest) Weighted Sum	(Наибольшая) взвешенная сумма
+(If a curse expires instantly curse expiration is equivalent to curse replacement)	(Если проклятие истекает мгновенно, истечение проклятия равносильно его замене)
+(In game source skill usage duration in seconds)	(Длительность использования исходного умения в игре, в секундах)
+(Lowest) Price	(Наименьшая) цена
+(M= %.1f for ele and %.1f for non-ele)(E= %.2f for ele and %.2f for non-ele)	(M= %.1f для стихийного и %.1f для нестихийного)(E= %.2f для стихийного и %.2f для нестихийного)
+(M= %.1f for ele)(E= %.2f for ele)	(M= %.1f для стихийного)(E= %.2f для стихийного)
+(M= %.1f for non-ele)(E= %.2f for non-ele)	(M= %.1f для нестихийного)(E= %.2f для нестихийного)
+(MH average physical hit before mitigation)	(Средний физический удар основной рукой до смягчения)
+(MH chance to hit)	(Шанс попадания основной рукой)
+(MH impale damage multiplier)	(Множитель урона прокола основной рукой)
+(Mana Cost of triggered)	(Затраты маны на срабатывание)
+(Mana cost of trigger source)	(Затраты маны источника срабатывания)
+(Manaforged threshold multiplier)	(Множитель порога Маногорна)
+(Manaforged trigger threshold)	(Порог срабатывания Маногорна)
+(Not supported in PoB yet)	(Пока не поддерживается в PoB)
+(Number of mitigated hits)	(Число смягчённых ударов)
+(OH average physical hit before mitigation)	(Средний физический удар второй рукой до смягчения)
+(OH chance to hit)	(Шанс попадания второй рукой)
+(OH impale damage multiplier)	(Множитель урона прокола второй рукой)
+(Shattershard duration)	(Длительность Колких осколков)
+(Simulated trigger rate of a curse socketed in Vixen's given	(Смоделированная частота срабатывания проклятия в гнезде Лисицы, учитывая
+(Skill usages required)	(Требуется использований умения)
+(Tawhoa's Chosen base cooldown)	(Базовая перезарядка Избранника Тахоа)
+(Trigger bots effectively cause the skill to trigger twice)	(Боты-триггеры фактически заставляют умение сработать дважды)
+(Unseen Strike from The Hidden Blade has no cooldown but is still triggered)	(Незримый удар Скрытого клинка не имеет перезарядки, но всё равно срабатывает)
+(Used in '	(Используется в '
+(Vixen's trigger cooldown)	(Перезарядка срабатывания Лисицы)
+([^ ]+) faster	([^ ]+) быстрее
+([^ ]+) increased	([^ ]+) повышение
+([^ ]+) less	([^ ]+) меньше
+([^ ]+) more	([^ ]+) больше
+([^ ]+) reduced	([^ ]+) понижение
+([^ ]+) slower	([^ ]+) медленнее
+(action speed modifier)	(модификатор скорости действий)
+(added damage multiplier)	(множитель добавленного урона)
+(added damage)	(добавленный урон)
+(additional extra damage)	(дополнительный урон)
+(additional mine thrown)	(дополнительная брошенная мина)
+(adjusted for server tick rate)	(с поправкой на частоту тиков сервера)
+(aggregated max warcry exerted effect modifier)	(суммарный макс. модификатор эффекта усиления боевым кличем)
+(aggregated warcry exerted effect modifier)	(суммарный модификатор эффекта усиления боевым кличем)
+(ailment effect modifier)	(модификатор эффекта состояний)
+(attack rate)	(частота атак)
+(attack speed)	(скорость атаки)
+(attack time)	(время атаки)
+(attacks per second)	(атак в секунду)
+(aura effect modifier)	(модификатор эффекта аур)
+(average damage multiplier per ally)	(средний множитель урона на союзника)
+(average damage)	(средний урон)
+(average energy shield recoup)	(средний возврат энергетического щита)
+(average exerted damage)	(средний усиленный урон)
+(average from crits)	(среднее от критов)
+(average from non-crits)	(среднее от некритов)
+(average hit)	(средний удар)
+(average instances)	(среднее число применений)
+(average life lost over time)	(средняя потеря здоровья за время)
+(average life recoup)	(средний возврат здоровья)
+(average mana recoup)	(средний возврат маны)
+(average physical hit before mitigation)	(средний физический удар до смягчения)
+(average pvp hit)	(средний удар в PvP)
+(average warcry cooldown)	(средняя перезарядка боевого клича)
+(base cooldown of trigger)	(базовая перезарядка срабатывания)
+(base cooldown of triggered skill)	(базовая перезарядка сработавшего умения)
+(base corpse life)	(базовое здоровье трупа)
+(base damage multiplier)	(базовый множитель урона)
+(base damage per second)	(базовый урон в секунду)
+(base double damage increase to hit 100%%)	(базовое повышение двойного урона для попадания 100%%)
+(base duration)	(базовая длительность)
+(base life for a level	(базовое здоровье для уровня
+(base placement speed)	(базовая скорость установки)
+(base radius)	(базовый радиус)
+(base threshold)	(базовый порог)
+(base throwing rate)	(базовая скорость броска)
+(base throwing time)	(базовое время броска)
+(base value)	(базовое значение)
+(best socket)	(лучшее гнездо)
+(biggest of trigger cooldown and triggered skill cooldown)	(большая из перезарядки срабатывания и перезарядки сработавшего умения)
+(block effect)	(эффект блока)
+(both empty)	(оба пусты)
+(burn rate modifier)	(модификатор скорости горения)
+(can be changed in the Configuration tab)	(можно изменить на вкладке «Конфигурация»)
+(can be overridden in the Configuration tab)	(можно переопределить на вкладке «Конфигурация»)
+(cast rate)	(скорость чар)
+(cast time)	(время применения)
+(casts per second)	(применений в секунду)
+(chance both crit rolls succeed)	(шанс, что оба броска крита успешны)
+(chance for avoidance to fail)	(шанс избежания не сработать)
+(chance for block to fail)	(шанс блока не сработать)
+(chance for damage avoidance to fail)	(шанс избежания урона не сработать)
+(chance for dodge to fail)	(шанс увёртки не сработать)
+(chance for evasion to fail)	(шанс уклонения не сработать)
+(chance from crits)	(шанс от критов)
+(chance from non-crits)	(шанс от некритов)
+(chance to double stun duration)	(шанс удвоить длительность оглушения)
+(chance to hit)	(шанс попадания)
+(chance to trigger)	(шанс срабатывания)
+(channel time multiplier)	(множитель времени подготовки)
+(corpse maximum life increases)	(повышение максимального здоровья трупов)
+(cost multiplier)	(множитель затрат)
+(crit Bifurcates effect)	(крит раздваивает эффект)
+(crit chance)	(шанс крита)
+(damage from crits)	(урон от критов)
+(damage from non-crits)	(урон от некритов)
+(debuff expires slower/faster)	(ослабление истекает медленнее/быстрее)
+(dot multiplier for crits)	(множитель урона за время при критах)
+(dot multiplier for non-crits)	(множитель урона за время без критов)
+(double damage multiplier)	(множитель двойного урона)
+(dps multiplier for this skill)	(множитель УВС для этого умения)
+(due to dual wielding)	(из-за использования двух видов оружия)
+(duration modifier)	(модификатор длительности)
+(effect modifiers)	(модификаторы эффекта)
+(effective DPS modifier from enemy debuffs)	(эффективный модификатор УВС от дебаффов врага)
+(effective DPS modifier)	(эффективный модификатор УВС)
+(effective enemy stun damage)	(эффективный урон оглушения врага)
+(effective movement speed modifier)	(эффективный модификатор скорости передвижения)
+(effective skill cooldown for trigger purposes)	(эффективная перезарядка умения для срабатывания)
+(effective trigger cooldown)	(эффективная перезарядка срабатывания)
+(empty group)	(пустая группа)
+(enemy action speed)	(скорость действий врага)
+(extra crit damage)	(дополнительный критический урон)
+(faster start)	(более быстрый старт)
+(final cooldown of trigger)	(итоговая перезарядка срабатывания)
+(final cooldown of triggered skill)	(итоговая перезарядка сработавшего умения)
+(final portion taken by petrified blood)	(итоговая доля, принятая окаменелой кровью)
+(final radius modifier)	(итоговый модификатор радиуса)
+(first hit)	(первый удар)
+(fist of war effect modifier)	(Кулак войны: модификатор эффекта)
+(flat added cooldown)	(дополнительная плоская перезарядка)
+(focus base cooldown)	(базовая перезарядка фокуса)
+(from config)	(из конфигурации)
+(frost shield limit)	(лимит Морозного щита)
+(guard limit)	(лимит Обороны)
+(hit rate)	(частота попаданий)
+(hit time + cooldown)	(время удара + перезарядка)
+(hit time override)	(переопределение времени удара)
+(hit time)	(время удара)
+(hits per second)	(ударов в секунду)
+(hits per triggered skill cast)	(ударов за применение сработавшего умения)
+(hover over the item and Ctrl+C) to view or edit	(наведите курсор на предмет и нажмите Ctrl+C), чтобы просмотреть или изменить
+(ignite damage per second)	(урон поджога в секунду)
+(impale chance)	(шанс прокола)
+(impale damage multiplier)	(множитель урона прокола)
+(impale enemy damage taken)	(получаемый врагом урон от прокола)
+(impale enemy physical damage reduction)	(снижение физического урона врага от прокола)
+(increased activation frequency)	(повышенная частота активации)
+(increased duration)	(повышенная длительность)
+(increased effectiveness)	(повышенная эффективность)
+(increased threshold)	(повышенный порог)
+(increased/reduced block recovery)	(повышение/понижение восстановления после блока)
+(increased/reduced cooldown recovery)	(повышение/понижение скорости восстановления перезарядки)
+(increased/reduced damage taken)	(повышение/понижение получаемого урона)
+(increased/reduced duration)	(повышение/понижение длительности)
+(increased/reduced effect of chill)	(повышение/понижение эффекта охлаждения)
+(increased/reduced enemy stun recovery)	(повышение/понижение восстановления врага после оглушения)
+(increased/reduced extra crit damage taken by enemy)	(повышение/понижение доп. урона от крит. ударов, получаемого врагом)
+(increased/reduced gain frequency)	(повышение/понижение частоты получения)
+(increased/reduced placement speed)	(повышение/понижение скорости установки)
+(increased/reduced recovery)	(повышение/понижение восстановления)
+(increased/reduced stun duration)	(повышение/понижение длительности оглушения)
+(increased/reduced throwing speed)	(повышение/понижение скорости броска)
+(inflicting as though dealing more damage)	(нанесение так, как будто наносится больший урон)
+(initial portion taken by petrified blood)	(начальная доля, принятая окаменелой кровью)
+(instance duration)	(длительность экземпляра)
+(inverted hit after penetration)	(обратный удар после пробивания)
+(leech rate modifier)	(модификатор скорости похищения)
+(level from gem)	(уровень от камня)
+(level from items)	(уровень от предметов)
+(level from support)	(уровень от поддержки)
+(life multiplier for this totem type)	(множитель здоровья для этого типа тотема)
+(lower of cast rates)	(меньшая из скоростей применения)
+(main hand)	(основная рука)
+(mana cost conversion)	(преобразование затрат маны)
+(max number of stacks)	(макс. число стаков)
+(maximum energy shield)	(максимум энергетического щита)
+(maximum life)	(максимум здоровья)
+(maximum mana)	(максимум маны)
+(minions per cast)	(приспешников за применение)
+(modifiers to damage taken)	(модификаторы получаемого урона)
+(modifiers to enemy damage)	(модификаторы урона врага)
+(more activation frequency)	(большая частота активации)
+(more/less cost)	(увеличение/уменьшение стоимости)
+(more/less damage taken)	(увеличение/уменьшение получаемого урона)
+(more/less duration)	(увеличение/уменьшение длительности)
+(more/less effect of chill)	(увеличение/уменьшение эффекта охлаждения)
+(more/less placement speed)	(увеличение/уменьшение скорости установки)
+(more/less stun duration)	(увеличение/уменьшение длительности оглушения)
+(more/less throwing speed)	(увеличение/уменьшение скорости броска)
+(movement speed modifier)	(модификатор скорости передвижения)
+(multiplier from Unleash)	(множитель от Высвобождения)
+(non-inverted hit after penetration)	(необратный удар после пробивания)
+(not set)	(не задано)
+(number of exerts)	(число усиленных применений)
+(number of hits)	(число ударов)
+(number of nearby allies (max=5))	(число союзников рядом (макс.=5))
+(number of repeats)	(число повторов)
+(number of stacks, can be overridden in the Configuration tab)	(число стаков, можно переопределить на вкладке «Конфигурация»)
+(off hand)	(вторая рука)
+(over 4 seconds)	(за 4 секунды)
+(overridden from the Configuration tab	(переопределено на вкладке «Конфигурация»
+(overridden from the Configuration tab)	(переопределено на вкладке «Конфигурация»)
+(percent as Caustic ground)	(процент в виде едкой земли)
+(percent of damage recouped)	(процент возвращённого урона)
+(percent of damage taken from petrified blood)	(процент урона, полученного от окаменелой крови)
+(percentage of energy shield to maximum leech rate)	(процент энергетического щита от максимальной скорости похищения)
+(percentage of life to maximum leech rate)	(процент здоровья от максимальной скорости похищения)
+(percentage of mana to maximum leech rate)	(процент маны от максимальной скорости похищения)
+(portion not already taken over time)	(доля, ещё не принятая за время)
+(portion of damage from crits)	(доля урона от критов)
+(portion of damage from non-crits)	(доля урона от некритов)
+(portion of instances created by crits)	(доля экземпляров от критов)
+(portion of instances created by main hand)	(доля экземпляров от основной руки)
+(portion of instances created by non-crits)	(доля экземпляров от некритов)
+(portion of instances created by off hand)	(доля экземпляров от второй руки)
+(portion of life on low life)	(доля здоровья при малом запасе здоровья)
+(portion taken from frost shield)	(доля, принятая Морозным щитом)
+(portion taken from guard)	(доля, принятая Обороной)
+(portion taken from life and energy shield)	(доля, принятая здоровьем и энергетическим щитом)
+(portion taken from life)	(доля, принятая здоровьем)
+(portion taken over 4 seconds instead)	(доля, принятая вместо этого за 4 секунды)
+(portionElemental * PvP multiplier)	(доля стихийного * множитель PvP)
+(portionNonElemental * PvP multiplier)	(доля нестихийного * множитель PvP)
+(pre-bifurcate crit chance)	(шанс крита до раздвоения)
+(quality from gem)	(качество от камня)
+(quantity multiplier for this skill)	(множитель количества для этого умения)
+(rate modifier)	(модификатор скорости)
+(recovery rate modifier)	(модификатор скорости восстановления)
+(regeneration rate modifier)	(модификатор скорости регенерации)
+(repeat count)	(число повторов)
+(repeat damage total)	(суммарный урон повторов)
+(repeat penalty)	(штраф за повтор)
+(repeated attacks/casts do not count as they don't use mana)	(повторные атаки/сотворения не учитываются, так как не тратят ману)
+(reservation efficiency)	(эффективность удержания)
+(resistance ignored)	(игнорируемое сопротивление)
+(second per attack)	(секунд на атаку)
+(single poison damage per second)	(урон одного яда в секунду)
+(size of leech destination pool)	(размер целевого пула похищения)
+(skill alternates weapons)	(умение чередует оружие)
+(skill cooldown)	(перезарядка умения)
+(skill duration)	(длительность умения)
+(skill hits with both weapons at once)	(умение попадает обоими видами оружия одновременно)
+(skills are only triggered on activation thus we add focus duration)	(умения срабатывают только при активации, поэтому добавляем длительность фокуса)
+(source curse duration)	(длительность проклятия-источника)
+(source damage from crits)	(урон источника от критов)
+(source damage from non-crits)	(урон источника от некритов)
+(source damage)	(урон источника)
+(square root of area of effect modifier)	(квадратный корень модификатора области действия)
+(stored damage)	(накопленный урон)
+(stun multiplier)	(множитель оглушения)
+(stun threshold)	(порог оглушения)
+(sum of triggered curse and hexblast cast time)	(сумма времени применения сработавшего проклятия и Взрыва порчи)
+(suppression effect)	(эффект подавления)
+(the calculated number of exerted attacks happens every cooldown + duration)	(рассчитанное число усиленных атак происходит каждые перезарядка + длительность)
+(this skill adds cast time to cooldown when triggered)	(это умение при срабатывании добавляет время применения к перезарядке)
+(threshold modifier)	(модификатор порога)
+(total average number of hits you can take)	(общее среднее число ударов, которые вы можете выдержать)
+(total burst damage)	(общий урон за всплеск)
+(total damage mitigated pseudo recoup amount)	(общая псевдовеличина возврата смягчённого урона)
+(total damage prevented by petrified blood)	(общий урон, предотвращённый окаменелой кровью)
+(total damage recoup amount)	(общая величина возврата урона)
+(total damage taken during ehp calcs)	(общий урон, полученный при расчёте EHP)
+(total damage you can take)	(общий урон, который вы можете выдержать)
+(total damage)	(общий урон)
+(total elemental damage taken during ehp calcs)	(общий стихийный урон, полученный при расчёте EHP)
+(total energy shield degen)	(общая деградация энергетического щита)
+(total energy shield regen)	(общая регенерация энергетического щита)
+(total incoming damage)	(общий входящий урон)
+(total life degen)	(общая деградация здоровья)
+(total life recouped per second)	(общий возврат здоровья в секунду)
+(total life regen)	(общая регенерация здоровья)
+(total life taken over time per second)	(общая потеря здоровья за время в секунду)
+(total mana degen)	(общая потеря маны)
+(total mana regen)	(общая регенерация маны)
+(total modifier)	(общий модификатор)
+(total time it would take to die)	(общее время до смерти)
+(total time of the degen (survival time + 4 seconds))	(общее время потери (время выживания + 4 секунды))
+(totem life modifier)	(модификатор здоровья тотема)
+(trauma per attack)	(травма за атаку)
+(tree missing allocated node)	(в дереве нет выбранного узла)
+(trigger rate adjusted for triggering interval)	(частота срабатывания с учётом интервала)
+(trigger rate)	(частота срабатывания)
+(uptime %%)	(время действия %%)
+(used pool)	(использованный запас)
+(warcry casttime)	(время сотворения боевого клича)
+(warcry cooldown)	(перезарядка боевого клича)
+(weighted average from %.0f%% inversion chance)	(взвешенное среднее при %.0f%% шансе инверсии)
+(with a	(при
+* %.2f (modifiers to enemy damage)	* %.2f (модификаторы урона врага)
+* %.3f (enemy crit effect)	* %.3f (эффект крита врага)
+* 100% uptime (WarcryMaxHit Override)	* 100% времени действия (переопределение WarcryMaxHit)
+* PvP multiplier	* множитель PvP
++ Enemy Pen	+ Пробитие врага
++ Flat	+ Плоский
++ Impale	+ Прокол
++ Net Energy Shield Regen	+ Чистая регенерация ЭЩ
++ Net Mana Regen	+ Чистая регенерация маны
+, E is the exponent and P is the percentage of that type (ele or non ele)	, E — показатель степени, P — доля этого типа (стихийный или нестихийный)
+, and	, и
+, and a level 80 monster has	, а у монстра 80 уровня
+, and an additional	, и дополнительно
+, defensive power as	, защитная мощь как
+- Doesn't require authorization.	- Авторизация не требуется.
+- You can generate weighted search URLs but have to visit the trade site and manually import items.	- Можно создавать поисковые URL со взвешиванием, но нужно открыть торговый сайт и импортировать предметы вручную.
+- You can only generate weighted searches for public leagues. (Generated searches can be modified	- Взвешенный поиск можно создавать только для публичных лиг. (Созданный поиск можно изменить
+- You cannot search and compare items in Path of Building.	- В Path of Building нельзя искать и сравнивать предметы.
+-%1 faster	-%1 быстрее
+-%1 increased	-%1 увеличено
+-%1 less	-%1 меньше
+-%1 more	-%1 больше
+-%1 reduced	-%1 уменьшено
+-%1 slower	-%1 медленнее
+.bin, or data is out of date, falling back to compressed file	.bin, или данные устарели, используется сжатый файл
+1 Added Passive Skill is a Jewel Socket	1 добавленное пассивное умение — гнездо самоцвета
+1 to 10	от 1 до 10
+1% increased Movement Speed per 20 Rampage	1% повышение скорости передвижения за каждые 20 Буйства
+1% increased character size per stack.	1% повышение размера персонажа за заряд.
+10 units equals 1 metre	10 единиц равны 1 метру
+10% additional Physical Damage Reduction	10% дополнительное снижение физического урона
+10% increased Action Speed	10% повышение скорости действий
+10% increased Effect of Curses	10% повышение эффекта проклятий
+10% increased effect of Flasks	10% повышение эффекта флаконов
+100% Delirious	100% Делириума
+100% increased Damage	100% повышение урона
+100% increased chance to be Critically Hit	100% повышение шанса получить критический удар
+15% Chance to Avoid all Damage from Hits	15% шанс избежать всего урона от ударов
+2 Added Passive Skills are Jewel Sockets	2 добавленных пассивных умения — гнёзда самоцветов
+2% increased Damage per 20 Rampage	2% повышение урона за каждые 20 Буйства
+20% Delirious	20% Делириума
+20% increased	20% повышение
+20% increased Flask Charges gained	20% повышение получаемых зарядов флакона
+20% less Movement Speed	на 20% меньше скорости передвижения
+25% increased Attack, Cast and Movement Speed	25% повышение скорости атаки, сотворения и передвижения
+30% increased Movement Speed	30% повышение скорости передвижения
+40% Delirious	40% Делириума
+5% increased Attack Speed	5% повышение скорости атаки
+5% increased Cast Speed	5% повышение скорости сотворения чар
+50% less Critical Strike Chance	на 50% меньше шанса критического удара
+6% inc Damage Taken per stack	6% повышение получаемого урона за заряд
+6% reduced Action Speed per stack	6% снижение скорости действий за заряд
+60% Delirious	60% Делириума
+80% Delirious	80% Делириума
+9% reduced	9% снижение
+9% reduced Flask charges gained and 9% reduced Flask Effect per stack	9% снижение получаемых зарядов флакона и 9% снижение эффекта флаконов за заряд
+: Modifiers will grant their full value as the specified element	: Модификаторы дадут полное значение указанной стихии
+<No skills added yet>	<Умения ещё не добавлены>
+= %.1f to %.1f	= %.1f до %.1f
+= %.1fm	= %.1f м
+= %.2f per second	= %.2f в секунду
+= %.2f seconds	= %.2f сек.
+= %.2f%% average critical strike chance	= %.2f%% средний шанс критического удара
+= %.2fs	= %.2f с
+= %.2fs (note that for effects that care about duration this is ignored)	= %.2f с (для эффектов, зависящих от длительности, это не учитывается)
+= %.3fs	= %.3f с
+= Total Net Regen	= Общая чистая регенерация
+A folder cannot be copied into itself.	Папку нельзя скопировать в саму себя.
+A folder cannot be moved into itself.	Папку нельзя переместить в саму себя.
+A mod being supported does not necessarily mean that it will be included in calculations, and only means that the mod parser accepts it.	Поддержка мода не означает, что он учитывается в расчётах, — лишь то, что парсер модов его принимает.
+A more realistic value would be to match your Arcane Cloak spend %.	Более реалистичное значение — ваш % затрат на Чародейский плащ.
+Abrasive	Абразивный
+Accelerating	Ускоряющий
+Acceptable Range is	Допустимый диапазон:
+Account name is incorrect.	Неверное имя аккаунта.
+AccountName -	Имя аккаунта -
+Accounts	Аккаунты
+Accuracy Hit Chance	Шанс попадания по меткости
+Activate this flask.	Активировать этот флакон.
+Activations per Brand	Активаций на клеймо
+Active Mines	Активные мины
+Active Skill	Активное умение
+Active Skill #	Активное умение #
+Add Dexterity	Добавить ловкость
+Add Modifier to Item	Добавить модификатор к предмету
+Add Strength	Добавить силу
+Add to build	Добавить в билд
+Added	Добавлено
+Added Max	Добавлено макс.
+Added Min	Добавлено мин.
+Added Passives	Добавленные пассивные умения
+Adding this mod will give	Добавление этого свойства даст
+Additional post filtering options can be done these include	Доступны дополнительные варианты пост-фильтрации
+Adds	Добавляет
+Adjust search weights	Настроить веса поиска
+Affects the DPS of Perforate in Blood Stance.	Влияет на УВС «Пронзающих шипов» в стойке крови.
+Affix	Аффикс
+After selecting a row You can also shift+click on another row to select a range of rows to search.	Выбрав строку, можно также кликнуть по другой строке с зажатым Shift, чтобы искать по диапазону строк.
+Ahuana (Immortal Ambition)	Ахуана (Бессмертные амбиции)
+Ailment calculation mode	Режим расчёта состояний
+Ailment mode	Режим состояний
+Akoya (Chainbreaker)	Акоя (Разрывающая цепи)
+All Types	Все типы
+All gems default to their highest valid corrupted gem level.	Все камни по умолчанию получают наивысший допустимый уровень осквернённого камня.
+All gems default to their highest valid non-corrupted gem level that your character meets the level requirement for.	Все камни по умолчанию имеют наивысший допустимый неоскверненный уровень, требование которого выполняет ваш персонаж.
+All gems default to their highest valid non-corrupted gem level.	Все камни по умолчанию получают наивысший допустимый неосквернённый уровень.
+All targets	Все цели
+Allies on your Fungal Ground gain +25%	Союзники на вашей Грибной земле получают +25%
+Allocates	Выбирает
+Allocates ([a-zA-Z ]+)	Выбирает ([a-zA-Z ]+)
+Allocating	Выбор
+Allocating this node and all nodes leading to it will give you	Выбор этого узла и всех ведущих к нему узлов даст вам
+Allocating this node will give you	Выбор этого узла даст вам
+Allow Duplicate Variants	Разрешить дублирующиеся варианты
+Alluring Abyss Map Mod	Модификатор карты «Манящая Бездна»
+Already	Уже
+Ambiguous gem name '	Неоднозначное название камня '
+Amount of	Количество
+Amount of stacks of	Количество стаков
+An update has been downloaded and is ready	Обновление загружено и готово
+Anoint Item	Помазать предмет
+Any (includes offline)	Любой (включая офлайн)
+Any Loadout	Любой набор
+Any league	Любая лига
+Any manual changes made to your fallback nodes are lost when you click the generate button, as it completely replaces them.	Любые ручные изменения запасных узлов теряются при нажатии кнопки создания, так как она полностью их заменяет.
+Any requirements	Любые требования
+Any slot	Любой слот
+Any source	Любой источник
+Any type	Любой тип
+Anywhere	Где угодно
+Append	Добавить в конец
+Application options	Параметры приложения
+Applies mods that use `while stationary` and `per / every second while stationary`	Применяет модификаторы с условием «пока вы не двигаетесь» и «за каждую секунду / каждую секунду, пока вы не двигаетесь»
+Approximate evade chance	Примерный шанс уклонения
+Approximate hit chance	Примерный шанс попадания
+Approximate melee evade chance	Примерный шанс уклонения от ближнего боя
+Approximate projectile evade chance	Примерный шанс уклонения от снарядов
+Are you	Вы
+Are you Bleeding?	Вы истекаете кровью?
+Are you Blinded?	Вы ослеплены?
+Are you Channelling Cyclone?	Вы поддерживаете «Вихрь»?
+Are you Channelling?	Вы поддерживаете умение?
+Are you Elusive?	Вы неуловимы?
+Are you Focused?	Вы сосредоточены?
+Are you Immune to Curses?	Вы невосприимчивы к проклятиям?
+Are you Insane?	Вы безумны?
+Are you Leeching	Вы похищаете
+Are you Leeching?	Вы похищаете?
+Are you Poisoned?	Вы отравлены?
+Are you Unbound?	Вы безудержны?
+Are you always moving?	Вы всегда в движении?
+Are you always on Full	Вы всегда с полным
+Are you always on Low	Вы всегда с малым
+Are you animating Lingering Blades?	Вы анимируете «Задерживающиеся клинки»?
+Are you in Her Embrace?	Вы в Её объятии?
+Are you in a Bloodstorm?	Вы в Кровавой буре?
+Are you in a Sandstorm?	Вы в Песчаной буре?
+Are you on	Вы на
+Are you on Caustic Ground?	Вы на Едкой земле?
+Are you on Consecrated Ground?	Вы на Освящённой земле?
+Are you on Fungal Ground?	Вы на Грибной земле?
+Are you sure you want to delete '	Вы уверены, что хотите удалить '
+Are you sure you want to delete all items in this build?	Вы уверены, что хотите удалить все предметы в этом билде?
+Are you sure you want to delete all socket groups in this build?	Вы уверены, что хотите удалить все группы камней в этом билде?
+Are you sure you want to delete build	Вы уверены, что хотите удалить билд
+Are you sure you want to delete folder	Вы уверены, что хотите удалить папку
+Are you sure you want to delete it?	Вы уверены, что хотите удалить?
+Are you sure you want to remove '	Вы уверены, что хотите убрать '
+Are your Minions always on Full	Ваши приспешники всегда с полным
+Area of Effect modifiers	Модификаторы области действия
+Arg	Арг.
+Armour Defense	Защита бронёй
+Armour Multiplier	Множитель брони
+Armour calculation mode	Режим расчёта брони
+Ascendancy node to be refunded	Узел Восхождения к возврату
+Ascendancy nodes to be refunded	Узлы Восхождения к возврату
+Asenath (Dance with Death)	Асенат (Танец со смертью)
+Assuming cast on every kill/attack/hit	Предполагается сотворение при каждом убийстве/атаке/ударе
+Assuming every attack kills	Предполагается, что каждая атака убивает
+Assuming perfect focus Re-Use	Предполагается идеальное повторное использование фокуса
+At +20% Quality	При +20% качества
+Attack Dodge Chance	Шанс уклонения от атак
+Attack Rate	Скорость атаки
+Attack Speed before increased Attack Speed	Скорость атаки до повышения скорости атаки
+Attack Speed exceeds cap; Recalculating	Скорость атаки превышает предел; пересчёт
+Attack time	Время атаки
+Attacks per second	Атак в секунду
+Attributes in Radius	Атрибуты в радиусе
+Atziri Flameblast	Вспышка пламени Атзири
+Augyre rotating buff	Вращающийся эффект Златоворота
+Aura and buff skills apply. This is equivalent to standing in your hideout with auras and buffs turned on.	ауры и умения-баффы применяются. Это равносильно стоянию в убежище с включёнными аурами и баффами.
+Aura/Buff Skills	Умения аур/усилений
+Auth token expired	Токен авторизации истёк
+Authenticated	Авторизовано
+Authorization	Авторизация
+Authorization is invalid. Please Re-Log and reset	Авторизация недействительна. Войдите заново и сбросьте
+Avarius (Power of Purpose)	Аварий (Сила цели)
+Average Burst Damage	Средний взрывной урон
+Average Damage	Средний урон
+Average Hit	Среднее попадание
+Average Intimidating Cry Damage	Средний урон «Устрашающего клича»
+Average Rallying Cry Damage	Средний урон «Клича сплочения»
+Average enemy accuracy	Средняя меткость врага
+Avg Dmg Effect	Сред. эффект урона
+Avg Seismic Exert AoE	Средняя область сейсмического усиления
+Avoid	Избегание
+Avoidance Chance	шанс избежать урона
+Awakened Maximum	Максимум пробуждённого
+Awakened gems default to their highest valid non-corrupted gem level.	Камни Пробуждения по умолчанию получают наивысший допустимый уровень неосквернённого камня.
+Balbala (The Traitor)	Балбала (Предатель)
+Banner Valour	Доблесть знамени
+Base Attack Speed	Базовая скорость атаки
+Base Damage	Базовый урон
+Base Maximum	Базовый максимум
+Base damage	Базовый урон
+Base flag	Базовый флаг
+Base from Armours	Базовое от брони
+Battlemage	Боевой маг
+Bearer	Носитель
+Below are some common color codes PoB uses	Ниже приведены некоторые часто используемые коды цветов PoB
+Best Bleed DPS	Лучший УВС кровотечения
+Best Burning Ground DPS	Лучший УВС горящей земли
+Best Caustic Ground DPS	Лучший УВС едкой земли
+Best Ignite DPS	Лучший УВС поджога
+Bifurcated Crit Damage Bonus	Бонус раздвоенного критического урона
+Blade Vortex blade count	Количество клинков «Вихря клинков»
+Bleed DPS exceeds in game limit	УВС кровотечения превышает игровой предел
+BleedDPS	УВС кровотечения
+Blind applies the following effects.	Ослепление даёт следующие эффекты.
+Block Chance Reduction	Снижение шанса блока
+Blocked a Hit from a Unique enemy in the past 10s?	Заблокировали удар уникального врага за последние 10 с?
+Boss	Босс
+Boss Item	Предмет босса
+Boss Skill Preset	Пресет умений босса
+Bosses' damage is modified by roll range configuration, defaulted at a 70% roll, at the normal monster level for your character level (capped at 85)	Урон боссов зависит от настройки диапазона значений (по умолчанию 70%) на обычном уровне монстров для уровня вашего персонажа (максимум 85)
+Both	Оба
+Both weapons	Оба оружия
+Brand Skills	Умения клейм
+Brittle Effect	Эффект хрупкости
+Brittle.	Хрупкость.
+Brittle?	Хрупкость?
+BrittleDPS	УВС хрупкости
+Buff affects the player and allies	Эффект действует на игрока и союзников
+Buff affects the player, allies and enemies in a small radius	Эффект действует на игрока, союзников и врагов в малом радиусе
+Buffed	С баффами
+Build Import	Импорт билда
+Build List	Список билдов
+Build Sharing	Обмен билдами
+Build file is empty or unreadable.	Файл билда пуст или не читается.
+Build link is not provided.	Ссылка на билд не указана.
+Build provider not found	Провайдер билдов не найден
+Build save path	Путь сохранения билдов
+Build-related options	Параметры, связанные с билдом
+Burning Ground DPS	УВС горящей земли
+Burning Ground DPS exceeds in game limit	УВС горящей земли превышает игровой предел
+Burning.	Горение.
+Burning?	Горение?
+Burst Damage	Взрывной урон
+Buy Similar	Купить похожее
+Buy similar	Купить похожее
+By default it multiplies both minion count and skill hit count which leads to incorrect	По умолчанию она умножает и число приспешников, и число попаданий умения, что даёт неверный
+Bypass CD?	Обойти перезарядку?
+CD and	перезарядка и
+CWDT Threshold	Порог CWDT
+CX error	Ошибка CX
+Cadiro (Supreme Decadence)	Кадиро (Высшее упадничество)
+Calc Mode	Режим расчёта
+Calcs	Расчёты
+Calculation Mode	Режим расчёта
+Can	Может
+Can Store	Может хранить
+Can support	Может поддерживать
+Cannot	Не может
+Cannot be Stunned	Невозможно оглушить
+Cannot chain	Не цепляется
+Cannot fork	Не разветвляется
+Cannot pierce	Не пронзает
+Cannot read file.	Не удаётся прочитать файл.
+Cannot split	Не разделяется
+Caspiro (Supreme Ostentation)	Каспиро (Высшая показность)
+Cast Rate	Скорость сотворения
+Cast While Channeling	Сотворение при поддержании
+Cast While Channeling had no base cooldown	У «Сотворения при поддержании» не было базовой перезарядки
+Cast on Death override	Переопределение «Сотворения чар при смерти»
+Cast on Frostbolt?	Сотворение на «Морозный шар»?
+Cast on Melee Kill requires recent kills	«Сотворение при убийстве в ближнем бою» требует недавних убийств
+Cast time	Время сотворения
+Causes Damage with Arc Hits to be rolled twice, and the maximum roll used.	Заставляет урон попаданий «Цепи молний» бросаться дважды с использованием максимального броска.
+Caustic Ground DPS	УВС едкой земли
+Caustic Ground DPS exceeds in game limit	УВС едкой земли превышает игровой предел
+Chance To Ignore PDR Mode	Режим шанса игнорировать снижение физ. урона
+Chance on Crit	Шанс при крите
+Chance on Non-crit	Шанс без крита
+Chance to Brittle	Шанс хрупкости
+Chance to Explode	Шанс взрыва
+Chance to Hit	Шанс попадания
+Chance to Scorch	Шанс опаления
+Chance to not consume charges	Шанс не расходовать заряды
+Change Settings Path	Изменить путь настроек
+Changed Stance in the last 1s?	Сменили стойку за последнюю 1 с?
+Changed Stance recently?	Недавно сменили стойку?
+Changes the colour scheme used for the node power display on the passive tree.	Меняет цветовую схему отображения силы узлов на дереве пассивных умений.
+Changes which protocol is used when downloading updates and importing builds.	Меняет протокол, используемый при загрузке обновлений и импорте билдов.
+Changing class to	Смена класса на
+Channel Time	Время поддержания
+Channeling for # seconds	Поддержание в течение # секунд
+Chaos DPS	УВС хаосом
+Chaos Max Hit	Макс. удар хаосом
+Chaos Recoup	Возврат хаосом
+Chaos Taken as	Хаос принимается как
+Char	Перс.
+Character Import	Импорт персонажа
+Character import status	Статус импорта персонажа
+Character list successfully retrieved.	Список персонажей успешно получен.
+Charge gain modifier	Модификатор получения зарядов
+Charges and combat buffs such as Onslaught will also apply. This will show your character sheet stats in combat.	также применяются заряды и боевые баффы, например Боевой раж. Показывает характеристики персонажа в бою.
+Charges generated	Создано зарядов
+Charges on use	Зарядов при использовании
+Charges used	Использовано зарядов
+Check	Проверить
+Check for Update	Проверить обновления
+Check that the item's title and base name are in the correct format.	Проверьте, что название и базовый тип предмета указаны в правильном формате.
+Check your internet connectivity,	Проверьте подключение к интернету
+Check your internet connectivity.	Проверьте подключение к интернету.
+ChillDPS	УВС охлаждения
+Chilled.	Охлаждение.
+Chilled?	Охлаждены?
+Choose a percentage between 100% and 250% or revert to the system default.	Выберите значение от 100% до 250% или вернитесь к системному.
+Choose character to import data from	Выберите персонажа для импорта данных
+Class Change	Смена класса
+Clears all the party tab imported data	Очищает все импортированные данные вкладки группы
+Click	Клик
+Click this button to generate new fallback node weights, replacing your old ones.	Нажмите эту кнопку, чтобы создать новые веса запасных узлов вместо старых.
+Click to focus node on tree	Клик — показать узел на дереве
+Click to modify this stats weight multiplier.	Нажмите, чтобы изменить множитель веса этого параметра.
+Cluster	Кластер
+Cluster Jewel Node Count	Число узлов кластерного самоцвета
+Cluster Jewel Skill	Умение кластерного самоцвета
+Cluster node index	Индекс узла кластера
+Cluster notable has no sort order	У значимого узла кластера нет порядка сортировки
+Cluster notable not found	Значимый узел кластера не найден
+Code	Код
+Code is valid	Код действителен
+Cold Max Hit	Макс. удар холодом
+Cold Pen	Пробитие холода
+Cold Recoup	Возврат холодом
+Cold Taken as	Холод принимается как
+Cold?	Холод?
+Combat Buffs	Баффы в бою
+Combined DPS	Общий УВС
+Combined Node Weight	Общий вес узла
+Combined Total Damage	Общий суммарный урон
+Combined chance	Общий шанс
+Combined total	Общий итог
+Common	Обычный
+Compare Build	Сравнить билд
+Compare Power Report	Отчёт о силе сравнения
+Compare power (config)	Сила сравнения (конфиг)
+Compare power (gem)	Сила сравнения (камень)
+Compare power (support gem)	Сила сравнения (камень поддержки)
+Compare with	Сравнить с
+Compared build	Сравниваемый билд
+Comparison Build	Билд для сравнения
+Condition	Условие
+Config	Конфиг
+Configuration	Конфигурация
+Configure the radius of an enemy hitbox to calculate some area overlapping (shotgunning) effects.	Настройте радиус хитбокса врага для расчёта некоторых эффектов пересечения областей (дробовик).
+Configured Brittle	Настроенная хрупкость
+Configured Chill	Настроенное охлаждение
+Configured Sap	Настроенное ошеломление
+Configured Scorch	Настроенное опаление
+Configured Shock	Настроенный шок
+Confirm Delete	Подтвердить удаление
+Confirm Folder Delete	Подтвердить удаление папки
+Conflux Buff	Баф «Слияния»
+Connect Path	Соединить путь
+Connection Protocol	Протокол соединения
+Conqueror	Завоеватель
+Consecrated Ground grants 5%	Освящённая земля даёт 5%
+Consumed 12 Steel Shards Recently?	Потратили 12 стальных осколков недавно?
+Consumed a corpse Recently?	Поглотили труп недавно?
+Consumed a corpse in the past 2s?	Поглотили труп за последние 2 с?
+Contains searches from the official trading site to help find	Содержит поиски с официального сайта торговли для помощи в поиске
+Contribution from Crits	Вклад критов
+Contribution from Main Hand	Вклад основной руки
+Contribution from Non-crits	Вклад не-критов
+Contribution from Off Hand	Вклад левой руки
+Control + click to open in web-browser	Ctrl + клик — открыть в браузере
+Controls how	Определяет, как
+Controls how Defending with Double Armour is calculated	Определяет, как рассчитывается защита с двойной бронёй
+Controls how modifiers which choose a random element will function.	Определяет, как работают модификаторы, выбирающие случайную стихию.
+Controls how resource on hit/kill is calculated	Определяет, как рассчитывается получение ресурса за удар/убийство
+Controls how the base damage for applying Ailments is calculated	Определяет, как рассчитывается базовый урон для наложения состояний
+Controls how the chance on hit to ignore enemy physical damage reduction is calculated	Определяет, как рассчитывается шанс при попадании игнорировать снижение физического урона врага
+Controls how the hit/ailment effect of Ruthless Support is calculated	Определяет, как рассчитывается эффект удара/недуга поддержки «Беспощадный режим»
+Controls which types of damage the EHP calculation uses	Определяет, какие типы урона учитываются в расчёте EHP
+Conversion	Конвертация
+Conversions	Конвертации
+Convert all to Version	Конвертировать всё в версию
+Convert all trees to	Конвертировать все древа в
+Convert to	Конвертировать в
+Convert to Version	Конвертировать в версию
+Convert will replace all trees that are not Version	Конвертация заменит все древа, не относящиеся к версии
+Convert will replace your current tree.	Конвертация заменит текущее древо.
+Converted Damage	Конвертированный урон
+Converting a build to a different game version may have side effects.	Конвертация билда в другую версию игры может иметь побочные эффекты.
+Converting passive tree data json	Конвертация данных пассивного древа (json)
+Copies the item purchase whisper to the clipboard	Копирует шёпот для покупки предмета в буфер обмена
+Copy + Convert	Копировать + конвертировать
+Copy + Convert will backup your current tree.	Копирование + конвертация создаст резервную копию текущего древа.
+Copy Config from Compare Build	Копировать конфигурацию из билда для сравнения
+Copy Current	Копировать текущие
+Copy Tree	Копировать древо
+Copy and use	Копировать и использовать
+Copy tree	Копировать древо
+Corpse must be the same type as the monster you're fighting.	Труп должен быть того же типа, что и монстр, с которым вы сражаетесь.
+Corrosion has no stack limit	У Коррозии нет предела стаков
+Corrupted Maximum	Максимум осквернения
+Corrupting Blood DPS	УВС Дурной крови
+Corrupting Blood DPS exceeds in game limit	УВС Дурной крови превышает игровой предел
+Could not decode static trade data	Не удалось декодировать статические данные торговли
+Couldn't copy '	Не удалось скопировать '
+Couldn't copy build	Не удалось скопировать билд
+Couldn't create '	Не удалось создать '
+Couldn't delete '	Не удалось удалить '
+Couldn't download version manifest.	Не удалось загрузить манифест версий.
+Couldn't move '	Не удалось переместить '
+Couldn't open '	Не удалось открыть '
+Couldn't rename '	Не удалось переименовать '
+Couldn't save the build file	Не удалось сохранить файл билда
+Count Skill Reservation towards eHP?	Учитывать резервирование умений в EHP?
+Count skill damage once	Считать урон умения один раз
+Covered in Ash applies the following to the enemy	Покрытие пеплом накладывает на врага следующее
+Covered in Frost applies the following to the enemy	Покрытие льдом накладывает на врага следующее
+Craft Item	Создать предмет
+Crafted mod	Свойство ремесла
+Create Custom Item from Text	Создать свой предмет из текста
+Crit	Крит
+Crit Chance	Шанс крита
+Crit Chance is Lucky	Шанс крита везучий
+Crit Dmg Derivation	Расчёт критического урона
+Crit Multiplier	Множитель крита
+Crit Reduction	Снижение крита
+Crit confirmation roll	Бросок подтверждения крита
+Critical Strike Bifurcates	Критический удар раздваивается
+Crits	Криты
+Crits Only	Только крит
+Cruel Lab	Лаборатория (Жестокая)
+Cruelty is a buff provided by Cruelty Support which grants	Злость — бафф от поддержки Злость, дающий
+Crushed enemies have 15% reduced Physical Damage Reduction.	Сокрушённые враги получают на 15% меньше снижения физического урона.
+Culling DPS	УВС добивания
+CullingDPS	УВС добивания
+Currency rates unavailable. Falling back to Stat Value sort.	Курсы валют недоступны. Используется сортировка по значению характеристик.
+Current Loadout	Текущий набор
+Current Path	Текущий путь
+Current Scorch	Текущий Ожог
+Current attributes	Текущие атрибуты
+Current level	Текущий уровень
+Current useable	Сейчас доступно
+Currently Links Skills do not export	Связанные умения сейчас не экспортируются
+Currently sorting by	Сейчас сортировка по
+Curse Duration Expired on enemy	Длительность проклятия истекла на враге
+Curse Expiration	Истечение проклятия
+Curse Limit	Лимит проклятий
+Curse Replacement	Замена проклятия
+Curse overlaps	Перекрытие проклятий
+Curses and enemy properties (such as resistances and status conditions) will also apply. This estimates your true DPS.	также применяются проклятия и свойства врага (сопротивления, состояния). Оценивает ваш реальный УВС.
+Custom	Свой
+Custom Modifiers	Свои свойства
+Custom PvP Damage multiplier percent	Свой множитель урона в PvP (в процентах)
+Custom source	Свой источник
+DPS Multiplier	Множитель УВС
+DPS Range	Диапазон УВС
+DPS power	Сила УВС
+DPS reported assuming Self-Cast	УВС указан для самостоятельного применения
+Damage % (if not maximum)	Урон % (если не максимум)
+Damage Avoidance	Избегание урона
+Damage Fixup	Поправка урона
+Damage Mod.	Мод. урона
+Damage Reduction from Defending with Double Armour is proportional to chance	снижение урона от защиты с двойной бронёй пропорционально шансу
+Damage from Crits	Урон от критов
+Damage from Non-crits	Урон от не-критов
+Damage from enemy Hit Recently?	Урон от недавнего удара врага?
+Damage inc. Impale	Урон с учётом Прокола
+Damage mitigated	Смягчённый урон
+Damage taken	Получаемый урон
+Damage)	Урон)
+Damage?	Урон?
+Damaging Hits	Наносящие урон удары
+Debilitated	Ослабленный
+Debilitated enemies deal 10% less damage.	Ослабленные враги наносят на 10% меньше урона.
+Decay DPS	УВС распада
+DecayDPS	УВС распада
+Decimal separator	Десятичный разделитель
+Default Item Set	Набор предметов по умолчанию
+Default character level	Уровень персонажа по умолчанию
+Default item affix quality	Качество аффиксов предметов по умолчанию
+Default scroll direction is	Направление прокрутки по умолчанию
+Defences from Shield	защита от щита
+Degen	Дегенерация
+Degens	Дегенерации
+Delete Config Set	Удалить набор конфигурации
+Delete Item	Удалить предмет
+Delete Item Set	Удалить набор предметов
+Delete Socket Group	Удалить группу гнёзд
+Delete Tree	Удалить древо
+Delete all equipped items when importing.	Удалять всю экипированную экипировку при импорте.
+Delete all existing skills when importing.	Удалять все существующие умения при импорте.
+Delete equipment	Удалить экипировку
+Delete jewels	Удалить самоцветы
+Delete skills	Удалить умения
+Delirious Effect	Эффект Делириума
+Delirium scales enemy 'less Damage Taken' as well as enemy 'increased Damage dealt'	Делириум увеличивает «меньше получаемого урона» врагов и «увеличение наносимого урона» врагов
+Description	Описание
+Desired	Желаемое
+Desired Nodes	Желаемые узлы
+Destination for Import/clear	Назначение для импорта/очистки
+Determines whether modifiers that depend on the highest damage type apply.	Определяет, применяются ли свойства, зависящие от наибольшего типа урона.
+Devotion modifiers	Свойства Преданности
+Dex. Required	Лов. необходимо
+Dexterity Required	Требуется ловкость
+Difference	Разница
+Diluting Touch Stacks	Стаки Разжижающего касания
+Disable Emperor's Vigilance Bypass	Отключить обход Бдительности Императора
+Disable Party Effects	Отключить эффекты группы
+Disable Slashing Horror's Enrage	Отключить Ярость Секущего ужаса
+Disable changing the values in controls such as dropdowns or numeric inputs when using the scroll wheel.	Отключить изменение значений в элементах управления (выпадающие списки, числовые поля) колесом прокрутки.
+Disable control scroll interaction	Отключить прокрутку в элементах управления
+Disabling this gem will give you	Отключение этого камня даст вам следующее
+Disabling this group will give you	Отключение этой группы даст вам следующее
+Disallowed stringify type	Недопустимый тип stringify
+Display all item affix slots as a stacked list instead of hiding them in dropdowns.	Показывать все слоты аффиксов предмета списком, а не прятать их в выпадающих меню.
+Distance to start	Расстояние до старта
+Do not edit any boxes unless you know what you are doing, use copy/paste or import instead	Не меняйте поля, если не уверены в своих действиях, используйте копирование/вставку или импорт
+Do you always have	У вас всегда есть
+Do you have Adrenaline?	Есть ли у вас Адреналин?
+Do you have Alchemist's Genius?	Есть ли у вас Гениальность алхимика?
+Do you have Arcane Surge?	Есть ли у вас Колдовской выброс?
+Do you have Avatar Of Fire?	Есть ли у вас Воплощение огня?
+Do you have Chaotic Might?	Есть ли у вас Мощь Хаоса?
+Do you have Convergence?	Есть ли у вас Концентрация?
+Do you have Divinity?	Есть ли у вас Божественность?
+Do you have Everlasting Sacrifice?	Есть ли у вас Вечное жертвоприношение?
+Do you have Fanaticism?	Есть ли у вас Фанатичность?
+Do you have Iron Reflexes?	Есть ли у вас Стальные нервы?
+Do you have Lifetap?	Есть ли у вас Жизнеотвод?
+Do you have Manastorm's Buff?	Есть ли у вас бафф Бури маны?
+Do you have Onslaught?	Есть ли у вас Боевой раж?
+Do you have Phasing?	Есть ли у вас Фазовость?
+Do you have Soul Gain Prevention?	Есть ли у вас запрет на получение душ?
+Do you have Unholy Might?	Есть ли у вас Нечестивое могущество?
+Do you have Vaal Arc's Lucky Buff?	Есть ли у вас везучий бафф Дуги Вааль?
+Do you have a Totem summoned?	Призван ли у вас тотем?
+Do you use Blitz Charges?	Используете ли вы Заряды разгона?
+Do you use Challenger Charges?	Используете ли вы Заряды вызова?
+Do you use Endurance Charges?	Используете ли вы Заряды выносливости?
+Do you use Frenzy Charges?	Используете ли вы Заряды ярости?
+Do you use Ghost Shrouds?	Используете ли вы Призрачные покровы?
+Do you use Power Charges?	Используете ли вы Заряды энергии?
+Do you use Siphoning Charges?	Используете ли вы Заряды поглощения?
+Do you want to save them	Сохранить их
+Do your Minions use Endur. Charges?	Используют ли ваши приспешники Заряды выносл.?
+Do your Minions use Frenzy Charges?	Используют ли ваши приспешники Заряды ярости?
+Do your Minions use Power Charges?	Используют ли ваши приспешники Заряды энергии?
+Do your minions have Chaotic Might?	Есть ли у ваших приспешников Мощь Хаоса?
+Do your minions have Onslaught?	Есть ли у ваших приспешников Боевой раж?
+Do your minions have Unholy Might?	Есть ли у ваших приспешников Нечестивое могущество?
+DoT DPS	УВС от DoT
+DoT DPS exceeds in game limit	УВС от DoT превышает игровой предел
+DoT taken	Получаемый DoT
+Dodge Chance	Шанс уклонения
+Does the enemy have	Есть ли у врага
+Dominus (Inner Conviction)	Владыка (Внутренняя убеждённость)
+Don't disable items	Не отключать предметы
+Doom Blast Trigger Source	Источник триггера Рокового взрыва
+Doom Blast triggering Hex	Проклятие, запускающее Роковой взрыв
+Doom on Hex	Рок от проклятия
+Doryani (Corrupted Soul)	Дориани (Осквернённая душа)
+Dot	DoT
+Dot Damage Taken modifier	Модификатор получаемого урона от DoT
+DotEHP	DoT EHP
+Dots and Build Degens	DoT и дегенерации билда
+Double click to add this jewel to your build.	Дважды щёлкните, чтобы добавить этот самоцвет в билд.
+Double-click an item from one of the lists,	Дважды щёлкните предмет в одном из списков
+Drops from unique	Выпадает из уникального
+Duration of Curses	длительность проклятий
+EHP calc unlucky	EHP при невезении
+ES % per second	% ЭЩ в секунду
+ES Bypass %	% обхода ЭЩ
+ES Cost	Стоимость ЭЩ
+ES Cost per second	Стоимость ЭЩ в секунду
+ES Recovery	Восстановление ЭЩ
+ES Regen	Регенерация ЭЩ
+ES on Block	ЭЩ при блоке
+ES on Spell Block	ЭЩ при блоке чар
+ES per second	ЭЩ в секунду
+ES to Life Conversion	Преобразование ЭЩ в здоровье
+Each page fetches up to 10 items.	Каждая страница загружает до 10 предметов.
+Each stack of Corrosion applies -5000 to total Armour and -1000 to total	Каждый стак Коррозии даёт -5000 к общей броне и -1000 к общему
+Edit Item Text	Править текст предмета
+Effect	Эффект
+Effect of	Эффект
+Effect of Blind (if not maximum)	Эффект Ослепления (если не максимум)
+Effect of Elusive (if not average)	Эффект Неуловимости (если не среднее)
+Effect of non-Damaging Ailments	эффект не наносящих урон недугов
+Effective	Эффективный
+Effective "Health" Pool	Эффективный пул «здоровья»
+Effective Accuracy vs Enemy	Эффективная меткость против врага
+Effective DPS	Эффективный УВС
+Effective DPS modifier	Модификатор эффективного УВС
+Effective DoT Multiplier	Эффективный множитель DoT
+Effective Evasion	Эффективное уклонение
+Effective Impact	Эффективное воздействие
+Effective Recharge rate	Эффективная скорость перезарядки
+Effective Trigger Rate	Эффективная частота триггера
+Effective resistance	Эффективное сопротивление
+Effective source rate	Эффективная частота источника
+Efficiency More/less	Эффективность: больше/меньше
+Ele DPS	УВС стихий
+Elemental Aegis charge	Заряд Стихийной эгиды
+Elemental Max Hit	Макс. стихийный удар
+Enable	Включить
+Enable Anger Aura	Включить ауру Жгучей злобы
+Enable Hatred Aura	Включить ауру Холодной ненависти
+Enable Holy Relic's Boon Aura	Включить ауру Дара Священной реликвии
+Enable Summoned Ursa's Rallying Cry	Включить Клич сплочения призванной Урсы
+Enable Wrath Aura	Включить ауру Грозного гнева
+Enable buffs	Включить баффы
+Enable curses	Включить проклятия
+Enable this option to exclude nodes that you do not have allocated on your active passive skill tree.	Включите, чтобы исключить узлы, которые не взяты на вашем активном пассивном древе.
+Enables additional damage given to Lingering Blades	Включает дополнительный урон Затяжных клинков
+Enabling this gem will give you	Включение этого камня даст вам следующее
+Enabling this group will give you	Включение этой группы даст вам следующее
+Encountered unknown error, check console for details.	Неизвестная ошибка, подробности в консоли.
+Enemies	Враги
+Enemies Deal 30% Increased Damage	Враги наносят на 30% больше урона
+Enemies Killed Recently	Недавно убитые враги
+Enemies are Pacified after 60% of Pacify's duration has expired	Враги усмиряются после истечения 60% длительности Усмирения
+Enemies on Profane Ground receive the following modifiers	Враги на Нечестивой земле получают следующие свойства
+Enemies take 80% Less Damage	Враги получают на 80% меньше урона
+Enemies' modifiers to apply,	Свойства врагов,
+Enemy Base	Базовые значения врага
+Enemy Base Armour	Базовая броня врага
+Enemy Block	Блок врага
+Enemy Block Chance	Шанс блока врага
+Enemy Conditions	Состояния врага
+Enemy Conversion modifiers	Свойства конвертации врага
+Enemy Corpse	Труп врага
+Enemy Damage	Урон врага
+Enemy Damage Type	Тип урона врага
+Enemy Degens	Дегенерации врага
+Enemy Evasion modifiers	Свойства уклонения врага
+Enemy Hit Damage	Урон от удара врага
+Enemy Hit Damage After Resistance	Урон от удара врага после сопротивления
+Enemy Level	Уровень врага
+Enemy Life Equivalent	Эквивалент здоровья врага
+Enemy Max Resistance is always 75%	Максимальное сопротивление врага всегда 75%
+Enemy Maximum resistance is increased by the resistance configurations	Максимальное сопротивление врага повышается конфигурацией сопротивлений
+Enemy Modifiers	Свойства врага
+Enemy Pen	Пробитие врага
+Enemy Phys. Damage Reduction	Снижение физ. урона врага
+Enemy PvP Multiplier	Множитель PvP врага
+Enemy Skill	Умение врага
+Enemy Skill Physical Damage	Физический урон умения врага
+Enemy Skill Physical Overwhelm	Подавление физ. урона умения врага
+Enemy Skill Roll Range %	Разброс броска умения врага %
+Enemy Stats	Характеристики врага
+Enemy attack / cast time in ms	Время атаки / сотворения врага в мс
+Enemy critical strike chance	Шанс критического удара врага
+Enemy critical strike multiplier	Множитель критического удара врага
+Enemy evasion	Уклонение врага
+Enemy hit you with	Враг ударил вас
+Enemy in Your Presence Duration	Длительность врага в вашем присутствии
+Enemy level	Уровень врага
+Enemy modifiers	Свойства врага
+Enemy radius	Радиус врага
+Enemy size preset	Пресет размера врага
+Enemy was Hit by	Враг был поражён
+Energy Blade One Handed	Клинок энергии (одноручный)
+Energy Blade Two Handed	Клинок энергии (двуручный)
+Energy Shield recovered	Восстановлено энергетического щита
+Energy Shield?	Энергетический щит?
+Ensnared enemies always count as moving, and have less movement speed while trying to break the snare.	Опутанные враги всегда считаются движущимися и имеют сниженную скорость движения при попытке вырваться.
+Enter a build code/URL below	Введите код/URL билда ниже
+Enter a valid trade URL	Введите корректную торговую ссылку (URL)
+Enter folder name	Введите название папки
+Enter name for this config set	Введите название этого набора конфигурации
+Enter name for this item set	Введите название этого набора предметов
+Enter name for this loadout	Введите название этого набора
+Enter name for this passive tree	Введите название этого пассивного древа
+Enter name for this skill set	Введите название этого набора умений
+Enter new build name	Введите новое название билда
+Enter passive tree link	Введите ссылку на пассивное древо
+Enter the new name for this	Введите новое название для
+Entrance for subGraph not linked to parent socket???	Вход подграфа не связан с родительским гнездом???
+Equipped items	Экипированные предметы
+Equipping	Экипировка
+Eroding Touch Stacks	Стаки Разрушающего касания
+Error creating link	Ошибка создания ссылки
+Error fetching league list, default league will be used	Ошибка загрузки списка лиг, будет использована лига по умолчанию
+Error importing character data, try again (	Ошибка импорта данных персонажа, попробуйте снова (
+Error loading main script	Ошибка загрузки главного скрипта
+Error occurred loading Glorious Vanity data	Ошибка загрузки данных Блистательного тщеславия
+Error occurred loading Timeless Jewel data	Ошибка загрузки данных Вневременных самоцветов
+Error processing character list, try again later	Ошибка обработки списка персонажей, попробуйте позже
+Error retrieving character list, try again (	Ошибка получения списка персонажей, попробуйте снова (
+Error while fetching league list	Ошибка при загрузке списка лиг
+Error while fetching similar builds	Ошибка при загрузке похожих билдов
+Evade Chance	Шанс уклонения
+Evasion Multiplier	Множитель уклонения
+Evasion rating	Уклонение
+Exclusive to	Эксклюзивно для
+Expanded mode	Расширенный режим
+Expected format is 0x000000.	Формат: 0x000000.
+Experience multiplier	Множитель опыта
+Explicit	Явное
+Explode	Взрыв
+Explosions /s	Взрывов/с
+Export Tree	Экспорт древа
+Failed to Get PoE League List response	Не удалось получить список лиг PoE
+Failed to Get Trade Items	Не удалось получить торговые предметы
+Failed to Get Trade response	Не удалось получить ответ торговли
+Failed to decode build data	Не удалось декодировать данные билда
+Failed to get PoEURL link. Try again later.	Не удалось получить ссылку PoEURL. Попробуйте позже.
+Failed to get code from server	Не удалось получить код с сервера
+Failed to get token from server	Не удалось получить токен с сервера
+Failed to import build for comparison.	Не удалось импортировать билд для сравнения.
+Failed to load	Не удалось загрузить
+Failed to parse trade leagues JSON	Не удалось разобрать JSON торговых лиг
+Failed to process CX response	Не удалось обработать ответ CX
+Failed to recreate auth token	Не удалось пересоздать токен авторизации
+Failed to retrieve character data, try again.	Не удалось получить данные персонажа, попробуйте снова.
+Fallback Nodes	Резервные узлы
+Fallback Weight Mode	Режим резервных весов
+Fallback node weights are only used when no matching entry exists in the desired nodes list, allowing you to override or disable specific automatic weights.	Резервные веса узлов используются, только если в списке желаемых узлов нет подходящей записи, что позволяет переопределять или отключать отдельные автоматические веса.
+Fallback node weights typically contain automatically generated stat weights based on your current build.	Резервные веса узлов обычно содержат автоматически созданные веса характеристик на основе вашего текущего билда.
+False	Ложь
+Faster Recoup	Быстрое возмещение
+Fertile	Плодородный
+Fetch Pages	Загрузить страницы
+File	Файл
+Fill in the exact damage numbers if more precision is needed	Укажите точные значения урона, если нужна большая точность
+Filter Nodes	Фильтр узлов
+Final (all hits use final)	Итог (все удары используют итог)
+Final Type	Итоговый тип
+Final only	Только итог
+Find a Timeless Jewel	Найти Вневременной самоцвет
+Find best	Найти лучшее
+Fire Max Hit	Макс. удар огнём
+Fire Pen	Пробитие огня
+Fire Recoup	Возмещение огня
+Fire Taken as	Огонь получается как
+Fire?	Огонь?
+First stage has a %.2fx channel time multiplier	Первая стадия имеет множитель времени каналирования %.2fx
+Flask 1	флакон 1
+Flask 2	флакон 2
+Flask effect modifier	Модификатор эффекта флакона
+Flask uptime	Время работы флакона
+For Effective DPS	Для эффективного УВС
+For example, if the passive tree has changed, then some passives may be deallocated.	Например, если пассивное древо изменилось, некоторые пассивные умения могут быть сняты.
+For nodes with multiple stats this slider controls the weight of the first stat listed.	Для узлов с несколькими характеристиками этот ползунок задаёт вес первой указанной характеристики.
+For nodes with multiple stats this slider controls the weight of the second stat listed.	Для узлов с несколькими характеристиками этот ползунок задаёт вес второй указанной характеристики.
+Foulborn	Оскверненный
+FreezeDPS	УВС заморозки
+Frost Shield Life	Здоровье щита мороза
+Frozen?	Заморожен?
+Full Culling DPS	Полный УВС добивания
+Full DPS	Полный УВС
+Full Decay DPS	Полный УВС распада
+Full Impale DPS	Полный УВС прокола
+FullDPS	Полный УВС
+GV needs to be split manually	ГВ нужно разделить вручную
+Gain frequency	Частота получения
+Gained a Frenzy Charge Recently?	Получали Заряд ярости недавно?
+Gained a Power Charge Recently?	Получали Заряд энергии недавно?
+Game Version	Версия игры
+Gem Index	Индекс камня
+Gem Options	Параметры камня
+Gem Quality	Качество камня
+Gem name	Название камня
+Gem only exists in Standard League	Камень существует только в Стандартной лиге
+Generate	Создать
+Generate a code to share this build with other Path of Building users	Создайте код, чтобы поделиться этим билдом с другими пользователями Path of Building
+Generic Brand	Обычное клеймо
+Generic Flask Charges/s	Зарядов любых флаконов/с
+Generic Flask Effect	Общий эффект флакона
+Global Base	Глобальная база
+Glorious Madness Stacks	Заряды Славного безумия
+Glorious Madness Stacks grants	Заряды Славного безумия дают
+Glorious Vanity Lookup Table Loaded! Read	Таблица поиска Славного тщеславия загружена! Прочтите
+Go to Import/Export Build tab and select a character first.	Перейдите на вкладку «Импорт/экспорт билда» и сначала выберите персонажа.
+Greater Harbinger of Time	Великий Предвестник времени
+Greater Harbinger of Time Slipstream buff grants	Эффект «Попутный поток» Великого Предвестника времени даёт
+Green & Blue	Зелёный и синий
+Ground?	На земле?
+Grouped item line has no variant	В сгруппированной строке предмета нет варианта
+Guaranteed Brittles	Гарантированная Хрупкость
+Guaranteed Chills	Гарантированное Охлаждение
+Guaranteed Saps	Гарантированное Истощение
+Guaranteed Scorches	Гарантированный Ожог
+Guaranteed Shocks	Гарантированный Шок
+Guardian/Pinnacle Boss	Защитник/Финальный босс
+Harbinger of Time	Предвестник времени
+Harbinger of Time Slipstream buff grants	Эффект «Попутный поток» Предвестника времени даёт
+Has	Имеет
+Has Alt Variant	Есть доп. вариант
+Has Alt Variant Five	Есть альтернативный вариант пять
+Has Alt Variant Four	Есть альтернативный вариант четыре
+Has Alt Variant Three	Есть альтернативный вариант три
+Has Alt Variant Two	Есть доп. вариант 2
+Has Ravenous consumed a corpse?	Пожрал ли Хищник труп?
+Has Variants	Есть варианты
+Has a Minion Died Recently?	Погибал ли приспешник недавно?
+Have	Есть
+Have you	Вы
+Have you Attacked Recently?	Вы недавно атаковали?
+Have you Blocked Recently?	Вы недавно блокировали?
+Have you Blocked a Spell Recently?	Вы недавно блокировали чары?
+Have you Blocked an Attack Recently?	Вы недавно блокировали атаку?
+Have you Cast a Spell Recently?	Вы недавно применяли чары?
+Have you Cast a Spell in the last second?	Вы применяли чары за последнюю секунду?
+Have you Crit Recently?	Вы недавно наносили критический удар?
+Have you Cursed an enemy Recently?	Вы недавно прокляли врага?
+Have you Detonated a Mine Recently	Вы недавно взрывали мину?
+Have you Hit Recently with Your Weapon?	Вы недавно попадали оружием?
+Have you Hit Recently?	Вы недавно попадали?
+Have you Hit with a Spell Recently?	Вы недавно попадали чарами?
+Have you Killed Recently?	Вы недавно убивали?
+Have you Killed in the last 3 Seconds?	Вы убивали за последние 3 секунды?
+Have you Linked recently?	Вы недавно связывали?
+Have you Stunned an enemy Recently?	Вы недавно оглушали врага?
+Have you Summoned a Totem Recently?	Вы недавно призывали тотем?
+Have you Suppressed Recently?	Вы недавно подавляли?
+Have you Triggered a Trap Recently?	Вы недавно активировали ловушку?
+Have you been Crit Recently?	По вам недавно наносили критический удар?
+Have you been Hit Recently?	По вам недавно попадали?
+Have you been Hit by an Attack Recently?	По вам недавно попадала атака?
+Have you been Stunned Recently?	Вас недавно оглушали?
+Have you been hit by	Вас поразил(а)
+Have you cast Dash Recently?	Вы недавно применяли Рывок?
+Have you dealt a Non-Crit Recently?	Вы недавно наносили не критический удар?
+Have you stopped taking DoT recently?	Вы недавно перестали получать урон со временем?
+Have you taken Spell Damage Recently?	Вы недавно получали урон от чар?
+Have you taken a Savage Hit Recently?	Вы недавно получали жестокий удар?
+Have you thrown a Trap or Mine Recently?	Вы недавно бросали ловушку или мину?
+Have you used a	Вы использовали
+Have you used a Brand Skill recently?	Вы недавно использовали умение клейма?
+Have you used a Minion Skill Recently?	Вы недавно использовали умение приспешников?
+Have you used a Movement Skill Recently?	Вы недавно использовали умение передвижения?
+Have you used a Skill Recently?	Вы недавно использовали умение?
+Have you used a Travel Skill Recently?	Вы недавно использовали умение перемещения?
+Have you used a Vaal Skill Recently?	Вы недавно использовали умение Ваал?
+Have you used a Warcry Recently?	Вы недавно использовали боевой клич?
+Have your Herald Skills Crit Recently?	Ваши умения глашатаев недавно наносили критический удар?
+Have your Minions Killed Recently?	Ваши приспешники недавно убивали?
+Have your Minions been created Recently?	Ваши приспешники недавно создавались?
+Have your Skills Crit Recently?	Ваши умения недавно наносили критический удар?
+Have your Totems Hit Recently?	Ваши тотемы недавно попадали?
+Have your Totems Hit with a Spell Recently?	Ваши тотемы недавно попадали чарами?
+Have your Totems Killed Recently?	Ваши тотемы недавно убивали?
+Having any energy shield when the hit occurs grants 50% chance to avoid stun.	Если у вас есть энергетический щит в момент попадания, 50% шанс избежать оглушения.
+Heartbound Loop base damage	Базовый урон Петли связанных сердец
+Heartstopper Mode	Режим Остановки сердца
+Helm	Шлем
+Help (web)	Справка (веб)
+Herald of Ash's base	База Глашатая пепла
+Hexblast Replacement	Замена Гексвзрыва
+Hide Color Codes	Скрыть цветовые коды
+Hide Ineligible Configurations	Скрыть неподходящие конфигурации
+Hide Power Report	Скрыть отчёт о силе
+Highest Stat Value - Sort from highest to lowest Stat Value change of equipping item	Наибольшее значение стата — от большего к меньшему изменению стата при надевании предмета
+Highest Stat Value / Price - Sorts from highest to lowest by estimated Stat Value per currency	Наибольшее значение стата / цена — от большего к меньшему по оценке значения стата на единицу валюты
+Highest Weight - Displays the order retrieved from trade	Наибольший вес — порядок, полученный от торговли
+Highest damage type Override	Переопределение типа наибольшего урона
+Hindered	Скован
+Historic	Историческое
+Hit	Попадание
+Hit Chance	Шанс попадания
+Hit DPS	УВС попадания
+Hit damage	Урон попадания
+Hits against	Попадания по
+Hold Ctrl to hide this tooltip.	Удерживайте Ctrl, чтобы скрыть эту подсказку.
+Hold Shift or Ctrl to hide this tooltip.	Удерживайте Shift или Ctrl, чтобы скрыть эту подсказку.
+Hold Shift to display a tooltip for the granted skill	Удерживайте Shift, чтобы показать подсказку для даруемого умения
+How many spells cast in the last 8 seconds?	Сколько чар применено за последние 8 секунд?
+Huge	Огромный
+If a modifier chooses between just two elements, the full value can only be given as those two elements.	Если модификатор выбирает всего из двух стихий, полное значение может достаться только этим двум.
+If a specific damage type is selected, that will be the only type used.	Если выбран конкретный тип урона, будет использоваться только он.
+If there's 2 slots an item can go in,	Если предмет подходит для двух слотов,
+If this location is managed by OneDrive, navigate to that folder and manually try	Если это место управляется OneDrive, перейдите в эту папку и попробуйте вручную
+If updating while inside a build, please re-load the build after saving.	Если обновление идёт внутри билда, загрузите билд заново после сохранения.
+If you are using a proxy, specify it in Options.	Если вы используете прокси, укажите его в настройках.
+If you have a guaranteed source of	Если у вас есть гарантированный источник
+If you have a guaranteed source of Blind, the strongest one will apply.	Если у вас есть гарантированный источник Ослепления, применится сильнейший.
+If you have a guaranteed source of Elusive, the strongest one will apply.	Если у вас есть гарантированный источник Неуловимости, применится сильнейший.
+Ignite DPS	УВС Поджога
+Ignite DPS exceeds in game limit	УВС Поджога превышает игровой предел
+Ignite Effect	Эффект Поджога
+Ignited?	Подожжён?
+Ignites	Поджоги
+Igniting	Поджигающий
+Ignore Jewel Limits	Игнорировать лимиты самоцветов
+Ignore Skill Hit Damage?	Игнорировать урон попадания умения?
+Ignore items and skills in weapon swap.	Игнорировать предметы и умения в запасном оружии.
+Ignore the limits on jewels	Игнорировать лимиты на самоцветы
+Ignore weapon swap	Игнорировать запасное оружие
+Impale DPS	УВС Прокола
+Impale Damage	Урон Прокола
+Impaled an enemy recently?	Недавно пронзили врага?
+Implicits	Неявные
+Import Comparison Build	Импорт билда для сравнения
+Import Error	Ошибка импорта
+Import Item	Импорт предмета
+Import Tree	Импорт древа
+Import as comparison	Импорт для сравнения
+Import from	Импорт из
+Import from Folder	Импорт из папки
+Import to a new build	Импорт в новый билд
+Import to this build	Импорт в этот билд
+Imported Build	Импортированный билд
+Imported build	Импортированный билд
+Imported comparison	Импортированное для сравнения
+Imported from	Импортировано из
+Importing the passive tree will overwrite your current tree.	Импорт пассивного древа перезапишет ваше текущее древо.
+Importing to the current build will erase ALL existing data for this build.	Импорт в текущий билд ссотрёт ВСЕ существующие данные этого билда.
+In	В
+In Combat	В бою
+In Person (Online)	Лично (онлайн)
+In addition to allowing 'against Blinded Enemies' modifiers to apply,	Помимо включения модификаторов «против ослеплённых врагов»,
+In addition to allowing any 'against	Помимо включения любых модификаторов «против
+In addition to allowing any 'while Elusive' modifiers to apply,	Помимо включения любых модификаторов «пока вы неуловимы»,
+In addition to allowing any 'while on Consecrated Ground' modifiers to apply,	Помимо включения любых модификаторов «пока вы на освящённой земле»,
+In addition to allowing any 'while you have Arcane Surge' modifiers to apply,	Помимо включения любых модификаторов «пока у вас есть Колдовской выброс»,
+In addition to allowing any 'while you have Onslaught' modifiers to apply,	Помимо включения любых модификаторов «пока у вас есть Боевой раж»,
+In addition to allowing any 'while your minions have Onslaught' modifiers to apply,	Помимо включения любых модификаторов «пока у ваших приспешников есть Боевой раж»,
+In download callback	В обработчике загрузки
+In person (online in league)	Лично (онлайн в лиге)
+In person (online)	Лично (онлайн)
+In prompt func	В обработчике запроса
+In subscript callback	В обработчике подскрипта
+In update thread	В потоке обновления
+Inactive Gems	Неактивные камни
+Inc. Crit Chance	Увел. шанса крита
+Inc. Effect	Увел. эффекта
+Inc. from Tree	Увел. от древа
+Include config option differences from compared build	Включать отличия параметров конфигурации от сравниваемого билда
+Include in	Включить в
+Include items from compared build	Включить предметы из сравниваемого билда
+Include passive tree nodes from compared build	Включить узлы пассивного древа из сравниваемого билда
+Include skill gem groups unique to compared build	Включить группы камней умений, уникальные для сравниваемого билда
+Include support gems from compared build's active skill	Включить камни поддержки из активного умения сравниваемого билда
+Incoming	Входящий
+Increased Energy Shield Regeneration Rate	Увеличение скорости регенерации энергетического щита
+Increased Life Regeneration Rate	Увеличение скорости регенерации здоровья
+Increased Rage Regeneration Rate	Увеличение скорости регенерации свирепости
+Incubating	Вынашивание
+Infecting	Заражение
+Initial effect	Начальный эффект
+Inputs	Ввод
+Insane	Безумный
+Instant Buyout & In Person	Мгновенный выкуп и лично
+Instant Leech	Мгновенное похищение
+Instant Leech per second	Мгновенное похищение в секунду
+Instant buyout	Мгновенный выкуп
+Instant buyout and in person	Мгновенный выкуп и лично
+Int. Required	Треб. инт.
+Intelligence Required	Требуется интеллект
+Intermediate	Промежуточный
+Intrinsic	Внутренний
+Invalid	Недопустимо
+Invalid JSON format (character missing)	Неверный формат JSON (нет персонажа)
+Invalid JSON format (decode error)	Неверный формат JSON (ошибка декодирования)
+Invalid JSON format (equipment or passives missing)	Неверный формат JSON (нет снаряжения или пассивных умений)
+Invalid URL	Неверный URL
+Invalid build code	Неверный код билда
+Invalid input	Неверный ввод
+Invalid local manifest	Неверный локальный манифест
+Invalid mode attribute in 'Mode' element	Неверный атрибут mode в элементе 'Mode'
+Invalid remote manifest	Неверный удалённый манифест
+Invalid tree link (bad class ID '	Неверная ссылка на древо (неверный ID класса '
+Invalid tree link (unknown version number '	Неверная ссылка на древо (неизвестный номер версии '
+Invalid tree link (unrecognised format)	Неверная ссылка на древо (нераспознанный формат)
+Invalid tree link (unrecognised format).	Неверная ссылка на древо (нераспознанный формат).
+Invalid tree version found in link.	В ссылке найдена неверная версия древа.
+Invert slider scroll direction	Инвертировать направление прокрутки ползунка
+Is Avian's Flight active?	Активен ли Птичий полёт?
+Is Avian's Might active?	Активна ли Птичья мощь?
+Is Banner Planted?	Установлено ли знамя?
+Is Bastion of Hope active?	Активен ли Бастион надежды?
+Is Cat's Agility active?	Активна ли Кошачья ловкость?
+Is Cat's Stealth active?	Активна ли Кошачья скрытность?
+Is Champion's Intimidate active?	Активно ли Запугивание Чемпиона?
+Is Embrace Madness active?	Активно ли Принятие безумия?
+Is Fresh Meat active?	Активно ли Свежее мясо?
+Is Infusion active?	Активен ли Настой?
+Is Magmatic Strikes active?	Активны ли Магматические удары?
+Is Pendulum of Destruction active?	Активен ли Маятник разрушения?
+Is Physical Aegis depleted?	Истощена ли Физическая эгида?
+Is Slipstream active?	Активен ли Попутный поток?
+Is the enemy	Враг
+Is the enemy Bleeding?	Враг истекает кровью?
+Is the enemy Blinded?	Враг ослеплён?
+Is the enemy Crushed?	Враг раздавлен?
+Is the enemy Cursed?	Враг проклят?
+Is the enemy Debilitated?	Враг изнурён?
+Is the enemy Exposed to	Враг подвержен
+Is the enemy Hindered?	Враг скован?
+Is the enemy Intimidated?	Враг запуган?
+Is the enemy Maimed?	Враг изувечен?
+Is the enemy Moving?	Враг движется?
+Is the enemy Pacified?	Враг усмирён?
+Is the enemy Poisoned?	Враг отравлен?
+Is the enemy Stunned?	Враг оглушён?
+Is the enemy Taunted?	Враг спровоцирован?
+Is the enemy Unnerved?	Враг обескуражен?
+Is the enemy a Boss?	Враг — босс?
+Is the enemy at Close Range?	Враг на близкой дистанции?
+Is the enemy covered in Ash?	Враг покрыт пеплом?
+Is the enemy covered in Frost?	Враг покрыт инеем?
+Is the enemy in RF or Scorching Ray	Враг в РФ или Палящем луче?
+Is the enemy in a	Враг в
+Is the enemy in the Frost Shield area?	Враг в области Щита мороза?
+Is the enemy in your Link beams?	Враг в ваших лучах связи?
+Is the enemy marked with Signal Prey?	Враг отмечен Сигналом добычи?
+Is the enemy near you Linked target?	Враг рядом с вашей связанной целью?
+Is the enemy near you?	Враг рядом с вами?
+Is the enemy on	Враг на
+Is the enemy on Consecrated Ground?	Враг на освящённой земле?
+Is the enemy on Full	Враг на полном
+Is the enemy on Fungal Ground?	Враг на грибной земле?
+Is the enemy on Low	Враг на низком
+Is the enemy on Profane Ground?	Враг на осквернённой земле?
+Item base is not supported by the current version.	Основа предмета не поддерживается текущей версией.
+Item mod	Модификатор предмета
+Items and skills successfully imported.	Предметы и умения успешно импортированы.
+JSON Parse Error	Ошибка разбора JSON
+JSON is valid	JSON корректен
+Jewel Type	Тип самоцвета
+Jewel sockets	Гнёзда самоцветов
+Kaom (Strength of Blood)	Каом (Сила крови)
+Keystone node not found	Ключевое умение не найдено
+Keyword	Ключевое слово
+Killed a Rare or Unique enemy Recently?	Недавно убивали редкого или уникального врага?
+Killed a poisoned enemy in the last 2 Seconds?	Убивали отравленного врага за последние 2 секунды?
+Killed a taunted enemy recently?	Недавно убивали спровоцированного врага?
+Killed enemy affected by your DoT Recently?	Недавно убивали врага, пораженного вашим уроном со временем?
+Label	Метка
+Last 25% of attached duration?	Последние 25% длительности?
+Last 50% of attached duration?	Последние 50% длительности?
+Latest	Последняя
+Leech effects are not removed at Full	Эффекты похищения не снимаются при полном
+Leech rate cap	Предел скорости похищения
+Leeching	Похищение
+Legacy Gem	Устаревший камень
+Life Cost per second	Затраты здоровья в секунду
+Life Flask Charges/s	Зарядов флакона здоровья/с
+Life Multiplier	Множитель здоровья
+Life Recovery	Восстановление здоровья
+Life before Chaos Inoculation	Здоровье до Иммунитета к хаосу
+Life instantly	Здоровье мгновенно
+Life recovered	Восстановлено здоровья
+Life?	Здоровье?
+Light Recoup	Возврат молнии
+Light.	Молния.
+Light. Damage	Урон молнии
+Lightning Max Hit	Макс. попадание молнии
+Lightning Pen	Пробитие молнии
+Lightning Taken as	Молния получается как
+Lightning?	Молния?
+Linked To Minion?	Связано с приспешником?
+Listed	В списке
+Loadouts	Наборы снаряжения
+Logging in will increase this limit	Вход увеличит этот лимит
+Logout from Path of Exile API	Выйти из API Path of Exile
+Loss Prevented	Предотвращённая потеря
+Lost a Non-Vaal Guard Skill buff recently?	Потеряли бафф не-ваальского охранного умения недавно?
+Lost an Endurance Charge in the past 8s?	Теряли Заряд выносливости за последние 8с?
+Lowest Price - Sorts from lowest to highest price of retrieved items	Наименьшая цена — от меньшей к большей цене найденных предметов
+Maddening Presence	Сводящее с ума присутствие
+Main Hand weapon is not usable with this skill	Оружие основной руки нельзя использовать с этим умением
+Main Skill	Основное умение
+Main hand modifiers	Модификаторы основной руки
+Make sure	Убедитесь
+Make sure the save folder exists and is writable.	Убедитесь, что папка сохранения существует и доступна для записи.
+Malformed CX API response	Некорректный ответ CX API
+Mana % Cost	% затрат маны
+Mana % per second	% маны в секунду
+Mana Cost per second	Затраты маны в секунду
+Mana Flask	Флакон маны
+Mana Flask Charges/s	Зарядов флакона маны/с
+Mana Gain on Kill	Мана за убийство
+Mana Recovery	Восстановление маны
+Mana Regen	регенерация маны
+Mana instantly	Мана мгновенно
+Mana on Block	Мана при блоке
+Mana per second	Мана в секунду
+Mana recovered	Восстановлено маны
+Mana?	Мана?
+Manage Config Sets	Управление наборами конфигов
+Manage Item Sets	Управление наборами предметов
+Manage Passive Trees	Управление древами умений
+Manage Skill Sets	Управление наборами умений
+Marked	Помеченный
+Match Character Level	Соответствие уровню персонажа
+Match Score	Оценка совпадения
+Max Effect	Макс. эффект
+Max Number of Seals	Макс. число Печатей
+Max Resistance Conversion	Макс. преобразование сопротивлений
+Max Seismic Exert AoE	Макс. область Сейсмического усиления
+Max Skill Effect	Макс. эффект умения
+Maxarius (Transcendence)	Максарий (Трансцендентность)
+Maximum Sustainable Trauma Stacks	Макс. устойчивых стаков Травмы
+Maximum effect	Максимальный эффект
+Maximum hit damage breakdown	Разбор макс. урона удара
+Maximum hit is calculated in reverse -	Макс. удар считается в обратном порядке -
+Maximum is limited by the number of Projectiles.	Максимум ограничен числом снарядов.
+Maximum is limited by the number of Projectiles., default of 1, if Arrow nova then default of maximum projectiles	Максимум ограничен числом снарядов; по умолчанию 1, для Стрелового нова — максимум снарядов
+Maximum is limited by the number of Spikes of Perforate.	Максимум ограничен числом шипов «Пронзающих шипов».
+Maximum leech rate against one target	Макс. скорость похищения по одной цели
+Maximum of	Максимум из
+Merciless Lab	Безжалостная лаборатория
+Metric	Метрика
+Mine Throwing Time	Время броска Копей
+Minimum	Минимум
+Minimum Node Weight	Мин. вес узла
+Minion Attacks always hit	Атаки приспешника всегда попадают
+Minion Bleed DPS exceeds in game limit	Урон от Кровотечения приспешника превышает игровой предел
+Minion DoT DPS exceeds in game limit	Урон от DoT приспешника превышает игровой предел
+Minion Ignite DPS exceeds in game limit	Урон от Поджога приспешника превышает игровой предел
+Minion Poison dps exceeds in game limit	Урон от Яда приспешника превышает игровой предел
+Minion is Leeching	Приспешник похищает
+Minion is always on Full	Приспешник всегда на полном запасе
+Minions Accuracy Rating	меткость приспешников
+Minute	Минута
+Mirage Archers using	Лучники-миражи используют
+Mirage Burning Ground DPS	Урон Горящей земли от Миража
+Mirage Burning Ground DPS exceeds in game limit	Урон Горящей земли от Миража превышает игровой предел
+Mirage Caustic Ground DPS	Урон Едкой земли от Миража
+Mirage Caustic Ground DPS exceeds in game limit	Урон Едкой земли от Миража превышает игровой предел
+Mirage Warriors using	Воины-миражи используют
+Missing	Отсутствует
+Missing Index lookup for nodeID:	Отсутствует поиск индекса для узла:
+Missing Unreserved	Не удержано
+Missing slot	Отсутствует слот
+Mod	Мод
+Mod Browser	Обозреватель модов
+Modifier	Модификатор
+Modifier sorting	Сортировка модификаторов
+Modifiers will grant one third of their value to	Модификаторы дают одну треть своего значения для
+Molten Shell reflects damage to the enemy,	Расплавленный панцирь отражает урон врагу
+Monster Tag	Тег монстра
+More Energy Shield Regeneration Rate	Больше скорости регенерации энергетического щита
+More Life Regeneration Rate	Больше скорости регенерации здоровья
+Moving	В движении
+Mult	Множ.
+Multi	Множ.
+Multi-part area skills	Умения с несколькими областями
+Multiplier	Множитель
+Mutated	Мутировавший
+Name (optional)	Название (необязательно)
+Names	Названия
+Nasima (Second Sight)	Насима (Второе зрение)
+Need to Update	Нужно обновление
+Net Avg.	Чистое сред.
+Net Max.	Чистый макс.
+New Item	Новый предмет
+New Loadout	Новый лоадаут
+New Tree	Новое древо
+Next AoE breakpoint	Следующий порог области
+Next Proj. Speed breakpoint	Следующий порог скорости снарядов
+No Anoint	Без помазания
+No Loadouts	Нет лоадаутов
+No Matching Results	Нет подходящих результатов
+No Matching Results Found	Подходящие результаты не найдены
+No Mirage Archer active skill found	Активное умение Лучника-миража не найдено
+No Saviour active skill found	Активное умение Спасителя не найдено
+No Session Mode	Без режима сессии
+No Tawhoa's Chosen active skill found	Активное умение Избранника Таоа не найдено
+No active skill for Sacred Wisps found	Активное умение Священных огоньков не найдено
+No auras, buffs, or other support skills or effects will apply. This is equivalent to standing in town.	ауры, баффы, вспомогательные умения и эффекты не применяются. Это равносильно стоянию в городе.
+No auth token	Нет токена авторизации
+No available variants	Нет доступных вариантов
+No builds found.	Билды не найдены.
+No changes.	Изменений нет.
+No character selected.	Персонаж не выбран.
+No comparison build loaded.	Билд для сравнения не загружен.
+No compatible items found for this slot.	Для этого слота нет подходящих предметов.
+No configuration options to display.	Нет параметров конфигурации для отображения.
+No differences found.	Различий не найдено.
+No entrance to subgraph	Нет входа в подграф
+No error	Нет ошибки
+No items found that match those filters.	Предметы, подходящие под фильтры, не найдены.
+No league	Нет лиги
+No longer obtainable	Больше недоступно
+No matching modifiers found	Нет подходящих модификаторов
+No notables found that match those filters.	Значимые умения, подходящие под фильтры, не найдены.
+No summoned Totems in the past 2 seconds?	Нет призванных тотемов за последние 2 секунды?
+No update available	Обновлений нет
+No update available.	Обновлений нет.
+No usable weapon equipped	Нет подходящего оружия
+Node	Узел
+Node Distance	Расстояние до узла
+Node List	Список узлов
+Node Name	Название узла
+Node Power colours	Цвета силы узлов
+Non-Crit Dmg Derivation	Вывод множителя без крита
+Non-Curse Aura Effect	эффект аур, кроме проклятий
+Non-bypassed Energy Shield	Необойдённый энергетический щит
+Normal Lab	Обычная лаборатория
+Normal Maximum	Обычный максимум
+Normal gems default to their highest valid corrupted gem level.	Обычные камни по умолчанию получают наивысший допустимый уровень осквернённого камня.
+Not authenticated	Не авторизован
+Not enough Snipe stages to trigger this skill	Недостаточно стадий Прицельного выстрела для активации этого умения
+Not yet available	Пока недоступно
+Note that some or all of the passives may have been de-allocated due to changes in the tree.	Учтите: часть пассивных умений могла быть снята из-за изменений в дереве.
+Notes	Заметки
+Nothing	Ничего
+Noxious	Ядовитый
+Num	Число
+Number of recently applied ailments	Число недавно наложенных недугов
+Number of seconds the enemy has been in your presence.	Число секунд, которое враг находится рядом с вами.
+Number of times you've Blocked in the past 10s	Сколько раз вы блокировали за последние 10 с
+OAuth state mismatch	Несовпадение состояния OAuth
+OAuth state mismatch during authentication	Несовпадение состояния OAuth при авторизации
+OH Accuracy	Меткость ОР
+OH Att. per second	Атак в секунду ОР
+OH Average Hit	Средний удар ОР
+OH Crit Chance	Шанс крита ОР
+OH DMG Mod.	Мод. урона ОР
+OH Hit Damage	Урон удара ОР
+OH Impale Chance	Шанс Прокола ОР
+OH Source Fire	Источник огня ОР
+OH Total More	Всего больше ОР
+Obtainable	Можно получить
+Off Hand weapon is not usable with this skill	Оружие второй руки нельзя использовать с этим умением
+Off hand modifiers	Модификаторы второй руки
+Offhand	Вторая рука
+Offhand2	Вторая рука 2
+Ok	Ок
+Omni	Омни
+On Kill Monster Explosion	Взрыв монстра при убийстве
+On average, the radius is %.2fm	В среднем радиус составляет %.2f м
+One Hand	Одна рука
+One Handed Melee	Одноручное ближнее
+One or more files couldn't be downloaded.	Не удалось загрузить один или несколько файлов.
+Only non-instant spells you cast count	Считаются только неинстантные чары, которые вы сотворяете
+Only show Active gems	Показывать только активные камни
+Only show Support gems	Показывать только поддерживающие камни
+Only the number of different spells you cast count	Считается только число разных чар, которые вы сотворяете
+Open URL	Открыть URL
+Opens the search page to show the item	Открывает страницу поиска с этим предметом
+Opt-in to weekly beta test builds	Участвовать в еженедельных бета-сборках
+Orbit	Орбита
+Other Avoidance	Прочее уклонение
+Other Defences	Прочая защита
+Other Effects	Прочие эффекты
+Other Trades	Другие обмены
+Other trades	Другие обмены
+Overkill damage	Урон добиванием
+Overlap Chance	Шанс перекрытия
+Overlay comparison	Наложение сравнения
+Override	Переопределение
+Override to the percent chance for the secondary projectiles to hit, default of 60% or 80% with helm enchant. (20% per secondary projectile)	Переопределение шанса попадания вторичных снарядов, по умолчанию 60% или 80% с зачарованием шлема. (20% на вторичный снаряд)
+Overrides	Переопределения
+Overrides the default save location for builds.	Переопределяет папку сохранения билдов по умолчанию.
+Paralysing Touch Stacks	Стаки Парализующего касания
+Parent	Родитель
+Party -	Группа -
+Party Member	Участник группы
+Party Member Chaos Resistance	Сопротивление хаосу участника группы
+Party Member Fire Resistance	Сопротивление огню участника группы
+Party Member Stats	Характеристики участника группы
+Passive	Пассивное
+Passive Skills in Radius also grant	Пассивные умения в радиусе также дают
+Passive node to be refunded	Пассивный узел к возврату
+Passive nodes to be refunded	Пассивные узлы к возврату
+Passive tree	Древо умений
+Passive tree and jewels successfully imported.	Древо умений и самоцветы успешно импортированы.
+Passive tree link	Ссылка на древо умений
+Passives in radius are Conquered by the Eternal Empire	Пассивные умения в радиусе покорены Вечной империей
+Passives in radius are Conquered by the Karui	Пассивные умения в радиусе покорены каруи
+Passives in radius are Conquered by the Maraketh	Пассивные умения в радиусе покорены маракетами
+Passives in radius are Conquered by the Vaal	Пассивные умения в радиусе покорены ваал
+Paste a build code or URL to import as comparison	Вставьте код билда или URL для импорта в качестве сравнения
+Paste the URL in a web browser to search.	Вставьте URL в браузер для поиска.
+Pen	Проник.
+Penetration	Проникновение
+Per Point	За очко
+Percent	Процент
+Percentage	Процент
+Phys DPS	Физ. УВС
+Phys Max Hit	Макс. физ. удар
+Phys. Damage Reduction	Снижение физ. урона
+Phys. Dmg. Reduct	Сниж. физ. урона
+Pierce Count	Число пронзаний
+Pinnacle	Вершина
+Placeholder	Заполнитель
+Placement speed	Скорость установки
+Player modifiers	Модификаторы игрока
+Please re-authenticate	Пройдите повторную аутентификацию
+PoB Archives	Архивы PoB
+PoEURL Shortener	Сокращатель PoEURL
+Points used	Использовано очков
+Poison DPS	УВС Яда
+Poison DPS exceeds in game limit	УВС Яда превышает игровой предел
+Portion of total damage	Доля общего урона
+Power Build time	Время расчёта Силы
+Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.	Сила определяет мощь ваших боевых кличей и зависит от общей силы врагов поблизости.
+Prefixes	Префиксы
+Press Ctrl+C to copy this node's text.	Нажмите Ctrl+C, чтобы скопировать текст этого узла.
+Press Ctrl+D	Нажмите Ctrl+D
+Press Ctrl+D to disable the display of stat differences.	Нажмите Ctrl+D, чтобы отключить отображение разницы характеристик.
+Press Ctrl+D to enable the display of stat differences.	Нажмите Ctrl+D, чтобы включить отображение разницы характеристик.
+Previous AoE breakpoint	Предыдущий порог области
+Previous Proj. Speed breakpoint	Предыдущий порог скорости снарядов
+Price Item	Оценить предмет
+Pride Aura Effect	Эффект ауры Гордости
+Primary Node Weight	Основной вес узла
+Primary duration	Основная длительность
+Projectile Count	Число снарядов
+Projectile Evade Chance	Шанс уклонения от снарядов
+Projectile Spell	Снарядные чары
+Protect allocated nodes from changing	Защитить выделенные узлы от изменения
+Proxy node not found	Узел-прокси не найден
+Proxy server	Прокси-сервер
+PvP Average Damage	Средний урон в PvP
+PvP Average Dmg	Сред. урон в PvP
+PvP Average Hit	Средний удар в PvP
+PvP Hit DPS	УВС ударов в PvP
+PvP Hit Taken	Удар в PvP получен
+PvP Multiplier	Множитель PvP
+PvP Tvalue override (ms)	Переопределение Tvalue PvP (мс)
+Query json	Запрос json
+Race Events	События гонки
+Rage Regen	Регенерация свирепости
+Rakiata (Tempered by War)	Ракиата (Закалённая войной)
+Rampage grants the following, up to 1000 stacks	Буйство даёт следующее, до 1000 стаков
+Random element mode	Режим случайной стихии
+Rare Templates	Шаблоны редких
+Rares loaded	Редких загружено
+Rate	Скорость
+Rate per instance	Скорость на экземпляр
+Raw	Сырое
+Re-import Current	Повторный импорт текущего
+Re-import character from the game server	Повторно импортировать персонажа с игрового сервера
+Re-import the currently selected character.	Повторно импортировать выбранного персонажа.
+Reallocating this node will give you	Повторное выделение этого узла даст вам
+Reaper Consumed recently?	Недавно поглощён Жнецом?
+Reason	Причина
+Rebuild All	Пересобрать всё
+Recently?	Недавно?
+Recharge rate	Скорость перезарядки
+Recharge started Recently?	Перезарядка началась недавно?
+Recharge started past 2 seconds?	Перезарядка началась за последние 2 секунды?
+Recoup Avg.	Сред. возврат
+Recoup Max.	Макс. возврат
+Recoverable ES	Восстанавливаемый ЭЩ
+Recovery modifiers	Модификаторы восстановления
+Recreating auth token	Пересоздание токена авторизации
+Red & Blue	Красный и синий
+Red & Green	Красный и зелёный
+Reduction from Armour	Снижение от брони
+Reflect taken	Отражённый урон
+Refreshes passive tree, jewels, items, and skills.	Обновляет древо умений, самоцветы, предметы и умения.
+Regen	Регенерация
+Regeneration Recovers	Регенерация восстанавливает
+Regeneration to players and allies.	Регенерация игрокам и союзникам.
+Remove this gem.	Удалить этот камень.
+Removes the effects of the supports, without removing the data	Убирает эффекты поддержек, не удаляя данные
+Removing	Удаление
+Removing this item from	Удаление этого предмета из
+Rename Tree	Переименовать древо
+Reparse all the inputs in case they have been disabled or they have changed since loading the build or importing	Перечитать все вводимые данные на случай, если они были отключены или изменились после загрузки билда или импорта
+Repeat	Повтор
+Repeat Count	Число повторов
+Repeat Mode	Режим повтора
+Replica.	Реплика.
+Req	Треб.
+Required	Требуется
+Required Level	Требуемый уровень
+Requires Class	Требуется класс
+Requires Level	Требуется уровень
+Requires an active Jewel Socket	Требуется активное гнездо самоцвета
+Reservation DPS	УВС удержания
+Reset Tree	Сбросить древо
+Resist	Сопротивление
+Resistance Conversion	Преобразование сопротивлений
+Resistance.	Сопротивление.
+Resists	Сопротивления
+Resource gain calculation mode	Режим расчёта получения ресурсов
+Response code	Код ответа
+Resulting ailment effect	Итоговый эффект недуга
+Right click this socket to go to the items page and choose the jewel for this socket.	Щёлкните правой кнопкой по этому гнезду, чтобы перейти на страницу предметов и выбрать самоцвет для него.
+Right click to select a different effect	Щёлкните правой кнопкой, чтобы выбрать другой эффект
+Ring 1	Кольцо 1
+Ring 2	Кольцо 2
+Ring 3	Кольцо 3
+Roll	Бросок
+Roll Ranges	Диапазоны бросков
+Ruthless Support Mode	Режим поддержки «Беспощадный»
+Sacred Wisps cast chance	Шанс сотворения Священных огоньков
+Sacred Wisps using	Священные огоньки используют
+Sacrificed (if not maximum)	Принесено в жертву (если не максимум)
+Sanguimancer Demon not on Low Life	Демон Кровеманта не на малом здоровье
+Sap	Ошеломление
+Sap.	Ошеломление.
+Sapped.	Ошеломлён.
+Sapped?	Ошеломлён?
+Scholar's Platinum Kris of Joy	Платиновый кинжал радости учёного
+Scorch	Опаление
+Scorched.	Опалён.
+Scorched?	Опалён?
+Scorching Ray Totem stage count	Число стадий Тотема палящего луча
+Seal Gain Frequency	Частота получения Печатей
+Search for	Искать
+Search for Node	Искать узел
+Second	Секунда
+Secondary Node Weight	Вторичный вес узла
+Secondary duration	Вторичная длительность
+Seconds of chill on enemy?	Секунд охлаждения на враге?
+Seconds of freeze on enemy?	Секунд заморозки на враге?
+Section	Секция
+See All	Показать все
+Seed	Сид
+Seeds that do not meet the minimum weight threshold for a desired node are excluded from the search results.	Сиды, не достигающие минимального порога веса для нужного узла, исключаются из результатов поиска.
+Select a metric above to generate the power report.	Выберите метрику выше, чтобы создать отчёт о силе.
+Select a metric to calculate power report	Выберите метрику для расчёта отчёта о силе
+Selected Alt Variant	Выбранный альт. вариант
+Selected Alt Variant Five	Выбранный альт. вариант пять
+Selected Alt Variant Four	Выбранный альт. вариант четыре
+Selected Alt Variant Three	Выбранный альт. вариант три
+Selected Alt Variant Two	Выбранный альт. вариант два
+Selected Variant	Выбранный вариант
+Selected Variant Group	Выбранная группа вариантов
+Selected Variants	Выбранные варианты
+Selected Version	Выбранная версия
+Selecting this	Выбор этого
+Selecting this gem will give you	Выбор этого камня даст вам
+Self	Себя
+Session Mode	Режим сессии
+Set Name	Название набора
+Set the default level of your builds. If this is higher than 1, manual level mode will be enabled by default in new builds.	Задайте уровень ваших билдов по умолчанию. Если он больше 1, в новых билдах по умолчанию включится ручной режим уровня.
+Set the default quality that can be overwritten by build-related quality settings in the skill panel.	Задайте качество по умолчанию, которое могут переопределить настройки качества билда на панели умений.
+Sets the EHP calc to pretend its unlucky and reduce the effects of random events such as	Расчёт EHP исходит из невезения и снижает эффект случайных событий, таких как
+Sets the maximum	Задаёт максимум
+Sets the number of enemies affected by Siphoning Trap.	Задаёт число врагов, затронутых Ловушкой переливания.
+Setting to 20 quality will give you	Установка качества на 20 даст вам
+Shapers Presence	Присутствие Создателя
+Share	Поделиться
+Shared	Общий
+Shared Aegis charge	Общий заряд Покровительства
+Shared Guard charge	Общий заряд Обороны
+Shared items	Общие предметы
+Shattered	Раздробленный
+Shattershard uses duration as pseudo cooldown	Колкие осколки используют длительность как условную перезарядку
+Shield Swap	Смена щита
+Shock Stacks	Накопления шока
+Shock.	Шок.
+ShockDPS	Урон в секунду от шока
+Shocked.	Шок.
+Shocked?	Под шоком?
+Show	Показать
+Show Advanced Info	Показать расширенную информацию
+Show All / Hide Ineligible	Показать все / скрыть неподходящие
+Show All Configurations	Показать все конфигурации
+Show Allocated	Показать изученные
+Show Animations	Показать анимации
+Show Power Report	Показать отчёт о силе
+Show Unallocated	Показать неизученные
+Show Unallocated & Clusters	Показать неизученные и кластеры
+Show all item affixes sliders	Показать все ползунки аффиксов предмета
+Show build name in window title	Показывать название билда в заголовке окна
+Show build warnings	Показывать предупреждения билда
+Show only differences	Показать только отличия
+Show only rows that differ between both builds. Disable to include unchanged rows.	Показать только строки, различающиеся в обоих билдах. Отключите, чтобы включить неизменные строки.
+Show search circles at viewport edge	Показывать круги поиска у края области просмотра
+Show stats for the minion instead of the player.	Показать статы приспешника вместо игрока.
+Show thousands separators	Показывать разделители тысяч
+Show tooltips only for affected slots	Показывать подсказки только для затронутых ячеек
+Shows comparisons in tooltips only for the slot you are currently placing the item in, instead of all slots.	Показывает сравнение в подсказках только для ячейки, в которую вы помещаете предмет, а не для всех ячеек.
+Shrink with PoEURL	Сократить через PoEURL
+Shutdown	Завершение
+Similar Builds	Похожие билды
+Simulation duration	Длительность симуляции
+Skill Damage	Урон умения
+Skill Damage over Time	Урон умения со временем
+Skill Name	Название умения
+Skill Part	Часть умения
+Skill Recently?	Использовано умение недавно?
+Skill Stages	Стадии умения
+Skill disabled	Умение отключено
+Skill gem	Камень умения
+Skill gems	Камни умений
+Skill is targeting the Branded enemy	Умение нацелено на врага под Клеймом
+Skill type	Тип умения
+Skill types	Типы умений
+SkillDPS	Урон умения в секунду
+Skills of this type are disabled	Умения этого типа отключены
+Skin of the Lords, Simple Robe	Кожа Повелителей, Матерчатая безрукавка
+Skin of the Loyal, Simple Robe	Кожа верных, Матерчатая безрукавка
+Slider	Ползунок
+Slot	Ячейка
+Slot Name	Название ячейки
+Small Explosions	Малые взрывы
+Smaller explosions have between 30% reduced and 30% increased base radius at random	Малые взрывы имеют случайный базовый радиус от 30% меньше до 30% больше
+Socket #	Гнездо №
+Socket Group	Группа гнёзд
+Socket Groups	Группы гнёзд
+Socket not found (ran out of sockets nani?)	Гнездо не найдено (закончились гнёзда?)
+Sort by	Сортировать по
+Sort by Class	Сортировать по классу
+Sort by Energy Shield	Сортировка: Энергетический щит
+Sort by Last Edited	Сортировать по последнему изменению
+Sort by Level	Сортировать по уровню
+Sort by Life	Сортировка: Здоровье
+Sort by Name	Сортировать по названию
+Sorted by	Отсортировано по
+Sorting	Сортировка
+Sorts the weights by the stats selected multiplied by a value	Сортирует веса по выбранным статам, умноженным на значение
+Soul	Душа
+Soul Cost	Стоимость душ
+Soul Eater grants the following, up to a base of 45 stacks	Пожиратель душ даёт следующее, до базовых 45 зарядов
+Source	Источник
+Source Chaos	Хаос источника
+Source Cold	Холод источника
+Source Fire	Огонь источника
+Source Lightning	Молния источника
+Source Name	Название источника
+Source rate for Intuitive Link	Скорость источника для Подсознательной связи
+Source skill has no mana cost	Умение-источник не требует маны
+Sources	Источники
+Spawned a corpse Recently?	Создан труп недавно?
+Spec	Дерево
+Specify maximum number of item pages to retrieve per search from PoE Trade.	Укажите максимальное число страниц предметов, получаемых за один поиск на PoE Trade.
+Spectral Wolf	Призрачный волк
+Spectre	Призрак
+Spell Block Chance	Шанс блока чар
+Spell Dodge Chance	Шанс уклонения от чар
+Spell Suppression Chance	шанс подавления чар
+Spellblade Main Hand	Чародейский клинок: основная рука
+Spellblade Off Hand	Чародейский клинок: вторая рука
+Stack	Стопка
+Stacks	Стопки
+Stacks on Enemy	Стопки на враге
+Stage	Стадия
+Stance Skills	Умения стойки
+Standard Boss	Обычный босс
+Startup time	Время запуска
+Stat	Стат
+Stat Value / Price	Значение стата / цена
+Stat Weight Multipliers	Множители веса статов
+State	Состояние
+Stationary	Неподвижен
+Steel Shards consumed	Потрачено Стальных осколков
+Steel Skills	Стальные умения
+Steel Wards	Стальные барьеры
+Str. Required	Треб. сил.
+Strength Required	Требуемая сила
+Strike Targets	Цели удара
+String	Строка
+Stunned while Casting Recently?	Оглушён при сотворении чар недавно?
+Styled Tooltips with Flavour Text	Стилизованные подсказки с цитатами
+Such a hit would drain the following resources	Такой удар истощил бы следующие ресурсы
+Sum	Сумма
+Summoned Golem in past 10 Seconds?	Призван голем за последние 10 секунд?
+Summoned Golem in past 8 Seconds?	Призван голем за последние 8 секунд?
+Summoned Zombie in past 8 Seconds?	Призван зомби за последние 8 секунд?
+Support gem	Камень поддержки
+Support gems	Камни поддержки
+Switching to this tree will give you	Переход на это дерево даст вам
+Sync	Синхр.
+Tabula Rasa, Simple Robe	Табула раса, Матерчатая безрукавка
+Tags	Теги
+Taken As	Получено как
+Taken As Percent	Получено как процент
+Taken as Chaos	Получено как урон хаосом
+Taken as Cold	Получено как урон холодом
+Taken as Fire	Получено как урон огнём
+Taken as Lightning	Получено как урон молнией
+Taken as Physical	Получено как физический урон
+Taunted an enemy Recently?	Спровоцирован враг недавно?
+Tawhoa's Chosen using	Избранный Тахоа использует
+Tempering	Закалка
+Tertiary duration	Третичная длительность
+The Apostate, Cabalist Regalia	Отступник, Наряд мистика
+The Iron Mass, Gladius	Железная масса, Гладиус
+The Saviour Mirage Warriors	Призрачные воины Спасителя
+The Trader feature supports two modes of operation depending on the authorization availability.	Торговец работает в двух режимах в зависимости от наличия авторизации.
+The URL is also copied to the clipboard.	URL также скопирован в буфер обмена.
+The account has no characters to import.	В аккаунте нет персонажей для импорта.
+The amount of valour consumed for the placed banner	Количество доблести, потраченное на установленное знамя
+The build you are trying to load uses an unrecognised version of the passive skill tree.	Билд, который вы пытаетесь загрузить, использует неизвестную версию дерева пассивных умений.
+The default location is	Папка по умолчанию:
+The default value is	Значение по умолчанию:
+The effect of Elusive decays over time.	Эффект Неуловимости со временем спадает.
+The enemy will automatically be considered to be Cursed if you have at least one curse enabled,	Враг автоматически считается проклятым, если включено хотя бы одно проклятие,
+The exact weapon is unknown but should be similar to Glass Shank	Точное оружие неизвестно, но должно быть похоже на Стеклянный нож
+The folder is not empty.	Папка не пуста.
+The item is invalid.	Предмет недействителен.
+The percentage of the roll range the enemy hits for	Процент диапазона значений, которым бьёт враг
+The stats in the sidebar are always shown in Effective DPS mode, regardless of this setting.	Статистика на боковой панели всегда показывается в режиме эффективного УВС независимо от этой настройки.
+The tree has been converted to	Дерево преобразовано в
+The trigger needs to be triggered for any skill to be triggered.	Для срабатывания любого умения необходимо сработать триггеру.
+This also implies that the enemy is	Это также подразумевает, что враг
+This also implies that you Totems have Hit Recently.	Это также подразумевает, что ваши Тотемы недавно наносили удар.
+This also implies that you are	Это также подразумевает, что вы
+This also implies that you are Poisoned.	Это также подразумевает, что вы отравлены.
+This also implies that you are channelling	Это также подразумевает, что вы направляете
+This also implies that you have Blocked Recently.	Это также подразумевает, что вы недавно блокировали.
+This also implies that you have Hit Recently.	Это также подразумевает, что вы недавно наносили удар.
+This also implies that you have Killed Recently.	Это также подразумевает, что вы недавно убивали.
+This also implies that you have Suppressed Recently.	Это также подразумевает, что вы недавно подавляли.
+This also implies that you have a Totem summoned.	Это также подразумевает, что у вас есть призванный Тотем.
+This also implies that you have been Hit Recently.	Это также подразумевает, что по вам недавно наносили удар.
+This also implies that you have killed and taunted recently.	Это также подразумевает, что вы недавно убивали и провоцировали.
+This also implies that you have used a Skill Recently.	Это также подразумевает, что вы недавно использовали умение.
+This also implies that your Minions have Killed Recently.	Это также подразумевает, что ваши приспешники недавно убивали.
+This also implies that your Skills have Crit Recently.	Это также подразумевает, что ваши умения недавно наносили критический удар.
+This also implies that your Totems have Killed Recently.	Это также подразумевает, что ваши Тотемы недавно убивали.
+This also implies you have 'Consumed a corpse Recently'	Это также подразумевает, что вы недавно поглотили труп
+This build has unsaved changes.	В этом билде есть несохранённые изменения.
+This can be avoided by connecting one of the	Этого можно избежать, подключив один из
+This can be useful if you're never going to path towards those excluded nodes and don't care what happens to them.	Это полезно, если вы никогда не пойдёте к исключённым узлам и вам всё равно, что с ними будет.
+This cannot be undone.	Это нельзя отменить.
+This config option is conditional with missing source and is invalid.	Эта опция конфигурации зависит от отсутствующего источника и недействительна.
+This contains a list of your desired nodes along with their primary, secondary, and minimum weights.	Здесь список нужных вам узлов с их первичным, вторичным и минимальным весом.
+This contains a list of your fallback nodes along with their primary, secondary, and minimum weights.	Здесь список запасных узлов с их первичным, вторичным и минимальным весом.
+This controls the calculation of the stats shown in this tab.	Определяет расчёт статистики на этой вкладке.
+This controls the maximum amount of points that need to be spent to grab a node before its filtered out	Управляет максимальным числом очков, которые нужно потратить на получение узла, прежде чем он будет отфильтрован
+This effect will only be applied while you can inflict	Этот эффект применяется только пока вы можете наложить
+This hides gems with a minimum level requirement above your character level, preventing them from showing up in the dropdown list.	Скрывает камни с минимальным требуемым уровнем выше уровня персонажа, и они не появляются в выпадающем списке.
+This is a hybrid node containing all additions to	Это гибридный узел, содержащий все добавления к
+This is a list of item sets that will be shared	Список наборов предметов, общих
+This is a list of items that will be shared between all of	Список предметов, общих для всех
+This is a special group created for the enemy explosion effect,	Это особая группа, созданная для эффекта взрыва врага,
+This is an older tree version, which may not be fully compatible with the current game version.	Это старая версия дерева, которая может быть не полностью совместима с текущей версией игры.
+This is automatically enabled if you have a flask active,	Включается автоматически, если активен фласк,
+This is for party play, to export support character, it enables the exporting of auras, curses and modifiers to the enemy	Для игры в группе: при экспорте персонажа поддержки включает экспорт аур, проклятий и модификаторов врага
+This is the list of items that have been added to this build.	Список предметов, добавленных в этот билд.
+This list can be updated manually or by selecting the node you want to update via the search dropdown list and then moving the node weight sliders.	Этот список можно обновить вручную или выбрав узел через выпадающий список поиска и сдвинув ползунки веса узла.
+This locks it at the default value	Это фиксирует его на значении по умолчанию
+This menu currently contains supported mod lines from tree nodes and item modifiers only.	Сейчас это меню содержит только поддерживаемые строки модов с узлов древа и модификаторов предметов.
+This menu is not a representation of what PoB can parse, and this is only a limited list of mods. Additionally, some mods might be local to items and might not function in custom modifiers.	Это меню не отражает всё, что PoB умеет разбирать, и содержит лишь ограниченный список модов. Кроме того, некоторые моды локальны для предметов и могут не работать в пользовательских модификаторах.
+This multiplies the damage of a given skill in pvp, for instance any with damage multiplier specific to pvp (from skill or support or item like sire of shards)	Умножает урон умения в PvP, например для умений с множителем урона, специфичным для PvP (от умения, поддержки или предмета вроде Повелителя осколков)
+This node is granted by an item. Removing it will cause no changes	Этот узел даётся предметом. Его удаление ничего не изменит
+This node is granted by an item. Removing it will give you	Этот узел даётся предметом. Его удаление даст вам
+This option enables Manastorm's	Эта опция включает Шторм маны
+This option enables the Everlasting Sacrifice buff that grants +5% to all maximum resists.	Эта опция включает бафф Вечного жертвоприношения, дающий +5% ко всем максимальным сопротивлениям.
+This option is specific to '	Эта опция относится только к '
+This option is specific to Arborix.	Эта опция относится только к Арборикс.
+This option is specific to Augyre.	Эта опция относится только к Златоворот.
+This option is specific to Oni-Goroshi.	Эта опция относится только к Они-Гороси.
+This option is specific to Vulconus.	Эта опция относится только к Вулконус.
+This option sets the Movement Speed from Gamblesprint boots.	Эта опция задаёт скорость передвижения от сапог Дух азарта.
+This option sets whether an enemy is between you and your linked target.	Эта опция задаёт, находится ли враг между вами и связанной целью.
+This option sets whether or not the enemy has hit you with	Эта опция определяет, попал ли по вам враг с
+This option will also allow you to input the effect of	Эта опция также позволяет ввести эффект
+This part of the hit drains the following resources	Эта часть удара истощает следующие ресурсы
+This sets the import button to append to the current party lists instead of replacing them (curses will still replace)	Кнопка импорта будет добавлять к текущим спискам групп вместо их замены (проклятия всё равно заменят)
+This shows the advanced info like what stats each aura/curse etc are adding, as well as enables the ability to edit them without a re-export	Показывает расширенную информацию, например какие статы добавляет каждая аура/проклятие, и позволяет править их без повторного экспорта
+This skill is requires you to be phasing	Для этого умения нужно находиться в фазовом сдвиге
+This skill is supported by more than one trigger	Это умение поддерживается более чем одним триггером
+This skill requires a Shield	Для этого умения нужен щит
+This slider controls the weight of the following stat	Этот ползунок задаёт вес следующей характеристики
+This socket group cannot be deleted as it is created by an equipped item.	Эту группу гнёзд нельзя удалить: она создана экипированным предметом.
+This will affect all 'per Summoned Totem' modifiers, even for non-Totem skills.	Это повлияет на все модификаторы «за призванный Тотем», даже для умений без Тотемов.
+This will enable the Adrenaline buff, which grants	Включает эффект Адреналина, дающий
+This will enable the Alchemist's Genius buff	Включает эффект Гениальности алхимика
+This will enable the Divinity buff, which grants	Включает эффект Божественности, дающий
+This will enable the Fanaticism buff itself. (Grants 75% more cast speed, reduced skill cost, and increased area of effect)	Включает сам эффект Фанатичности. (Даёт 75% больше скорости сотворения чар, сниженную стоимость умений и повышенную область действия)
+This will not delete any items used by the set.	Это не удалит предметы, используемые набором.
+This will override the number of Mines per throw	Переопределяет количество мин за бросок
+This will override the number of Traps per throw	Переопределяет количество ловушек за бросок
+Thousands separator	Разделитель тысяч
+Throwing rate	Скорость броска
+Throwing time	Время броска
+Tiers	Уровни
+Time before death	Время до смерти
+Time spent stationary	Время без движения
+Time to Gain Max Seals	Время набора макс. печатей
+Time to reach cap	Время до достижения предела
+Time to reach max	Время до достижения максимума
+Timeless	Вневременной
+Tip	Подсказка
+To import a build, enter URL or code here	Чтобы импортировать билд, введите здесь URL или код
+To reach this node by a different path, hold Shift, then trace the path and click this node	Чтобы дойти до этого узла другим путём, удерживайте Shift, проведите путь и щёлкните по узлу
+To use a build newer than the current supported game version, you may have to update.	Чтобы использовать билд новее поддерживаемой версии игры, возможно, нужно обновить программу.
+To use a build older than the current supported game version, we recommend loading it	Чтобы использовать билд старее поддерживаемой версии игры, рекомендуем загрузить его
+Toggling this	Переключение этого
+Too many sockets!	Слишком много гнёзд!
+Tooltip	Подсказка
+Total Allied Energy shield	Всего энергощита союзников
+Total Base	Всего базово
+Total DPS inc. Bleed	Общий УВС с кровотечением
+Total DPS inc. DoT	Общий УВС с DoT
+Total DPS inc. Ignite	Общий УВС с поджогом
+Total DPS inc. Impale	Общий УВС с проколом
+Total DPS inc. Poison	Общий УВС с отравлением
+Total Damage per Bleed	Общий урон за кровотечение
+Total Damage per Ignite	Общий урон за поджог
+Total Damage per Poison	Общий урон за отравление
+Total Degen	Всего деградации
+Total DoT DPS	Общий УВС от DoT
+Total Effective Dot Pool	Всего эффективного запаса для DoT
+Total Energy Shield Degen	Общая деградация энергощита
+Total Explode Chance	Общий шанс взрыва
+Total Heartbound Loop damage taken per cast/attack	Всего урона от Сердечной связи за сотворение/атаку
+Total Increased	Всего повышено
+Total Life	Всего здоровья
+Total Life Degen	Всего потеря здоровья
+Total Mana	Всего маны
+Total Mana Degen	Всего потеря маны
+Total Mirage DPS	Общий УВС миража
+Total More	Всего больше
+Total Pool	Общий запас
+Total Price	Общая цена
+Total Scorch	Всего ожога
+Total Sentinel of Radiance Life	Общее здоровье Стража света
+Total Shock	Всего шока
+Total Trauma damage taken per cast/attack	Всего урона от Травмы за сотворение/атаку
+Total Vaal Rejuvenation Totem Life	Общее здоровье Восполняющего тотема ваал
+Total Wisp DPS	Общий УВС огонька
+Total damage from the enemy	Общий урон от врага
+Total damage taken after mitigation	Общий получаемый урон после смягчения
+Total damage taken from the enemy after taken as	Общий получаемый урон от врага после преобразования
+Total from	Всего от
+Total leeched per instance	Всего похищено за раз
+Total life protected	Всего защищено здоровья
+Totem Ally	Союзный тотем
+Totem Armour	Броня тотема
+Totem Dur. Mod	Мод. длит. тотема
+Totem ES	ЭЩ тотема
+Totem Placement Time	Время установки тотема
+Totem level	Уровень тотема
+Totem modifiers	Свойства тотема
+Totems Summoned	Призвано тотемов
+Trade for these items	Обмен на эти предметы
+Trader	Торговец
+Transfiguration of Body	Трансфигурация тела
+Transfiguration of Mind	Трансфигурация разума
+Transfiguration of Soul	Трансфигурация души
+Trap Throwing Time	Время броска ловушки
+Trauma per second before increased Attack Speed	Травма в секунду до повышения скорости атаки
+Tree	Древо
+Tree Converted	Древо преобразовано
+Tree set	Набор древа
+Trending	В тренде
+Trigger rate	Частота срабатывания
+Triggered by a Crit from The Saviour	Срабатывает от крит. удара Спасителя
+Triggered on Death	Срабатывает при смерти
+Triggered skill	Сработавшее умение
+Triggered skill has no base cooldown	У сработавшего умения нет базовой перезарядки
+Turbulent	Бурный
+Tvalue in milliseconds. This overrides the Tvalue of a given skill, for instance any with fixed Tvalues, or modified Tvalues	Tvalue в миллисекундах. Переопределяет Tvalue данного умения, например, с фиксированным или изменённым Tvalue
+Two Handed Melee	Двуручное ближнего боя
+Two%-Toned	Двухцветный
+Two-Toned Boots (Armour/Energy Shield)	Двухцветные ботинки (броня/энергетический щит)
+Two-Toned Boots (Armour/Evasion)	Двухцветные ботинки (броня/уклонение)
+Two-Toned Boots (Evasion/Energy Shield)	Двухцветные ботинки (уклонение/энергетический щит)
+Type	Тип
+UI scaling override	Переопределение масштаба интерфейса
+URL is valid (	URL корректен (
+Uber	Убер
+Uber Lab	Убер-лабиринт
+Uber Pinnacle Boss	Убер-босс пинакла
+Unaffected by	Не подвержен
+Unallocating this node and all nodes depending on it will give you	Если отменить выделение этого узла и всех зависящих от него, вы получите
+Unallocating this node will give you	Если отменить выделение этого узла, вы получите
+Unbuffed	Без баффов
+Uncompressed jewel data is up-to-date, loading	Несжатые данные самоцветов актуальны, загрузка
+Unencumbered	Не обременён
+Unhandled 'replace' ID	Необработанный ID 'replace'
+Unhandled Glorious Vanity headerSize	Необработанный headerSize Славной суеты
+Unicode support detected	Обнаружена поддержка Unicode
+Unique ID	Уникальный ID
+Uniques loaded	Уникальные предметы загружены
+Unknown Item	Неизвестный предмет
+Unknown Passive Tree Version	Неизвестная версия древа пассивных умений
+Unknown error	Неизвестная ошибка
+Unmitigated %	Несмягчённый %
+Unnerved	Встревоженный
+Unnerved enemies take 10% increased Spell Damage.	Встревоженные враги получают 10% повышенного урона от чар.
+Unobtainable	Недоступно
+Unparsable Header	Не удалось разобрать заголовок
+Unrecognised base in imported item	Неопознанная база в импортированном предмете
+Unrecognised gem name '	Неопознанное название камня '
+Unreleased	Не выпущено
+Unreserved life	Незарезервированное здоровье
+Unreserved$	Не зарезервировано$
+Untyped	Без типа
+Unused Items	Неиспользуемые предметы
+Update Available	Доступно обновление
+Update check failed	Не удалось проверить обновления
+Update failed	Обновление не удалось
+Update is ready.	Обновление готово.
+Upgraded	Улучшенный
+Upgraded from	Улучшено из
+Uptime	Время действия
+Usage Tips	Советы
+Use "rebuild all" to apply the effects again	Используйте «Пересобрать всё», чтобы применить эффекты снова
+Use Offhand Weapon Attack Speed	Использовать скорость атаки оружия второй руки
+Use specific base	Использовать конкретную базу
+Use system default	Использовать системное значение
+Use this to override the count if you do not have all your minions summoned	Используйте, чтобы переопределить число, если у вас призваны не все приспешники
+Used a Warcry in the past 8 seconds?	Использовали боевой клич за последние 8 секунд?
+Used by Sacred Wisps	Используется Священными огоньками
+Used by Tawhoa's Chosen	Используется Избранными Тавы
+Used by mirage	Используется миражем
+Used to fill in defaults for specific boss skills if the boss config is not set	Используется для значений по умолчанию для умений конкретных боссов, если настройка босса не задана
+User settings path cannot be loaded	Не удаётся загрузить путь к пользовательским настройкам
+Using	Используется
+Using Fallback Error while fetching league list	Используется запасной вариант. Ошибка при получении списка лиг
+Using Main Hand Accuracy due to Mastery	Используется меткость основной руки из-за Мастерства
+Vaal Molten Shell reflects damage to the enemy,	Расплавленный панцирь ваал отражает урон врагу
+Validating auth token	Проверка токена авторизации
+Variant	Вариант
+Variants	Варианты
+Veiled mod	Свойство завесы
+Version	Версия
+Very Unlucky	Очень невезучий
+Victario (Supreme Grandstanding)	Викторио (Высшее позёрство)
+View Skill Details	Просмотр сведений об умении
+Vixen's Curse	Проклятие Виксен
+Vixen's calculation mode for Doom Blast is selected but you do not have Vixen's Entrapment Embroidered Gloves equipped	Режим расчёта Виксен для Рокового взрыва выбран, но у вас не надеты перчатки Западня Виксена
+Warcries have infinite power	Боевые кличи имеют бесконечную мощь
+Warcry Power	Мощь боевого клича
+Warcry Skills	Умения боевого клича
+Wasting Touch Stacks	Стаки Изнуряющего касания
+Weapon 1	Оружие 1
+Weapon 1 Swap	Оружие 1, смена
+Weapon 2	Оружие 2
+Weapon 2 Swap	Оружие 2, смена
+Weapon 3	Оружие 3
+Weapon Types Need to be Different	Типы оружия должны различаться
+Weapon2	Оружие2
+Weighted Sum searches will always sort using descending weighted sum	Поиск по взвешенной сумме всегда сортирует по убыванию взвешенной суммы
+When In Combat	В бою
+When enabled, the mana spent by Arcane Cloak used at full mana	Если включено, мана, потраченная Чародейским покровом при полной мане,
+When in slot #	В слоте #
+While ensnared, enemies take increased Projectile Damage from Attack Hits	Пока враги опутаны, они получают повышенный урон от атак снарядами.
+Wither Effect	Эффект Увядания
+Xibaqua (Divine Flesh)	Сибаква (Божественная плоть)
+You are exceeding jewel limit with the jewel	Вы превышаете лимит самоцветов с самоцветом
+You are running the latest version.	У вас последняя версия.
+You are trying to load a build created for a version of Path of Exile that is	Вы пытаетесь загрузить билд, созданный для версии Path of Exile,
+You can Control + Click an item to equip it, or	Ctrl + щелчок по предмету экипирует его,
+You can add items to this list by dragging them from	Добавляйте предметы, перетаскивая их из
+You can add sets to this list by dragging them	Добавляйте наборы в этот список, перетаскивая
+You can be considered to be on Full	Считается, что вы на полном
+You can change this to see various buff values	Можно изменить значение, чтобы увидеть разные эффекты баффа
+You can click this button to authorize PoB by logging in.	Нажмите эту кнопку, чтобы авторизовать PoB через вход в аккаунт.
+You can click to select a row so that search begins from there.	Можно щёлкнуть по строке, чтобы поиск начался с неё.
+You can drag items from the Items tab onto this dropdown to equip them onto the minion.	Можно перетащить предметы со вкладки «Предметы» на этот список, чтобы экипировать их на приспешника.
+You can switch back to the old tree using the tree selector at the bottom left.	Вернуться к старому дереву можно через выбор дерева внизу слева.
+You can use Ctrl +/- (or Ctrl+Scroll) to zoom in and out and Ctrl+0 to reset.	Ctrl +/- (или Ctrl+колесо) — масштаб, Ctrl+0 — сброс.
+You can't deal	Вы не можете наносить
+You cannot delete this group, but it will disappear if you lose the above sources.	Эту группу нельзя удалить, но она исчезнет, если вы потеряете указанные выше источники.
+You do not have enough	Вам не хватает
+You do not have enough Accuracy for Precise Technique	Вам не хватает меткости для Безупречного приёма
+You do not meet the Dexterity requirement of	Вы не соответствуете требованию по ловкости:
+You do not meet the Intelligence requirement of	Вы не соответствуете требованию по интеллекту:
+You do not meet the Strength requirement of	Вы не соответствуете требованию по силе:
+You have 1% less damage taken from hits per stack of fortification	Вы получаете на 1% меньше урона от ударов за стак укрепления
+You have too many ascendancy points allocated	Распределено слишком много очков Восхождения
+You have too many gems in your	У вас слишком много камней в
+You have too many passive points allocated	Распределено слишком много пассивных очков
+You have too many secondary ascendancy points allocated	Распределено слишком много дополнительных очков Восхождения
+You may have too much cast speed or too little cooldown reduction to effectively use Vixen's Curse replacement	Возможно, у вас слишком большая скорость сотворения чар или слишком малое снижение перезарядки для эффективного использования замены Проклятия Виксен
+You may need to update the program before loading this build.	Возможно, перед загрузкой этого билда нужно обновить программу.
+You must log in to use the search feature	Для использования поиска нужно войти в аккаунт
+You should create a backup copy of the build before proceeding.	Перед продолжением рекомендуется создать резервную копию билда.
+You will automatically be considered to be Channeling if your main skill is a channelled skill,	Вы автоматически считаетесь поддерживающим, если ваше основное умение поддерживаемое,
+You will automatically be considered to be Leeching if you have '	Вы автоматически считаетесь похищающим, если у вас есть '
+You will automatically be considered to be on Full	Вы автоматически считаетесь находящимся на полном
+You will automatically be considered to be on Low	Вы автоматически считаетесь находящимся на низком
+You will automatically be considered to have Attacked Recently if your main skill is an attack,	Вы автоматически считаетесь недавно атаковавшим, если ваше основное умение — атака,
+You will automatically be considered to have Cast a Spell Recently if your main skill is a spell,	Вы автоматически считаетесь недавно сотворившим чары, если ваше основное умение — чары,
+You will automatically be considered to have Hit Recently if your main skill Hits and is self-cast,	Вы автоматически считаетесь недавно попавшим, если ваше основное умение наносит удары и применяется самим персонажем,
+You will automatically be considered to have Summoned a Totem Recently if your main skill is a Totem,	Вы автоматически считаетесь недавно призвавшим тотем, если ваше основное умение — тотем,
+You will automatically be considered to have a Totem if your main skill is a Totem,	Вы автоматически считаетесь имеющим тотем, если ваше основное умение — тотем,
+You will automatically be considered to have used a Minion skill Recently if your main skill is a Minion skill,	Вы автоматически считаетесь недавно использовавшим умение приспешника, если ваше основное умение — умение приспешника,
+You will automatically be considered to have used a Movement skill Recently if your main skill is a movement skill,	Вы автоматически считаетесь недавно использовавшим умение перемещения, если ваше основное умение — умение перемещения,
+You will automatically be considered to have used a Vaal skill Recently if your main skill is a Vaal skill,	Вы автоматически считаетесь недавно использовавшим умение Ваал, если ваше основное умение — умение Ваал,
+Your	Ваш
+Your Build	Ваш билд
+Your Chaos Resistance	Ваше сопротивление хаосу
+Your Fire Resistance	Ваше сопротивление огню
+Your unreserved Life is below 1	Ваше свободное здоровье ниже 1
+Your unreserved Mana is negative	Ваша свободная мана отрицательна
+] for jewel type	] для типа самоцвета
+above to import a build to compare against.	выше, чтобы импортировать билд для сравнения.
+also clone an item within Path of Building by	клонировать предмет внутри Path of Building,
+always Defend with Double Armour	всегда защищаетесь с двойной бронёй
+always ignores if you have any chance	всегда игнорирует, если есть хоть какой-то шанс
+and E is the exponent	а E — показатель степени
+and try again.	и повторите попытку.
+applied Recently	наложено недавно
+applied to the enemy.	наложено на врага.
+are doubled	удвоены
+attack rate	скорость атаки
+attacks per second	атак в секунду
+attempting to rebuild NodeIndexMapping	попытка перестроить NodeIndexMapping
+average damage	средний урон
+base LUT found	найдена базовая LUT
+base outer radius	базовый внешний радиус
+base radius resulting in	базовый радиус, дающий
+based on the amount of damage it has mitigated in the last second.	в зависимости от урона, смягчённого за последнюю секунду.
+based on the amount of damage it has mitigated.	в зависимости от количества смягчённого урона.
+before exiting?	перед выходом?
+before updating?	перед обновлением?
+between all of your builds.	для всех ваших билдов.
+can appear on	может появляться на
+can be overridden in	можно переопределить в
+cast on critical strike	сотворение при критическом ударе
+cast on death	сотворение при смерти
+cast on melee kill	сотворение при убийстве в ближнем бою
+cast rate	скорость сотворения
+cast time	время сотворения
+cast when damage taken	сотворение при получении урона
+cast when stunned	сотворение при оглушении
+cast while channelling	сотворение при канализации
+casts per second	сотворений в секунду
+chance of	шанс
+changes nothing because this node is already allocated on the tree.	ничего не меняет, так как этот узел уже занят на древе.
+changes nothing because this node is already anointed.	ничего не меняет, так как этот узел уже помазан.
+changes nothing.	ничего не меняет.
+coins to commemorate Caspiro	монет в память о Каспиро
+copying and pasting it with Ctrl+C and Ctrl+V.	скопировав и вставив его через Ctrl+C и Ctrl+V.
+cost efficiency)	эффективность затрат)
+couldn't download version manifest	не удалось загрузить манифест версии
+csv found	csv найден
+csv missing, cannot rebuild NodeIndexMapping	csv отсутствует, невозможно перестроить NodeIndexMapping
+damage is based on maximum effect	урон считается по максимальному эффекту
+damage is based on the average application	урон считается по среднему применению
+damage is based on the average application, including both crits and non-crits	урон считается по среднему применению, включая крит и некрит
+damage is based solely on Ailments inflicted with crits	урон считается только по состояниям, наложенным критом
+dekhara in the akhara of Balbala	декхара в акхаре Балбалы
+delete "	удалить "
+does not include burst regen	без учёта всплеска восстановления
+does not include chances	без учёта шансов
+down arrow	стрелка вниз
+drag it onto the slot.  This will also add it to	либо перетащите его в слот. Так он также добавится
+enemies deal less damage, up to 20%.	враги наносят меньше урона, до 20%.
+enemies have lowered elemental resistances, up to -30%.	у врагов снижено сопротивление стихиям, до -30%.
+enemies have up to +6% Critical Strike Chance.	у врагов до +6% к шансу критического удара.
+enemy attack/cast time	время атаки/сотворения чар врага
+equal to 50% of Sacrificed	равный 50% от принесённого в жертву
+every second if you have not been Hit or gained	каждую секунду, если вас не ударили и вы не получили
+expires ([^ ]+) faster	истекает ([^ ]+) быстрее
+expires ([^ ]+) slower	истекает ([^ ]+) медленнее
+explicit physical and chaos damage	прямой физический урон и урон хаосом
+failed to set breakdown pin colour	не удалось задать цвет метки разбивки
+final radius	конечный радиус
+first passive node	первый пассивный узел
+fixed deadzone radius	фиксированный радиус мёртвой зоны
+from health pools, via damage reductions, to the max hit	от пулов здоровья через снижение урона к макс. удару
+from main weapon	от основного оружия
+from parent main weapon	от основного оружия родителя
+from the build's set list.	их из списка наборов билда.
+has no base cooldown	не имеет базовой перезарядки
+has no base cooldown or cooldown override	не имеет базовой перезарядки или переопределения перезарядки
+holding Shift will put it in the second.	удерживайте Shift, чтобы поместить его во второй.
+implicit modifiers cannot be changed	неявные свойства нельзя изменить
+includes burst regen, averaged based on uptime	с учётом всплеска восстановления, усреднённого по времени действия
+includes chance gains, averaged based on uptime	с учётом шансов, усреднённых по времени действия
+includes full burst regen	с учётом полного всплеска восстановления
+initial portion	начальная часть
+instantly, and an additional	мгновенно и дополнительно
+instantly, plus	мгновенно, плюс
+instead applies to	вместо этого применяется к
+invalid anchor position '	недопустимая позиция якоря '
+invalid local manifest	недопустимый локальный манифест
+invalid remote manifest	недопустимый удалённый манифест
+looking for base LUT to rebuild	поиск базовой LUT для перестройки
+matches '	совпадает с '
+mine laying	установка мин
+missing GV file to rebuild NodeIndexMapping	отсутствует файл GV для перестройки NodeIndexMapping
+missing name	отсутствует имя
+missing sprite	отсутствует спрайт
+mode element is invalid	элемент режима недопустим
+move "	переместить "
+net AoE multiplier (scales area)	итоговый множитель области действия (масштабирует область)
+net projectile speed multiplier (scales range)	итоговый множитель скорости снарядов (масштабирует дальность)
+never Defend with Double Armour	никогда не защищаетесь с двойной бронёй
+never ignores unless chance is at least 100%	никогда не игнорирует, пока шанс не достигнет 100%
+next to unsupported mods	рядом с неподдерживаемыми свойствами
+nodes in trace path	узлов на пути трассировки
+not supported by us. You will have to convert it to the current game version to load it.	которая у нас не поддерживается. Чтобы загрузить его, нужно конвертировать его в текущую версию игры.
+nothing will give you	ничего не даст
+one of the other lists, or by clicking 'Add to build' when	одного из других списков или нажав «Добавить в билд» при
+one of the other lists.	одного из других списков.
+one or more files couldn't be downloaded	не удалось загрузить один или несколько файлов
+option will give you	опция даст
+over cap	сверх предела
+over subsequent	за последующие
+overridden from	переопределено из
+per Seal	за Печать
+per second	в секунду
+physical damage reduction	снижение физического урона
+points gained from unallocating these nodes	очков, получаемых при снятии этих узлов
+points to node	очков в узел
+prefix modifiers? allowed	разрешены ли префиксы?
+recovery rate per stack	скорость восстановления за стак
+regen calculation mode	режим расчёта регенерации
+regeneration is calculated	регенерация рассчитывается
+required to switch to this tree.	требуется для переключения на это древо.
+required to unallocate these nodes	требуется, чтобы снять эти узлы
+required to unallocate this node	требуется, чтобы снять этот узел
+rounded up to nearest server tick	округлено вверх до ближайшего тика сервера
+sacrificed in the name of Ahuana	принесено в жертву во имя Ахуаны
+spent Recently	потрачено недавно
+the item and add it to your build. You can	его и добавить в билд. Также можно
+the strongest one will apply instead unless this option would apply a stronger	будет действовать сильнейший, если только эта опция не применит более сильный
+this code can be very long; you can use 'Share' to shrink it.	этот код может быть очень длинным; используйте «Поделиться», чтобы сократить его.
+this will allow you to input the effect of the	это позволит ввести эффект
+this will enable the Elusive buff itself	это включит сам бафф Неуловимости
+threshold jewels	пороговые самоцветы
+totem placement	размещение тотема
+trap throwing	бросок ловушки
+trauma per second	травма в секунду
+treats all chances as certain	все шансы считаются гарантированными
+trigger craft	создание триггера
+uses the Average of all typed damage types (except Damage Over Time and Untyped)	используется среднее по всем типам урона (кроме урона со временем и без типа)
+viewing an item.	просмотре предмета.
+warriors under Akoya	воинов под началом Акои
+was successfully added to your build.	успешно добавлено в ваш билд.
+which comes from the following sources	который исходит из следующих источников
+will be added to the value provided in # of	будет добавлена к значению в # из
+will give you	даст вам
+will reset your passive tree.	сбросит ваше пассивное древо.
+your build if it's from the unique/template list.	в билд, если взят из списка уникальных/шаблонов.
+your builds.	ваших билдов.
+your cloud provider	ваш облачный провайдер

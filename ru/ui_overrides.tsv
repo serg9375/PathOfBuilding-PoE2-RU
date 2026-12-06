@@ -1,0 +1,447 @@
+# Ручные правки: укороченные подписи для тесных мест и расхождения с машинным переводом.
+# Формат: английский<TAB>русский. Перекрывают ru/ui_tr/*.tsv.
++ Net Runic Ward Regen	+ чистая регенер. рун. барьера
+- Ctrl + Click to enable/disable socket groups.	- Ctrl + клик: включить/выключить группу гнёзд.
+- Ctrl + Right click to include/exclude in FullDPS calculations.	- Ctrl + правый клик: учесть/не учитывать в расчёте полного УВС.
+- Right click to set as the Main skill group.	- Правый клик: сделать основной группой умений.
+- You can copy/paste socket groups using Ctrl+C and Ctrl+V.	- Группы гнёзд можно копировать и вставлять через Ctrl+C и Ctrl+V.
+<< Back	<<Назад
+About	О PoB
+Act #	Акт #
+Act 1	Акт 1
+Activating this flask will give you	Активация этого флакона даст вам
+Active Brand Limit	Лимит акт. клейм
+Active Mine Limit	Лимит акт. мин
+Active Minion Limit	Лимит акт. присп.
+Active Totem Limit	Лимит тотемов
+Active Trap Limit	Лимит ловушек
+Add Mod	+ Мод
+Add Mod Group	+ Группа модов
+AoE Radius	Радиус области
+Area of Effect Mod	Мод. области
+Attachment Range	Рад. присоед.
+Attack/Cast Rate	Скор. атаки/чар
+Aura Duration	Длит. ауры
+Aura Effect Mod	Мод. эфф. ауры
+Aura Uptime	Время ауры
+Aura and Buff Skills	Ауры и баффы
+Authorize with Path of Exile	Вход через Path of Exile
+Available Spectres	Доступные призраки
+Average Bleed Roll	Ср. бросок крови
+Average Ignite Roll	Ср. бросок огня
+Avg. Active Traps	Ср. акт. ловушек
+Avg. Mines per Throw	Копей за бросок
+Avg. Traps per Throw	Лов. за бросок
+Avoid All Dmg Ch.	Избеж. любого ур.
+Avoid Chaos Chance	Избеж. хаоса
+Avoid Cold Chance	Избеж. холода
+Avoid Fire Chance	Избеж. огня
+Avoid Lightning Ch.	Избеж. молнии
+Avoid Physical Ch.	Избеж. физ. урона
+Avoid Proj Ch.	Избеж. снарядов
+Azak Bog	Болото Азак
+Base from Gear	База от снаряж.
+Bleed Avoid Ch.	Избеж. Кровотеч.
+Bleed DPS	УВС кровот.
+Bleed Duration	Длит. кровот.
+Bleed Effect	Эфф. кровот.
+Blind Avoid Ch.	Избеж. ослепл.
+Blind Duration	Длит. ослепления
+Block Stun Duration	Длит. оглуш. блок
+Bounces Count	Кол-во отскоков
+Brittle Avoid Ch.	Избеж. Хрупкости
+Brittle Duration	Длит. хрупкости
+Brittle Effect Mod	Мод. эфф. Хрупк.
+By default only recommended Spectres are shown.	По умолчанию показываются только рекомендуемые призраки.
+Cast Time	Вр. применения
+Casts per second	Сотворений /с
+Chance to Bleed	Шанс кровот.
+Chance to Sap	Шанс Ошеломл.
+Chance to Shock	Шанс электр.
+Channel time	Вр. поддержания
+Chaos Dmg. Reduct	Сниж. урона хаос.
+Chaos Res. Over Max	Сопр. хаосу сверх макс.
+Chaos Resist	Сопр. хаосу
+Charge on crit %	Заряд на крит %
+Chill Avoid Ch.	Избеж. охлажд.
+Chill Duration	Длит. охлаждения
+Chill Effect	Эфф. охлаждения
+Chill Effect Mod	Мод. эфф. охл.
+Close	Закр.
+Cold Dmg. Reduct	Сниж. урона хол.
+Cold Res. Over Max	Сопр. холоду сверх макс.
+Cold Resist	Сопр. холоду
+Config set	Набор
+Copy	Копир.
+Corr Blood Immune	Иммун. дурн. кр.
+Corrupted Blood	Осквернённая кровь
+Count	Кол.
+Craft item...	Крафт...
+Crit Effect Mod	Мод. эфф. крита
+Crit Impale Chance	Прокол критом
+Current Brittle	Тек. Хрупкость
+Current Chill	Тек. Охлаждение
+Current Sap	Тек. ошеломл.
+Current Shock	Тек. Шок
+Current build	Билд
+Curse Avoid Ch.	Избеж. проклятий
+Curse Effect Mod	Мод. эфф. прокл.
+Curse Effect on You	Прокл. на вас
+Curses and Debuffs	Прокл. и дебафы
+Damage over Time	Урон со временем
+Deactivating this flask will give you	Деактивация этого флакона даст вам
+Debuff Dur. Mult.	Мн. длит. дебаф
+Debuff Effect	Эффект ослабления
+Decay Duration	Длит. распада
+Default gem level	Ур. камня по умолч.
+Default gem quality	Кач. камня по умолч.
+Del All	Очист.
+Del Unused	Удал. неисп.
+Delete	Удал.
+Delete All	Очистить
+Dev Mode	Реж. разраб.
+Developer Mode active!	Режим разработчика!
+Dmg. Mit. Regen	Рег. смягч. урона
+Do you have a Flask active?	Действует ли на вас флакон?
+Duration Mod	Мод. длит.
+ES Gain Rate	Ск. получения ЭЩ
+ES Gain on Kill	ЭЩ за убийство
+ES Gain per Hit	Получ. ЭЩ/удар
+ES Leech Cap	Лимит похищ. ЭЩ
+ES Leech Rate	Ск. похищ. ЭЩ
+ES Leech per Hit	Похищ. ЭЩ/удар
+ES Leech/Gain per Hit	Похищ. ЭЩ за удар
+ES Leech/On Hit Rate	Скор. похищ. ЭЩ
+Eff. Source Rate	Эфф. ск. источн.
+Effect of Blind	Эфф. ослепления
+Effect of Chill	Эфф. охлажд.
+Effect of Elusive	Эфф. неулов.
+Effective Crit Chance	Эфф. шанс крита
+Effective DPS Mod	Мод. эфф. УВС
+Effective DoT Pool	Эфф. пул DoT
+Effective Hit Pool	Эфф. пул ударов
+Effective flask stats	Эффективные свойства флакона
+Enable any buff skills that your spectres have.	Включить все умения с положительными эффектами у ваших призраков.
+Enable any curse skills that your spectres have.	Включить все умения-проклятия у ваших призраков.
+Enable this box to show all Spectres.	Включите, чтобы показать всех призраков.
+Enabled	Вкл.
+Endgame	Эндгейм
+Enemy ES Recovery	Восст. ЭЩ врага
+Enemy Life Recovery	Восст. здор. врага
+Enemy Mana Recovery	Восст. маны врага
+Enemy miss chance	Промах врага
+Energy Shield Cost	Цена энерг. щита
+Export Support	Для группы
+Exposure Effect	Эфф. восприимчивости
+Find Timeless Jewel	Вневр. самоцвет
+Fire Dmg. Reduct	Снижение ур. огня
+Fire Res. Over Max	Сопр. огню сверх макс.
+Fire Resist	Сопр. огню
+Fork Count	Кол-во цепочек
+Freeze Avoid Ch.	Избеж. Заморозки
+Freeze Duration	Длит. заморозки
+Freeze Effect	Эфф. заморозки
+Full DoT DPS	Полный УВС от DoT
+Full Dot DPS	Полный УВС от DoT
+Full Dot DPS exceeds in game limit	Полный УВС от DoT выше лимита игры
+Gem Req Mod	Мод треб. камня
+Generic Flask Recovery Rate	Общая скор. восст. флакона
+GitHub page	GitHub
+Hide Spectres found in Acts or Maps and only show	Скрыть призраков из актов и карт и показывать только
+Hinder Immune	Иммун. скованн.
+Hit Over Time Avg.	Ср. удар за время
+Hit Over Time Max.	Макс. поп. за вр.
+Hit Rate	Частота ударов
+Hit taken	Полученное поп.
+Hit taken Mult.	Мн. получ. удара
+Hits before death	Ударов до смерти
+IIQ for Normal Mobs	Кол-во: обычные
+IIR for Magic Mobs	Редкость: магич.
+If you are not expecting this, then you may have	Если это неожиданно, возможно,
+Ignite Avoid Ch.	Избеж. Поджога
+Ignite Duration	Длит. Поджога
+Impale Avoid Ch.	Избеж. Прокола
+Import/Export Build	Импорт/экспорт
+Inc. Cast Speed	Увел. ск. сотв.
+Inc. Charges Gain	Ув. набора заряд.
+Inc. Charges Used	Ув. траты зарядов
+Inc. Duration	Увел. длит.
+Inc. Item Quantity	Ув. кол-ва вещей
+Inc. Item Rarity	Ув. ред. вещей
+Inc. Magic Effect	Увел. магич. эфф.
+Inc. Recovery	Увел. восст.
+Inc. Recovery Rate	Увел. ск. восст.
+Include in Full DPS	В полный УВС
+Increased Energy Shield Recovery	Повыш. восст. энерг. щита
+Increased Life Recovery	Повыш. восст. здоровья
+Increased Runic Ward Recovery	Повыш. восст. рун. барьера
+Inherent Rage Loss	Врожд. потеря св.
+Interlude #	Интерлюдия #
+Interrupt Avoid Ch.	Избеж. прерыв.
+Intimidating Cry	Устраш. клич
+Item Req Mod	Мод треб. предмета
+Item set	Набор предм.
+Items and Skills	Вещи и умения
+Khari Crossing	Кхарийский перевал
+Knockback Dist.	Дист. отбрас.
+Knockback Immune	Имм. к отбрасыв.
+Leech & Gain on Hit	Похищение при ударе
+Level	Ур.
+Levels from Global Modifiers	ур. от глобальных модификаторов
+Life % Cost	% затрат здор.
+Life % per second	% здор. в секунду
+Life Flask Recovery Rate	Скор. восст. флакона здоровья
+Life Gain Rate	Ск. набора ЗД
+Life Gain on Kill	Здор. за убийство
+Life Gain per Hit	Здоровье за поп.
+Life Leech Cap	Лимит похищ. ЗД
+Life Leech Rate	Ск. похищ. здор.
+Life Leech per Hit	Похищ. ЗД/удар
+Life Leech/Gain per Hit	Похищ. здоровья за удар
+Life Leech/On Hit Rate	Скор. похищ. здоровья
+Life Recoverable	Восстанавл. здоровье
+Life Regen	Рег. здоровья
+Life Reserve Mod	Мод. резерва ЗД
+Life on Block	Здор. при блоке
+Life per second	Здор. в секунду
+Light Radius Mod	Мод. рад. света
+Light. Dmg. Reduct	Сниж. урона мол.
+Lightning Res. Over Max	Сопр. молнии сверх макс.
+Lightning Resist	Сопр. молнии
+Link Effect Mod	Мод. эфф. связи
+MH Accuracy	Меткость ОсР
+MH Att. per second	Атак /с ОсР
+MH Average Hit	Среднее поп. ОсР
+MH Chance to Hit	Шанс поп. ОсР
+MH Crit Chance	Шанс крита ОсР
+MH Crit Effect Mod	Мод. крита ОсР
+MH Crit Multiplier	Множ. крита ОсР
+MH DMG Mod.	Мод. урона ОсР
+MH Eff. DPS Mod	Эфф. УВС ОсР %
+MH Hit Damage	Урон поп. ОсР
+MH Impale Chance	Прокол ОсР
+MH Inc. Att. Speed	Ув. ск. атаки ОсР
+MH Inc. Crit Chance	Ув. крит ОсР
+MH More Att. Speed	Бол. ск. атк. ОсР
+MH PvP Average Hit	Ср. удар PvP ОсР
+MH Source Chaos	Хаос источн. ОсР
+MH Source Cold	Холод ист. ОсР
+MH Source Fire	Огонь ист. ОсР
+MH Source Lightning	Молния ист. ОсР
+MH Source Physical	Физ. источн. ОсР
+MH Stored Damage	Накопл. урон ОсР
+MH Stun Duration	Длит. оглуш. ОсР
+MH Stun Threshold	Порог оглуш. ОсР
+MH Total Increased	Всего увел. ОсР
+MH Total More	Всего бол. ОсР
+Magic Utility Flask Effect	Эффект маг. вспомог. флакона
+Maim Immune	Имм. к Увечью
+Mana Flask Recovery Rate	Скор. восст. флакона маны
+Mana Gain Rate	Ск. получ. маны
+Mana Gain per Hit	Мана за поп.
+Mana Leech Cap	Лимит похищ. ман
+Mana Leech Rate	Ск. похищ. маны
+Mana Leech per Hit	Похищ. ман/удар
+Mana Leech/Gain per Hit	Похищ. маны за удар
+Mana Leech/On Hit Rate	Скор. похищ. маны
+Mana Reserve Mod	Мод. резерва ман
+Manage...	Управл...
+Manual	Ручн.
+Max 1-Hit Impact	Макс. урон одного удара
+Max Bleed Stacks	Макс. кровотеч.
+Max Chain Count	Макс. цепей
+Max Ignite Stacks	Макс. Поджогов
+Max Impale Stacks	Макс. Проколов
+Max Sust. Fuses	Макс. уст. Запал
+Maximum Brittle	Макс. Хрупкости
+Maximum Chill	Макс. охлажд.
+Maximum Hit Taken	Макс. получ. удар
+Maximum Rage	Макс. свирепости
+Maximum Sap	Макс. Ошелом.
+Maximum Scorch	Макс. Опаления
+Maximum Shock	Макс. Шок
+Melee Evade Ch.	Укл. от ближн.
+Melee Evade Chance	Шанс укл. от ближних атак
+Mind over Matter %	Мана вм. здор., %
+Mine Aura Radius	Рад. ауры Копей
+Mine Deton. Radius	Рад. детонации
+Mine Throw Rate	Ск. броска Копей
+Mine Throw Time	Вр. броска Копи
+Minion Revival Time	Время возрожд. приспешника
+Minion Skill	Умение присп.
+Mitigated hits	Смягч. удары
+More Cast Speed	Больше ск. сотв.
+More Energy Shield Recovery	Больше восст. энерг. щита
+More Life Recovery	Больше восст. здоровья
+More Mana Recovery	Больше восст. маны
+More Rage Regeneration Rate	Больше скор. регенер. свирепости
+More Recovery	Больше восст.
+More Reload Speed	Больше скор. перезарядки
+More Runic Ward Recovery	Больше восст. рун. барьера
+Movement Speed	Ск. передвижения
+Movement Speed Modifier	Скор. передвижения
+Net ES Recovery	Чистое восст. ЭЩ
+Net Life Recovery	Чист. восст. здор.
+Net Life Regen	Чистая рег. здоровья
+Net Mana Recovery	Чист. восст. маны
+Net Runic Ward Recovery	Чистое восст. рун. барьера
+Net Runic Ward Regen	Чистая регенер. рун. барьера
+Normal Hits/Cast	Ударов/сотв.
+Note	Примечание
+OH Chance to Hit	Шанс поп. ОР
+OH Crit Effect Mod	Мод. крита ОР
+OH Crit Multiplier	Множ. крита ОР
+OH Eff. DPS Mod	Эфф. УВС ОР, %
+OH Inc. Att. Speed	Ув. ск. атаки ОР
+OH Inc. Crit Chance	Ув. крит. шанс ОР
+OH More Att. Speed	Бол. ск. атаки ОР
+OH PvP Average Hit	Ср. удар PvP ОР
+OH Source Chaos	Хаос источн. ОР
+OH Source Cold	Холод источн. ОР
+OH Source Lightning	Молния ист. ОР
+OH Source Physical	Физ. источн. ОР
+OH Stored Damage	Накопл. урон ОР
+OH Stun Duration	Длит. оглуш. ОР
+OH Stun Threshold	Порог оглуш. ОР
+OH Total Increased	Всего увел. ОР
+Options	Опции
+Other Ailment Defences	Защита от недугов
+Passive Tree and Jewels	Древо и самоцветы
+Phys Recoup	Возврат физ. ур.
+Physical Taken as	Физ. урон получен как
+PoB Community Fork	PoB RU (неофиц.)
+Poison Avoid Ch.	Избеж. Яда
+Poison Duration	Длит. Яда
+Prevented Life Loss	Предотвр. потеря
+Proj. Evade Ch.	Укл. от снарядов
+Proj. Speed Mod	Мод. ск. снарядов
+Pulses Per Trap	Импульсов/лов.
+PvP Hit taken	Получ. удар PvP
+Quality	Кач.
+Quantity Multiplier	Множ. количества
+Rage Cost	Цена свирепости
+Rage Cost per second	Цена свирепости/с
+Rage Effect	Эфф. свирепости
+Rage Loss Delay	Задерж. потери св
+Rage per second	Свирепости /с
+Raise Spectre	Призрак
+Raise Spectre gem for their buffs and curses to activate	Добавьте камень «Призрак», чтобы их положительные эффекты и проклятия действовали
+Raise Spectre:	Призрак:
+Recharge Delay	Задерж. перезар.
+Recharge Rate	Ск. перезарядки
+Recoup and Hit Taken Over Time	Возврат и удар за время
+Rename	Переим.
+Reserve Duration	Длит. удержания
+Reserve Uptime	Вр. работы удерж.
+Runic Ward Recovery	Восст. рун. барьера
+Runic Ward Regen	Регенер. рун. барьера
+Sap Avoid Ch.	Избеж. Ошеломл.
+Sap Duration	Длит. Ошелом.
+Sap Effect	Эфф. Ошелом.
+Sap Effect Mod	Мод. ошеломл.
+Save	Сохр.
+Save As	Сохр. как
+Scorch Avoid Ch.	Избеж. Опаления
+Scorch Duration	Длит. Опаления
+Scorch Effect	Эфф. Опаления
+Scorch Effect Mod	Мод. эфф. Опал.
+Seal Gain Rate	Набор Печатей/с
+Secondary Duration	Вторичная длит.
+Secondary Radius	Вторичный рад.
+Secondary Uptime	Время втор. эфф.
+Seismic Cry	Сейсм. клич
+Self hit Damage	Урон себе
+Sets the blade count for Blade Vortex skills used by spectres.	Задаёт число клинков для умений Вихря клинков, используемых призраками.
+Shock Avoid Ch.	Избеж. ш.
+Shock Duration	Длит. электр.
+Shock Effect	Эфф. электр.
+Shock Effect Mod	Мод. эфф. электр.
+Show Color Codes	Цветовые коды
+Show Minion Stats	Статы присп.
+Show Node Power	Сила узлов
+Show legacy gems	Показ. старые камни
+Show support gems	Показ. поддержки
+Show tooltip for unsupported mods	Подсказка для неподдерживаемых модов
+Silence Avoid Ch.	Избеж. молчания
+Skill Average Hit	Ср. удар умения
+Skill Cooldown	Перезар. умения
+Skill DPS	Урон умения /с
+Skill DoT DPS	УВС DoT умения
+Skill Duration	Длит. умений
+Skill Hit Damage	Урон от удара
+Skill PvP Average Hit	Ср. удар PvP
+Skill PvP DPS	УВС PvP умения
+Skill Trigger Rate	Частота сраб.
+Skill set	Набор
+Skill type-specific Stats	Статы по типу умения
+Sort	Сорт.
+Sort gems by DPS	Сорт. камней по УВС
+Soul Gain Prevent.	Запрет душ
+Source Physical	Физ. источник
+Spectre Ally	Союзный призрак
+Spectre Library	Библиотека призраков
+Spectres	Призраки
+Spectres in Build	Призраки в билде
+Spectres in your Library must be assigned to an active	Призраки в вашей библиотеке должны быть привязаны к активному
+Spell Ddg. Chance	Укл. от чар
+Spell Evade Chance	Шанс укл. от заклинаний
+Spell Proj. Evade Chance	Укл. от снарядов заклин.
+Spendable	Доступно траты
+Spires of Deshar	Шпили Дешара
+Split Count	Разделений
+Stack Potential	Потенциал стаков
+Stages	Стадии
+Stored Damage	Накоплен. урон
+Stored Uses	Накопленные исп.
+Stun Avoid Chance	Избеж. оглушения
+Stun Duration	Длит. оглушения
+Summoned Spectre in past 8 Seconds?	Призывали призрака за последние 8 секунд?
+Super Hits/Cast	Сверхударов/сотв.
+Sustainable Trauma	Устойч. травма
+Taken From Block	Получ. от блока
+Tertiary Duration	Третичная длит.
+Tertiary Radius	Третичный рад.
+Tertiary Uptime	Время трет. эфф.
+The program is currently running in developer	Программа запущена в режиме
+Total Multiplier	Общий множ.
+Total Net Recovery	Общ. чист. восст.
+Total Recoverable	Всего восстан.
+Total Spectre Life	Общее здоровье призраков
+Total Spectre Life override	Своё общее здоровье призраков
+Totem Block Chance	Блок тотема
+Totem Chaos Res	Сопр. хаосу тот.
+Totem Cold Res	Сопр. холоду тот.
+Totem Duration	Длит. тотема
+Totem Fire Res	Сопр. огню тот.
+Totem Life Mod	Мод. здор. тотема
+Totem Light. Res	Сопр. молн. тот.
+Totem Place Time	Время установки
+Trap Cooldown	Перезар. ловушки
+Trap Throw Rate	Бросков лов./с
+Trap Throw Time	Время броска лов.
+Trap Trigg. Radius	Радиус сраб. лов.
+Trigger Rate Cap	Предел сраб./с
+Unnamed build	Без имени
+Unreserved	Не зарезерв.
+Update Ready	Обновление готово
+Update check failed!	Не удалось проверить обновления!
+Utility Flask Charges/s	Заряды вспом. флаконов/с
+Vaal Rejuv. Totem	Тотем восп. ваал
+Venom Crypts	Ядовитые крипты
+Version history	История
+Warcry Effect Mod	Мод. боев. клича
+Warning	Внимание
+Wave Pulse Rate	Частота волн
+Weapon Req Mod	Мод треб. оружия
+Weapon Set	Набор оружия
+mode, which is not intended for normal use.	разработчика, не для обычной игры.
+please reinstall using one of the installers from	переустановите установщиком из
+set up the program from the source .zip instead	вы поставили её из .zip-архива
+the "Releases" section of the GitHub page.	раздела «Releases» на GitHub.
+of using one of the installers. If that is the case,	из установщика. Если это так,
+or copy and paste an item from in game	либо скопируйте предмет из игры
+Non-Damaging Ailments	Состояния без урона
+Resists	Сопрот.
+Set 1:	Нб 1:
+Set 2:	Нб 2:
+Life Flask	Флакон жизни

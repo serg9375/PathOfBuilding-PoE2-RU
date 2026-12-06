@@ -1,0 +1,163 @@
+%.2f%% more damage taken
+%.2f%% of Maximum ailment DPS
+'Input' element missing name attribute
+'Input' element missing number, string or boolean attribute
+'PathOfBuilding2' root element missing
+'Placeholder' element missing name attribute
+'Placeholder' element missing number
+'Section' element missing id attribute
+'Socket' element missing 'itemId' attribute
+'Socket' element missing 'nodeId' attribute
+'Spec' element missing 'ascendClassId' / 'ascendancyInternalId' attribute
+'Spec' element missing 'classId' / 'classInternalId' attribute
+'URL' element missing content
+'WeaponSet1' element missing 'nodes' attribute
+(%.1f%% per second)
+(Grants 30% of All Damage as extra
+(Grants 30% of Physical Damage as Extra
+(Raw Max ailment DPS is
+(Raw Min ailment DPS is
+(Raw ailment DPS is
+(This is the lowest movement speed you will reach while using this skill,
+(When you cast a Spell, Sacrifice all
+* 100% uptime (WarcryMaxHit Override)
++ %.2fs
++30 to [Spirit|Spirit]
+-15% Reduced
+-20% Less
+. You have
+1 / %.2fs
+42 [Spirit]
+= %.2f%% more damage taken
+Allocates ([a-zA-Z ]+)
+Are you missing
+Are you on low
+Based on Openarl's Path of Building
+CappingES
+Cfg
+CombinedDPS
+Consumed12SteelShardsRecently
+CtF
+CtoF
+Damage randomly either also contributes to
+Did you
+Disallowed stringify type
+Do you have no
+Does the Enemy have a higher percentage of
+Error NodeIndexMapping file empty
+FONTIN ITALIC
+FONTIN SC
+FONTIN SC ITALIC
+First stage has a %.2fx channel time multiplier
+FormatStat, because it doesn
+GC Mirage Warriors using
+Ground Effect or Orb.
+Ground or consumed a
+Ground.
+HeartstopperAVERAGE
+HeartstopperDOT
+HeartstopperHIT
+If hitting constantly, your average strongest ailment currently achieves
+IgniteDPS
+Ignited.
+ImpaleDPS
+In 'CanExit'
+In 'Init'
+In 'OnChar'
+In 'OnFrame'
+In 'OnKeyDown'
+In 'OnKeyUp'
+In addition to allowing 'against Maimed Enemies' modifiers to apply,
+Init
+Invalid DrawImageRotated data length
+Invalid DrawQuadAndRotate data length
+Invalid mode attribute in 'Mode' element
+Ip
+JSON encode failed
+Killed a
+LightningSpearPlayer Lightning Spear 20/7 2 C +1
+LoadTree] - Lazy Loading Tree
+Load] Unexpected element found in Overrides:
+MaxOnWeapon 1
+MinOnWeapon 1
+MinionModifier|LIST
+MirageDPS
+ModDB
+Moved2m
+My Games
+Note shown on this entry in the exported .build (BuildPlanner) file.
+Path of Building Community Fork v
+Players need a minimum of 2
+PoisonDPS
+Prefix your search with "oil
+Press Enter/Escape to dismiss, F4 to return to build selection, or F5 to restart the application.
+Raise Spectre
+ReservationDPS
+Resist?M?a?x?$
+Retry%-After
+RhoaMountPlayer Rhoa Mount 10/0 DISABLED 1
+SapDPS
+Save this build as a .build file the in-game build planner can load.
+ScorchDPS
+Set ([12])
+Shift + Right-Click to add a build note (PoE2 .build export)
+SwitchNode with jewelOverlay found
+Time%-Lost
+TotalDPS
+TotalEHP
+True
+Unexpected SkillType behavior for skill with 'totem' flag
+Unhandled 'replace' ID
+Unhandled Glorious Vanity headerSize
+VAR BOLD
+Val
+Whirlwind.
+With
+You are on Low
+You lose 5
+`count` numeric value scales the DPS of associated skill by a scalar.
+attempting to rebuild NodeIndexMapping
+avenging flame
+base skill show average damage instead of dps
+chance - changing which it contributes to every two seconds.
+chance and magnitude, or
+chance, and damage reduction.
+classId, ascendClassId
+coins to commemorate Cadiro
+coins to commemorate Victario
+could possibly have
+csv missing, cannot rebuild NodeIndexMapping
+damage multiplier)
+dekhara in the akhara of Asenath
+dekhara in the akhara of Nasima
+enemy in the last 3 Seconds?
+full unleash
+invoker myfilename)
+manaforged arrows
+mark on hit
+min combined sources + (max combined sources - min combined sources) * average roll
+missing GV file to rebuild NodeIndexMapping
+missing asset with name
+missing node
+missing skill asset with name
+mod queries support at most 8 names
+new faithful converted by High Templar Avarius
+new faithful converted by High Templar Dominus
+new faithful converted by High Templar Maxarius
+poet's pen
+potentially useful mods
+prismatic burst
+remaining than the player
+sacrificed in the name of Doryani
+sacrificed in the name of Xibaqua
+spent in past 8s
+start "
+storm of judgement
+subject to acceleration and deceleration)
+the "Releases" section of the GitHub page.
+this does not work properly anymore see PR #7675
+uptime ratio)
+warriors under Kaom
+warriors under Rakiata
+with no penalty for targets within 2 metres and up to 90% less Accuracy for targets further than 12 metres away-
+— Unscalable Value$

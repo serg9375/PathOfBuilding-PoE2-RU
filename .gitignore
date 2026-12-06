@@ -56,3 +56,16 @@ ru/local.json
 ru/cache/
 ru/tools/node_modules/
 __pycache__/
+ru/.cache/
+ru/cache/
+ru/local.json
+ru/.client_state
+ru/ui_todo.txt
+ru/tools/coverage_out.tsv
+ru/tools/coverage_strings_out.tsv
+ru/tools/strings_all.txt
+src/Russian/Missing.txt
+src/Russian/Errors.log
+src/Settings.xml
+runtime/SimpleGraphic/Screenshots/
+runtime/SimpleGraphic/SimpleGraphic.cfg
