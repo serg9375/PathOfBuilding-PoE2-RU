@@ -153,7 +153,14 @@ CYR = re.compile("[А-Яа-яЁё]")
 TABLE_STATS = {}
 
 
-def build_names(ruTables, schema):
+def stat_like(text, statKeys):
+	"""Строка похожа на мод: с числами и её шаблон есть среди описаний статов. Такие строки в словарь
+	названий не берём: их переводит шаблон описания (по стату и контексту), а пара "английская мод-строка
+	-> русская" из случайной таблицы (абзац с подписью, цитата) даёт чужую формулировку."""
+	return bool(statKeys) and re.search(r"\d", text) is not None and normalize_template(text)[0].lower() in statKeys
+
+
+def build_names(ruTables, schema, statKeys=()):
 	"""Возвращает (английский -> русский, русский -> английский)."""
 	pairs = defaultdict(lambda: defaultdict(Counter))
 	reverse = defaultdict(lambda: defaultdict(Counter))
@@ -195,6 +202,8 @@ def build_names(ruTables, schema):
 						continue
 					ev, rv = clean_markup(ev).strip(), clean_markup(rv).strip()
 					if ev and rv and ev != rv and CYR.search(rv) and "Metadata/" not in ev:
+						if "\n" not in ev and stat_like(ev, statKeys):
+							continue
 						pairs[ev][TABLE_PRIORITY.get(table, 5)][rv] += 1
 						reverse[rv][TABLE_PRIORITY.get(table, 5)][ev] += 1
 						st["pairs"] += 1
@@ -202,7 +211,8 @@ def build_names(ruTables, schema):
 							st["samples"].append((ev, rv))
 						# PoB выводит многострочные тексты (цитаты, описания) построчно
 						for enLine, ruLine in split_paragraph(ev, rv):
-							pairs[enLine][7][ruLine] += 1
+							if not stat_like(enLine, statKeys):
+								pairs[enLine][7][ruLine] += 1
 	pick = lambda byPrio: byPrio[min(byPrio)].most_common(1)[0][0]
 	return {e: pick(p) for e, p in pairs.items()}, {r: pick(p) for r, p in reverse.items()}
 
@@ -220,6 +230,8 @@ def clean_markup(text):
 	"""Снимает разметку GGG и оставляет первый вариант из согласования по роду/числу
 	("<if:MS>{Отравляющий}<elif:FS>{Отравляющая}..." -> "Отравляющий")."""
 	text = re.sub(r"<if:\w+>\{([^{}]*)\}(?:<elif:\w+>\{[^{}]*\})*(?:<else>\{[^{}]*\})?", r"\1", text)
+	# Метки направления текста U+200E/U+200F: в растровых шрифтах PoB таких глифов нет
+	text = text.replace(chr(0x200E), "").replace(chr(0x200F), "")
 	return escape_ggg(text)
 
 
@@ -258,7 +270,7 @@ def parse_stat_files(statFiles):
 			if s.startswith("no_description") or not s:
 				continue
 			if s == "description" or s.startswith("description ") or s == "handed_description":
-				cur, lang = {"stats": None, "en": [], "ru": []}, "en"
+				cur, lang = {"stats": None, "en": [], "ru": [], "file": name}, "en"
 				descs.append(cur)
 				continue
 			if cur is None:
@@ -288,7 +300,15 @@ NUMBER_RE = re.compile(r"[+\-]?\d+(?:\.\d+)?")
 
 def normalize_template(text):
 	"""Шаблон -> (ключ, слоты): слот = индекс стата или None для литерального числа."""
-	slots, out, pos, auto = [], [], 0, 0
+	key, slots, _ = normalize_template_lits(text)
+	return key, slots
+
+
+def normalize_template_lits(text):
+	"""Как normalize_template, но третьим значением отдаёт литералы: {номер слота: число из текста}.
+	Литерал входит в ключ как "#", поэтому строки "per 10 Dexterity" и "per 25 Dexterity" в словаре
+	лежат под одним ключом и различаются только литералом."""
+	slots, out, pos, auto, lits = [], [], 0, 0, {}
 	for m in re.finditer(r"\{(\d*)(?::([^}]*))?\}|[+\-]?\d+(?:\.\d+)?", text):
 		out.append(text[pos:m.start()])
 		if m.group(0).startswith("{"):
@@ -299,11 +319,12 @@ def normalize_template(text):
 				auto += 1
 		else:
 			slots.append(None)
+			lits[len(slots)] = m.group(0).lstrip("+")
 		out.append("#")
 		pos = m.end()
 	out.append(text[pos:])
 	key = re.sub(r"[+\-]#", "#", "".join(out))
-	return key, slots
+	return key, slots, lits
 
 
 def lua_str(s):
@@ -339,36 +360,122 @@ def split_lines(ruText, enParts, partSets):
 	return best[1] if best else whole
 
 
+# Во сколько раз "сырое" значение стата больше показанного после обработчика строки описания
+# ("milliseconds_to_seconds 1": 1000 мс показываются как 1). Отрицательный множитель - negate.
+HANDLER_FACTORS = {
+	"negate": -1, "divide_by_one_hundred": 100, "divide_by_one_hundred_2dp": 100,
+	"divide_by_one_hundred_2dp_if_required": 100, "divide_by_ten_0dp": 10, "divide_by_ten_1dp": 10,
+	"divide_by_ten_1dp_if_required": 10, "divide_by_ten": 10, "divide_by_two_0dp": 2, "divide_by_three": 3,
+	"divide_by_four": 4, "divide_by_five": 5, "divide_by_six": 6, "divide_by_twelve": 12,
+	"divide_by_fifteen_0dp": 15, "divide_by_one_thousand": 1000, "per_minute_to_per_second": 60,
+	"per_minute_to_per_second_0dp": 60, "per_minute_to_per_second_1dp": 60, "per_minute_to_per_second_2dp": 60,
+	"per_minute_to_per_second_2dp_if_required": 60, "milliseconds_to_seconds": 1000,
+	"milliseconds_to_seconds_0dp": 1000, "milliseconds_to_seconds_1dp": 1000, "milliseconds_to_seconds_2dp": 1000,
+	"milliseconds_to_seconds_2dp_if_required": 1000, "deciseconds_to_seconds": 10, "double": 0.5,
+	"times_twenty": 0.05, "permyriad_to_percent": 100,
+}
+
+
+def handler_factors(tail):
+	"""Хвост строки описания ("negate 1 milliseconds_to_seconds 2") -> {индекс стата с 0: множитель}."""
+	toks, out, i = tail.split(), {}, 0
+	while i + 1 < len(toks):
+		h, arg = toks[i], toks[i + 1]
+		i += 2
+		if not re.fullmatch(r"\d+", arg):
+			continue
+		f = HANDLER_FACTORS.get(h)
+		if f is not None:
+			out[int(arg) - 1] = out.get(int(arg) - 1, 1) * f
+	return out
+
+
+def negated(tail):
+	"""Индексы статов, к которым русская строка применяет negate (показывает модуль отрицательного значения)."""
+	return tuple(sorted(i for i, f in handler_factors(tail).items() if f < 0))
+
+
+BULLET = re.compile(r"^\s*[•·]\s*")
+
+
+def split_for_pob(ruText, en):
+	"""Русский вариант -> список строк по числу строк английского (None - строки нет). PoB рисует
+	строки многострочного мода отдельно и без маркеров списка "•", поэтому маркеры здесь снимаются.
+	Если число строк разное, а маркерных строк поровну, "шапка" (строки до первого маркера)
+	режется по словам так же, как в split_lines."""
+	enRaw, ruRaw = en.split("\n"), ruText.split("\n")
+	enParts = [BULLET.sub("", p).strip() for p in enRaw]
+	partSets = [set(x for x in normalize_template(part)[1] if x is not None) for part in enParts]
+	if len(ruRaw) == len(enRaw):
+		return [BULLET.sub("", p).strip() for p in ruRaw]
+	bulEn = [i for i, p in enumerate(enRaw) if BULLET.match(p)]
+	bulRu = [i for i, p in enumerate(ruRaw) if BULLET.match(p)]
+	if bulEn and len(bulEn) == len(bulRu) and bulEn[0] == len(enRaw) - len(bulEn) and bulRu[0] == len(ruRaw) - len(bulRu):
+		headEn, headRu = enParts[:bulEn[0]], ruRaw[:bulRu[0]]
+		bullets = [BULLET.sub("", p).strip() for p in ruRaw[bulRu[0]:]]
+		if len(headRu) == 1 and len(headEn) == 2:
+			head = split_lines(headRu[0].strip(), headEn, partSets[:2])
+		elif len(headRu) == len(headEn):
+			head = [p.strip() for p in headRu]
+		else:
+			head = [" ".join(p.strip() for p in headRu)] + [None] * (len(headEn) - 1)
+		return head + bullets
+	return split_lines(ruText, enParts, partSets)
+
+
 def write_stat_descriptions(descs):
+	"""Пишет StatDescriptions.lua: ключ - английский шаблон с "#" вместо чисел; значение - варианты
+	{i, n, l, s, v, h, f, r}: i/n - номер/число английских строк описания, l - лимиты, s - слоты
+	(индекс стата или false для литерала), v - {слот: литерал}, h - {индекс стата: множитель "сырого"
+	значения к показанному}, f - номера файлов описаний, где
+	вариант встречается (файл passive_skill_* важнее общего stat_descriptions для узлов дерева),
+	r - русские строки с лимитами. Один и тот же английский текст в разных файлах (и для разных
+	статов) имеет разные русские варианты, выбор между ними делает Russian/Init.lua."""
 	entries = {}
+	files = {}
+
+	def add(key, ident, slots, lits, fileName, factors):
+		slot = entries.setdefault(key, {}).setdefault(ident, [slots, lits, set(), factors])
+		slot[2].add(files.setdefault(fileName, len(files) + 1))
+
 	for d in descs:
-		for i, (limits, en, _) in enumerate(d["en"]):
-			key, slots = normalize_template(en)
+		for i, (limits, en, tail) in enumerate(d["en"]):
+			key, slots, lits = normalize_template_lits(en)
+			factors = handler_factors(tail)
 			if "#" not in key and not key.strip():
 				continue
-			ru = tuple((tuple(map(tuple, l)), t) for l, t, _ in d["ru"])
-			entries.setdefault(key, {})[(i, len(d["en"]), tuple(map(tuple, limits)), ru)] = slots
-			# PoB выводит многострочный мод построчно: если у русских вариантов столько же
-			# строк, сколько у английского, сопоставляем строки по порядку
+			ru = tuple((tuple(map(tuple, l)), t, negated(tail)) for l, t, tail in d["ru"])
+			lim = tuple(map(tuple, limits))
+			add(key, (i, len(d["en"]), lim, ru), slots, lits, d["file"], factors)
+			# PoB выводит многострочный мод построчно (и без маркеров "•")
 			enParts = en.split("\n")
 			if len(enParts) > 1:
-				partSets = [set(x for x in normalize_template(part)[1] if x is not None) for part in enParts]
-				pieces = [split_lines(t, enParts, partSets) for _, t in ru]
+				pieces = [split_for_pob(t, en) for _, t, _ in ru]
 				for j, part in enumerate(enParts):
-					partKey, partSlots = normalize_template(part)
-					if partKey.strip() and all(p[j] is not None for p in pieces):
-						ruPart = tuple((l, p[j]) for (l, _), p in zip(ru, pieces))
-						entries.setdefault(partKey, {})[(i, len(d["en"]), tuple(map(tuple, limits)), ruPart)] = partSlots
+					partKey, partSlots, partLits = normalize_template_lits(BULLET.sub("", part).strip())
+					# Часть, в русском тексте которой есть {n} чужих строк (фразу не удалось разрезать), не пишем:
+					# иначе в подсказке остался бы сырой "{0}"
+					own = {s for s in partSlots if s is not None}
+					ph = lambda t: {int(m) for m in re.findall(r"\{(\d+)(?::[^}]*)?\}", t)} <= own
+					# строки, не подходящие части, отбрасываем; если не подходит первая, часть не пишем
+					okPieces = [(l, p[j], ng) for (l, _, ng), p in zip(ru, pieces) if p[j] is not None and ph(p[j])]
+					if partKey.strip() and okPieces and (okPieces[0][0], okPieces[0][1]) == (ru[0][0], pieces[0][j]):
+						add(partKey, (i, len(d["en"]), lim, tuple(okPieces)), partSlots, partLits, d["file"], factors)
 	items = []
 	for key in sorted(entries):
 		variants = []
-		for (i, nEn, limits, ru), slots in entries[key].items():
-			ruLines = ",".join("{l=" + lua_limits(l) + ",t=" + lua_str(t) + "}" for l, t in ru)
+		for (i, nEn, limits, ru), (slots, lits, fset, factors) in entries[key].items():
+			ruLines = ",".join("{l=" + lua_limits(l) + ",t=" + lua_str(t) + (",n={" + ",".join(map(str, ng)) + "}" if ng else "") + "}" for l, t, ng in ru)
 			slotStr = ",".join("false" if s is None else str(s) for s in slots)
-			variants.append(f"{{i={i + 1},n={nEn},l={lua_limits(limits)},s={{{slotStr}}},r={{{ruLines}}}}}")
+			litStr = ("v={" + ",".join(f"[{k}]={lua_str(v)}" for k, v in sorted(lits.items())) + "},") if lits else ""
+			fileStr = ",".join(str(x) for x in sorted(fset))
+			facStr = ("h={" + ",".join(f"[{k}]={v}" for k, v in sorted(factors.items())) + "},") if factors else ""
+			variants.append(f"{{i={i + 1},n={nEn},l={lua_limits(limits)},s={{{slotStr}}},{litStr}{facStr}f={{{fileStr}}},r={{{ruLines}}}}}")
 		items.append((key, "{" + ",".join(variants) + "}"))
+	# служебный ключ: номер файла -> имя (метки в начале не встречаются в английских строках)
+	items.append(("\x01files", "{" + ",".join(f"{lua_str(n)}" for n, _ in sorted(files.items(), key=lambda kv: kv[1])) + "}"))
 	write_lua_map(OUT_DIR / "StatDescriptions.lua", items)
-	return len(entries)
+	return {key.lower() for key in entries}
 
 
 def limit_range(limit):
@@ -426,6 +533,29 @@ def write_stat_reverse(descs):
 	return len(entries)
 
 
+def write_passives(schema):
+	"""Passives.lua: названия и цитаты пассивных узлов по строковому id узла (stringId дерева).
+	Название узла зависит от узла: "Attack Damage" - это и строка интерфейса ("Урон от атаки"), и
+	несколько десятков узлов ("Урон от атак"), поэтому перевод по английскому тексту не годится."""
+	cols = schema["passiveskills"]
+	en = read_dat(BAL / "passiveskills.datc64", cols)
+	ru = read_dat(BAL / "russian" / "passiveskills.datc64", cols)
+	if en is None or ru is None:
+		raise ValueError("passiveskills: не удалось прочитать таблицу")
+	items = []
+	for row, sid in enumerate(en["Id"]):
+		if not sid:
+			continue
+		name = clean_markup(ru["Name"][row]).strip()
+		if CYR.search(name):
+			items.append((sid, lua_str(name)))
+		flavour = clean_markup(ru["FlavourText"][row]).strip()
+		if CYR.search(flavour):
+			items.append(("flavour:" + sid, lua_str(flavour)))
+	write_lua_map(OUT_DIR / "Passives.lua", items)
+	return len(items)
+
+
 def write_names(names, reverse):
 	write_lua_map(OUT_DIR / "Names.lua", [(e, lua_str(names[e])) for e in sorted(names)])
 	write_lua_map(OUT_DIR / "NamesReverse.lua", [(r, lua_str(reverse[r])) for r in sorted(reverse)])
@@ -465,10 +595,12 @@ def main():
 	descs = parse_stat_files(statFiles)
 	if not descs:
 		raise ValueError("Нет русских описаний свойств")
-	print(f"Файлов описаний: {len(statFiles)}, описаний статов с русским текстом: {len(descs)}, шаблонов: {write_stat_descriptions(descs)}")
+	statKeys = write_stat_descriptions(descs)
+	print(f"Файлов описаний: {len(statFiles)}, описаний статов с русским текстом: {len(descs)}, шаблонов: {len(statKeys)}")
 	print(f"Обратных шаблонов статов: {write_stat_reverse(descs)}")
-	names, reverse = build_names(ruTables, load_schema())
+	names, reverse = build_names(ruTables, load_schema(), statKeys)
 	write_names(names, reverse)
+	print(f"Пассивных узлов (названия и цитаты): {write_passives(load_schema())}")
 	write_report()
 	bad = [t for t, s in TABLE_STATS.items() if s["status"] not in ("ok", "empty")]
 	print(f"Названий: {len(names)}, обратных: {len(reverse)}; таблиц: {len(ruTables)}, проблемных: {bad}")
