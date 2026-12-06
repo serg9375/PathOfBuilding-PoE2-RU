@@ -48,6 +48,26 @@ end
 local uiStrings = loadData("UI")
 local names = loadData("Names")
 local statDescriptions = loadData("StatDescriptions")
+local passiveNames = loadData("Passives")
+
+-- Служебный ключ словаря статов: номер файла описаний -> имя файла (см. export_data.py)
+local statFileIndex = { }
+for index, name in ipairs(statDescriptions["\1files"] or { }) do
+	statFileIndex[name] = index
+end
+statDescriptions["\1files"] = nil
+
+-- Контекст выбора варианта текста мода. Один и тот же английский текст в клиенте описан в нескольких
+-- файлах по-разному (общий stat_descriptions.csd - для предметов, passive_skill_* - для древа, skill_* - для
+-- умений); пока открыт контекст, варианты из его файлов предпочитаются.
+local statContexts = {
+	passive = function(name) return name:find("^passive_skill") ~= nil end,
+	gem = function(name)
+		return name:find("^specific_skill") or name:find("^skill_stat") or name:find("^gem_")
+			or name:find("^active_skill_gem") or name:find("^meta_gem")
+	end,
+}
+local statPrefer
 
 -- ============================================================ описания статов
 
@@ -124,7 +144,7 @@ end
 
 local function formatTemplate(template, shown)
 	local auto = 0
-	return (s_gsub(template, "{(%d*):?([^}]*)}", function(index, fmt)
+	return (s_gsub(template, "(){(%d*):?([^}]*)}", function(pos, index, fmt)
 		local statIndex = tonumber(index)
 		if not statIndex then
 			statIndex = auto
@@ -135,6 +155,11 @@ local function formatTemplate(template, shown)
 			return "{" .. index .. "}"
 		end
 		token = token:gsub("^%+", "")
+		-- Знак уже стоит в шаблоне ("-{0} секунда"): показанное число берётся без своего минуса
+		local prev = s_sub(template, math.max(1, pos - 3), pos - 1)
+		if token:match("^%-") and (prev:match("[%-%+]$") or prev:match("\226\136\146$")) then
+			token = token:sub(2)
+		end
 		if fmt == "+d" and not token:match("^%-") then
 			token = "+" .. token
 		end
@@ -171,32 +196,108 @@ local function translateStat(text)
 	if not variants then
 		return nil
 	end
+	-- Подходящих вариантов (по числу чисел и литералам вроде "per 25 Dexterity") может быть несколько:
+	-- берём тот, что описан в файлах текущего контекста, иначе первый
+	local chosen
 	for _, variant in ipairs(variants) do
 		if #variant.s == #tokens then
-			-- Значения статов в том виде, как они показаны в английской строке
+			local fits = true
+			if variant.v then
+				for slot, literal in pairs(variant.v) do
+					if tokenValue(tokens[slot]) ~= tonumber(literal) then
+						fits = false
+						break
+					end
+				end
+			end
+			if fits then
+				chosen = chosen or variant
+				if not statPrefer then
+					break
+				end
+				local preferred = false
+				for _, file in ipairs(variant.f) do
+					if statPrefer[file] then
+						preferred = true
+						break
+					end
+				end
+				if preferred then
+					chosen = variant
+					break
+				end
+			end
+		end
+	end
+	for _, variant in ipairs({ chosen }) do
+		do
+			-- Значения статов в том виде, как они показаны в английской строке, и "сырые" значения
+			-- (до обработчиков вида milliseconds_to_seconds/negate): лимиты строк заданы для них
 			local shown, values = { }, { }
 			for slot, statIndex in ipairs(variant.s) do
 				if statIndex then
 					shown[statIndex] = tokens[slot]
-					values[statIndex] = tokenValue(tokens[slot])
+					local raw = tokenValue(tokens[slot])
+					local factor = variant.h and variant.h[statIndex]
+					if factor then
+						raw = raw * (factor < 0 and -1 or 1) * math.abs(factor)
+						-- обработчик negate: показывается модуль, а в строках "reduced" знак уже отброшен
+					end
+					values[statIndex] = raw
 				end
 			end
 			-- Строки "reduced"/"less" показывают модуль отрицательного значения
 			if not limitsMatch(variant.l, values) and limitsMatch(variant.l, negateValues(values)) then
 				values = negateValues(values)
 			end
+			-- Русская строка с тем же номером, что у английской, если её лимиты подходят; иначе первая
+			-- подходящая по лимитам (в русском описании строк может быть больше или меньше)
+			-- Клиент берёт первую подходящую строку. Если её лимиты целиком опираются на известные
+			-- значения, это и есть показанная строка; если лимит стоит на значении, которого в строке
+			-- нет (скрытый стат), выбираем строку с тем же номером, что у английской
 			local line
-			if #variant.r == variant.n then
-				line = variant.r[variant.i]
-			else
-				for _, ruLine in ipairs(variant.r) do
-					if limitsMatch(ruLine.l, values) then
+			local function decisive(limits)
+				for k, limit in ipairs(limits) do
+					if values[k - 1] == nil and not (limit[1] == "#" and limit[2] == "#") then
+						return false
+					end
+				end
+				return true
+			end
+			for _, ruLine in ipairs(variant.r) do
+				if limitsMatch(ruLine.l, values) then
+					if decisive(ruLine.l) then
 						line = ruLine
-						break
+					end
+					break
+				end
+			end
+			if not line then
+				line = #variant.r == variant.n and variant.r[variant.i] or nil
+				if not (line and limitsMatch(line.l, values)) then
+					for _, ruLine in ipairs(variant.r) do
+						if limitsMatch(ruLine.l, values) then
+							line = ruLine
+							break
+						end
 					end
 				end
 			end
 			line = line or variant.r[1]
+			-- Знак показанного числа: английская строка могла показывать отрицательное значение, а
+			-- русская - его модуль (negate), и наоборот
+			for index, token in pairs(shown) do
+				local englishNegates = variant.h and variant.h[index] and variant.h[index] < 0
+				local russianNegates = false
+				for _, negated in ipairs(line.n or { }) do
+					if negated == index then
+						russianNegates = true
+					end
+				end
+				if (englishNegates or false) ~= russianNegates then
+					shown[index] = token:match("^%-") and token:sub(2) or ("-" .. token:gsub("^%+", ""))
+				end
+			end
 			return formatTemplate(line.t, shown)
 		end
 	end
@@ -315,6 +416,47 @@ end
 -- Строки модов, собираемые из шаблона и названия умения (в клиенте название подставляется
 -- отдельным параметром, поэтому в словаре статов такие строки не находятся по тексту)
 local compositeRules = {
+	{ "^Tip: Press Ctrl%+D in the Items tab to disable the display of stat differences%.$", function()
+		return "Подсказка: Нажмите Ctrl+D на вкладке предметов, чтобы отключить отображение разницы характеристик."
+	end },
+	{ "^Tip: Hold Shift to display a tooltip for the granted skills?%.$", function()
+		return "Подсказка: Удерживайте Shift, чтобы показать описание дарованного умения."
+	end },
+	-- Тексты предметов, которых нет в клиенте как шаблонов
+	{ "^Grants Skill: Level (%S+) (.+)$", function(lvl, gem)
+		local ru = skillName(gem)
+		return ru and ("Дарует умение: " .. ru .. " " .. lvl .. " уровня")
+	end },
+	{ "^([%d%.]+) metres$", function(num)
+		return num .. " м"
+	end },
+	{ "^([%+%-][%d%.]+)m (.+)$", function(num, rest)
+		local ru = lookup(rest)
+		return ru and (num .. "м " .. ru)
+	end },
+	{ "^Flask uptime: (.-) average, (.-) minimum$", function(avg, min)
+		return "Время работы флакона: " .. avg .. " в среднем, " .. min .. " минимум"
+	end },
+	{ "^Source: Drops from (.+) in (.+)$", function(boss, area)
+		boss = boss:gsub("%^x%x%x%x%x%x%x", ""):gsub("%^%d", "")
+		return "Источник: выпадает с «" .. (lookup(boss) or lookup("The " .. boss) or boss) .. "» в области «" .. (lookup(area) or area) .. "»"
+	end },
+	{ "^Source: Drops from (.+)$", function(boss)
+		local plain = boss:gsub("%^x%x%x%x%x%x%x", ""):gsub("%^%d", "")
+		local ru = lookup(plain) or lookup("The " .. plain)
+		return ru and ("Источник: выпадает с «" .. ru .. "»")
+	end },
+	{ "^Source: (.+)$", function(rest)
+		local ru = lookup(rest)
+		return ru and ("Источник: " .. lowerFirst(ru))
+	end },
+	{ "^Variant: Current %((%d+) variants%)$", function(n)
+		return "Вариант: текущий (вариантов: " .. n .. ")"
+	end },
+	{ "^Passives in radius of (.+) can be Allocated without being connected to your tree$", function(name)
+		local ru = passiveNames[name] or names[name]
+		return ru and ("Пассивные умения в радиусе «" .. ru .. "» могут быть выбраны без связи с остальным деревом")
+	end },
 	{ "^Socketed Gems are Supported by [Ll]evel (%S+) (.+)$", function(lvl, gem)
 		local ru = skillName(gem)
 		return ru and ("Размещённые камни усилены камнем " .. ru .. " " .. lvl .. " уровня")
@@ -528,7 +670,23 @@ lookup = function(body)
 	if body == "" or not body:match("%a") then
 		return nil
 	end
-	local result = uiStrings[body] or names[body] or namesFold[foldKey(body)]
+	local result
+	-- "+298 Armour" (подпись изменения характеристики PoB): знак сохраняется, подпись - слово словаря
+	do
+		local signed, label = body:match("^([%+%-]%d[%d,%.]*%%?) (%a[%a ]*)$")
+		local ruLabel = label and not statPrefer and (uiStrings[label] or names[label])
+		if ruLabel then
+			return signed .. " " .. ruLabel
+		end
+	end
+	if statPrefer then
+		-- Внутри подсказки узла/умения строка мода - это описание стата клиента, а не общий перевод слова
+		result = translateStat(body)
+		if result and not s_find(result, "[\208\209]") then
+			result = nil
+		end
+	end
+	result = result or uiStrings[body] or names[body] or namesFold[foldKey(body)]
 	if not result then
 		result = translateStat(body)
 		if result and not s_find(result, "[\208\209]") then
@@ -556,7 +714,12 @@ lookup = function(body)
 						trValue = t_concat(out, "\n")
 					end
 				end
-				result = trLabel .. sep .. (trValue or value)
+				-- Значение с английскими словами, которое не нашлось, не склеиваем с переведённой подписью:
+				-- иначе строка считается переведённой, и её английский хвост не получает шанса
+				-- быть переведённым по частям (цветовые коды) или попасть в Missing.txt
+				if trValue or not s_find(value, "%a%a") then
+					result = trLabel .. sep .. (trValue or value)
+				end
 			end
 		end
 	end
@@ -603,6 +766,9 @@ function russian.Translate(text)
 	if cached then
 		return cached
 	end
+	local original = text
+	-- Метки направления текста (U+200E/U+200F) из клиентских строк: в шрифтах PoB таких глифов нет
+	text = s_gsub(text, "\226\128[\142\143]", "")
 	local result
 	local head, tail = text:match("^(.-)(%s*%([^()]*[\208\209][^()]*%))$")
 	if head and head ~= "" and not s_find(head, "[\208\209]") then
@@ -672,14 +838,52 @@ function russian.Translate(text)
 		cache = { }
 		cacheSize = 0
 	end
-	cache[text] = result
+	cache[original] = result
 	cacheSize = cacheSize + 1
 	return result
 end
 
 translate = russian.Translate
 russian.NormalizeNumbers = normalizeNumbers
+russian.TranslateStat = translateStat
+russian.Lookup = lookup
 russian.FormatTemplate = formatTemplate
+
+-- Включает контекст выбора вариантов мода ("passive", "gem" или nil - общий); кэш переводов у каждого
+-- контекста свой. Возвращает прежний контекст.
+local caches = { }
+function russian.SetStatContext(kind)
+	local previous = russian.statKind
+	caches[previous or false] = cache
+	russian.statKind = kind
+	statPrefer = nil
+	if kind then
+		statPrefer = { }
+		for name, index in pairs(statFileIndex) do
+			if statContexts[kind](name) then
+				statPrefer[index] = true
+			end
+		end
+	end
+	cache = caches[kind or false] or { }
+	return previous
+end
+
+-- Вызывает fn(...) в контексте kind и возвращает прежний контекст на место даже при ошибке
+function russian.WithStatContext(kind, fn, ...)
+	local previous = russian.SetStatContext(kind)
+	local results = { pcall(fn, ...) }
+	russian.SetStatContext(previous)
+	if not results[1] then
+		error(results[2], 0)
+	end
+	return unpack(results, 2)
+end
+
+-- Название и цитата узла дерева по его id: переводятся по узлу, а не по английскому тексту
+function russian.PassiveName(node)
+	return node and node.iname and passiveNames[node.iname]
+end
 
 -- ============================================================ перехват вывода
 
@@ -838,6 +1042,81 @@ function buttonClass:Draw(...)
 	if not ok then
 		error(err, 0)
 	end
+end
+
+-- ============================================================ пассивное дерево
+
+-- Название и цитата узла берутся по id узла (одинаковые английские названия у разных узлов и у строк
+-- интерфейса переводятся по-разному), моды переводятся в контексте описаний пассивных умений
+LoadModule("Classes/PassiveTreeView")
+local treeViewClass = common.classes.PassiveTreeView
+
+local treeAddNodeName = treeViewClass.AddNodeName
+function treeViewClass:AddNodeName(tooltip, node, build)
+	local ru = russian.PassiveName(node)
+	if not ru then
+		return treeAddNodeName(self, tooltip, node, build)
+	end
+	local saved = node.dn
+	node.dn = ru
+	local ok, err = pcall(treeAddNodeName, self, tooltip, node, build)
+	node.dn = saved
+	if not ok then
+		error(err, 0)
+	end
+end
+
+local treeAddNodeTooltip = treeViewClass.AddNodeTooltip
+function treeViewClass:AddNodeTooltip(tooltip, node, ...)
+	local flavour = node.iname and passiveNames["flavour:" .. node.iname]
+	local saved = node.flavourText
+	if flavour and saved then
+		node.flavourText = flavour
+	end
+	local previous = russian.SetStatContext("passive")
+	local ok, err = pcall(treeAddNodeTooltip, self, tooltip, node, ...)
+	russian.SetStatContext(previous)
+	node.flavourText = saved
+	if not ok then
+		error(err, 0)
+	end
+end
+
+-- Поиск по дереву на русском: поисковые слова в нижнем регистре, а название и строки узла на время
+-- проверки подменяются русскими (внутри PoB они остаются английскими)
+local treeMatchSearch = treeViewClass.DoesNodeMatchSearchParams
+function treeViewClass:DoesNodeMatchSearchParams(build, node)
+	local params = self.searchParams
+	local cyrillic = false
+	for _, word in ipairs(params or { }) do
+		if s_find(word, "[\208\209]") then
+			cyrillic = true
+			break
+		end
+	end
+	if not cyrillic then
+		return treeMatchSearch(self, build, node)
+	end
+	local savedParams, savedName, savedStats = params, node.dn, node.sd
+	local lowered = { }
+	for index, word in ipairs(params) do
+		lowered[index] = lowerCyr(word)
+	end
+	self.searchParams = lowered
+	node.dn = lowerCyr(russian.PassiveName(node) or translate(savedName or ""))
+	local stats = { }
+	russian.WithStatContext("passive", function()
+		for index, line in ipairs(savedStats or { }) do
+			stats[index] = lowerCyr(translate(line))
+		end
+	end)
+	node.sd = stats
+	local ok, result = pcall(treeMatchSearch, self, build, node)
+	self.searchParams, node.dn, node.sd = savedParams, savedName, savedStats
+	if not ok then
+		error(result, 0)
+	end
+	return result
 end
 
 -- ============================================================ непереведённые строки

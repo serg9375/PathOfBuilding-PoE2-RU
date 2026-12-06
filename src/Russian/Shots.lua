@@ -138,6 +138,62 @@ local function script()
 		return viewerDraw(self, b, viewPort, ...)
 	end
 
+	-- Аудит узлов (POB_RU_AUDIT_NODES=<файл "метка<TAB>stringId">): размеры подсказок всех узлов настоящими
+	-- метриками шрифта (measure.tsv) и снимки подсказок перечисленных узлов. Затем выход.
+	if os.getenv("POB_RU_AUDIT_NODES") then
+		try(function()
+			build.viewMode = "TREE"
+			wait(20)
+			local byString = { }
+			for id, node in pairs(build.spec.nodes) do
+				if type(id) == "number" then
+					node.finalModList = node.finalModList or node.modList
+					byString[node.iname or ""] = node
+				end
+			end
+			local sw, sh = GetScreenSize()
+			local f = io.open(outDir .. "/measure.tsv", "w")
+			f:write("stringId\ttype\tw\th\tlines\tmaxLine\tscreenW\tscreenH\twidest\n")
+			for sid, node in pairs(byString) do
+				local tt = new("Tooltip")
+				tt:Tooltip()
+				local ok, err = pcall(viewer.AddNodeTooltip, viewer, tt, node, build, 0)
+				if ok then
+					local w, h = tt:GetSize()
+					local maxLine, widest = 0, ""
+					for _, l in ipairs(tt.lines) do
+						if l.text then
+							local lw = DrawStringWidth(l.size, l.font, l.text)
+							if lw > maxLine then maxLine, widest = lw, l.text end
+						end
+					end
+					f:write(sid, "\t", node.type, "\t", string.format("%.0f\t%.0f\t%d\t%.0f", w, h, #tt.lines, maxLine), "\t", sw, "\t", sh, "\t", (widest:gsub("[\t\r\n]", " ")), "\n")
+				else
+					f:write(sid, "\t", node.type, "\terr ", tostring(err):gsub("[\t\r\n]", " "), "\n")
+				end
+			end
+			f:close()
+			log("measure: готово")
+			for line in io.lines(os.getenv("POB_RU_AUDIT_NODES")) do
+				local label, sid = line:match("^([^\t]+)\t(.+)$")
+				local node = sid and byString[sid]
+				if node and treeView then
+					viewer:Focus(node.x, node.y, treeView, build)
+					fakeX, fakeY = -100, -100
+					wait(6)
+					hover(treeView.x + treeView.width / 2, treeView.y + treeView.height / 2, 8)
+					shot(label)
+					fakeX, fakeY = -100, -100
+				else
+					log("нет узла %s", tostring(sid))
+				end
+			end
+		end)
+		log("готово")
+		Exit()
+		return
+	end
+
 	local function view(mode, label)
 		fakeX, fakeY = -100, -100
 		build.viewMode = mode
