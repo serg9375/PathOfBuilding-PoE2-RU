@@ -1,0 +1,127 @@
+kind	scenes	first_scene	path	en	ru	detail
+ENGLISH	1	list/popup-path		^7User settings path cannot be loaded: Access denied\\nCurrent Path: C:/does/not/exist/Path of Building/\\nIf this location is managed by OneDrive, navigate to that folder and manually try\\nto open Settings.xml in a text editor before re-opening Path of Building\\nOtherwise, specify a new location for your Settings.xml:	^7Не удаётся загрузить путь к пользовательским настройкам: Отказано в доступе\\nТекущий путь: C:/does/not/exist/Path of Building/\\nЕсли это расположение управляется OneDrive, откройте эту папку и вручную попробуйте\\nоткрыть Settings.xml в текстовом редакторе, прежде чем снова запускать Path of Building\\nИначе укажите новое расположение для вашего Settings.xml:	OneDrive
+ENGLISH	1	main/about-help-1		^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	src,Data,TimelessJewelData
+ENGLISH	3	skills/gemlist		^0Rhoa Mount	^0Rhoa Mount	Rhoa,Mount
+ENGLISH	1	skills/gemlist-slot2		^0Brutus' Brain	^0Brutus' Brain	Brutus',Brain
+ENGLISH	18	items/default		^xFFFF77Vortex Guide, Obliterator Bow	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
+ENGLISH	18	items/default		^xFFFF77Grim Crest, Ancestral Tiara	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
+ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Vile Robe	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
+ENGLISH	18	items/default		^xFFFF77Hate Goad, Sekhema Sandals	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
+ENGLISH	18	items/default		^xFFFF77Grim Medallion, Solar Amulet	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Breach Ring	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
+ENGLISH	18	items/default		^xFFFF77Grim Hold, Topaz Ring	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Sapphire	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
+ENGLISH	18	items/default		^xFFFF77Dragon Prism, Time-Lost Emerald	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	Critical,Quiver
+ENGLISH	18	items/default		^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	Poison,Quiver
+ENGLISH	18	items/default		^xFFFF77+4 Chaos Bow, Лук фанатика	^xFFFF77+4 Chaos Bow, Лук фанатика	Chaos,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Bow, Двойной лук	^xFFFF77+4 Elemental Bow, Двойной лук	Elemental,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Bow, Лук стража	^xFFFF77+4 Elemental Bow, Лук стража	Elemental,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Bow, Лук зачинщика	^xFFFF77+4 Elemental Bow, Лук зачинщика	Elemental,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Elemental Spear, Копьё с шипами	^xFFFF77+4 Elemental Spear, Копьё с шипами	Elemental,Spear
+ENGLISH	18	items/default		^xFFFF77+4 Minion Sceptre, Гремящий скипетр	^xFFFF77+4 Minion Sceptre, Гремящий скипетр	Minion,Sceptre
+ENGLISH	18	items/default		^xFFFF77+4 Physical Bow, Двойной лук	^xFFFF77+4 Physical Bow, Двойной лук	Physical,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Physical Bow, Лук стража	^xFFFF77+4 Physical Bow, Лук стража	Physical,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Physical Bow, Лук зачинщика	^xFFFF77+4 Physical Bow, Лук зачинщика	Physical,Bow
+ENGLISH	18	items/default		^xFFFF77+4 Physical Spear, Копьё с шипами	^xFFFF77+4 Physical Spear, Копьё с шипами	Physical,Spear
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Самострел опустошения	^xFFFF77+6 Elemental Crossbow, Самострел опустошения	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Гибкий самострел	^xFFFF77+6 Elemental Crossbow, Гибкий самострел	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Двойной самострел	^xFFFF77+6 Elemental Crossbow, Двойной самострел	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Осадный самострел	^xFFFF77+6 Elemental Crossbow, Осадный самострел	Elemental,Crossbow
+ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Сапфир	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
+ENGLISH	18	items/default		^xFFFF77Dragon Prism, Утерянный изумруд	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Grim Crest, Фамильная тиара	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
+ENGLISH	18	items/default		^xFFFF77Grim Medallion, Солнечный амулет	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Кольцо Разлома	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
+ENGLISH	18	items/default		^xFFFF77Grim Hold, Кольцо с топазом	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	18	items/default		^xFFFF77Hate Goad, Сандалии Сехемы	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
+ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Нечестивое облачение	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
+ENGLISH	18	items/default		^xFFFF77Vortex Guide, Лук изничтожителя	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
+TIP_ENGLISH	15	items/default/tip:tab.1		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vortex,Guide
+TIP_ENGLISH	15	items/default/tip:tab.1		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
+TIP_ENGLISH	15	items/default/tip:tab.1		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge
+TIP_ENGLISH	15	items/default/tip:tab.105		^xFFFF77Empyrean Stone^7	^xFFFF77Empyrean Stone^7	Empyrean,Stone
+TIP_ENGLISH	15	items/default/tip:tab.110		^xFFFF77Dragon Prism^7	^xFFFF77Dragon Prism^7	Dragon,Prism
+TIP_ENGLISH	15	items/default/tip:tab.110		^x8888FFNotable Passive Skills in Radius also grant 10% increased Critical Damage Bonus for^7	^x8888FFNotable Passive Skills in Radius also grant 10% increased Critical Damage Bonus for^7	Notable,Passive,Skills,in,Radius,also,grant,increased,Critical,Damage,Bonus,for
+TIP_ENGLISH	15	items/default/tip:tab.110		^x8888FFSmall Passive Skills in Radius also grant 2% increased Damage with Spears^7	^x8888FFSmall Passive Skills in Radius also grant 2% increased Damage with Spears^7	Small,Passive,Skills,in,Radius,also,grant,increased,Damage,with,Spears
+TIP_ENGLISH	15	items/default/tip:tab.110		^x8888FFSmall Passive Skills in Radius also grant 2% increased Elemental Damage^7	^x8888FFSmall Passive Skills in Radius also grant 2% increased Elemental Damage^7	Small,Passive,Skills,in,Radius,also,grant,increased,Elemental,Damage
+TIP_ENGLISH	15	items/default/tip:tab.29		^xFFFF77Grim Crest^7	^xFFFF77Grim Crest^7	Grim,Crest
+TIP_ENGLISH	15	items/default/tip:tab.36		^xFFFF77Oblivion Suit^7	^xFFFF77Oblivion Suit^7	Oblivion,Suit
+TIP_ENGLISH	15	items/default/tip:tab.43		^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	reduced,Slowing,Potency,of,Debuffs,on,You,Not,supported,in
+TIP_ENGLISH	15	items/default/tip:tab.43		^xF05050yet)^7	^xF05050yet)^7	yet
+TIP_ENGLISH	15	items/default/tip:tab.50		^xFFFF77Hate Goad^7	^xFFFF77Hate Goad^7	Hate,Goad
+TIP_ENGLISH	15	items/default/tip:tab.57		^xFFFF77Grim Medallion^7	^xFFFF77Grim Medallion^7	Grim,Medallion
+TIP_ENGLISH	15	items/default/tip:tab.58		^xFFFF77Morbid Gyre^7	^xFFFF77Morbid Gyre^7	Morbid,Gyre
+TIP_ENGLISH	15	items/default/tip:tab.65		^xFFFF77Grim Hold^7	^xFFFF77Grim Hold^7	Grim,Hold
+ENGLISH	2	items/list-hover		^xFFFF77Empyrean Stone^7	^xFFFF77Empyrean Stone^7	Empyrean,Stone
+ENGLISH	2	items/list-hover		(заменяет Dragon Prism, Утерянный изумруд)	(заменяет Dragon Prism, Утерянный изумруд)	Dragon,Prism
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.110		Inc/red	Inc/red	Inc,red
+TIP_ENGLISH	4	items/display-1-Jewel/tip:tab.110		^7^xFFFF77Grim Medallion, Solar Amulet	^7^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.57		^8Next 0.1m breakpoint: 12% increased AoE / a 9% more AoE multiplier	^8Next 0.1m breakpoint: 12% increased AoE / a 9% more AoE multiplier	Next,breakpoint,increased,AoE,more,AoE,multiplier
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.57		^8Previous 0.1m breakpoint: 46% reduced AoE / a 32% less AoE multiplier	^8Previous 0.1m breakpoint: 46% reduced AoE / a 32% less AoE multiplier	Previous,breakpoint,reduced,AoE,less,AoE,multiplier
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.57		^745% increased	^745% increased	increased
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.65		^7^xFFFF77Vortex Guide, Obliterator Bow	^7^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		= 4,644 ^8maximum survivable enemy damage (approximate)	= 4,644 ^8maximum survivable enemy damage (approximate)	maximum,survivable,enemy,damage,approximate
+TIP_ENGLISH	6	items/display-1-Jewel/tip:tab.86		 4,490 ^x88FFFFEnergy Shield ^7(0 remaining)	 4,490 ^x88FFFFЭнергетический щит ^7(0 remaining)	remaining
+TIP_ENGLISH	6	items/display-1-Jewel/tip:tab.86		 1 ^xE05030Life ^7(0 remaining)	 1 ^xE05030Здоровье ^7(0 remaining)	remaining
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^71% as Cold	^71% as Cold	as,Cold
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^71% as Lightning	^71% as Lightning	as,Lightning
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^794% as Physical	^794% as Physical	as,Physical
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.86		^71% as Fire	^71% as Fire	as,Fire
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.87		= 9,980 ^8maximum survivable enemy damage	= 9,980 ^8maximum survivable enemy damage	maximum,survivable,enemy,damage
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.87		^7100% as Fire	^7100% as Fire	as,Fire
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.88		= 16,039 ^8maximum survivable enemy damage	= 16,039 ^8maximum survivable enemy damage	maximum,survivable,enemy,damage
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.88		^7100% as Cold	^7100% as Cold	as,Cold
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.89		= inf ^8maximum survivable enemy damage	= inf ^8maximum survivable enemy damage	maximum,survivable,enemy,damage
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.89		 0 ^xE05030Life ^7(1 remaining)	 0 ^xE05030Здоровье ^7(1 remaining)	remaining
+TIP_ENGLISH	2	items/display-1-Jewel/tip:tab.89		^7100% as Chaos	^7100% as Chaos	as,Chaos
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		27.8 ^8(base)	27.8 ^8(base)	base
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		x 1.40 ^8(increased/reduced)	x 1.40 ^8(increased/reduced)	increased,reduced
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		^7+0.04 per 1 Mana, Condition: Not No Inherent Mana Regen	^7+0.04 per 1 Mana, Condition: Not No Inherent Mana Regen	per,Mana,Condition,Not,No,Inherent,Mana,Regen
+TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		^7^xFFFF77Grim Hold, Topaz Ring	^7^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	1	items/display-2-Helmet		^xFFFF77Grim Crest^7	^xFFFF77Grim Crest^7	Grim,Crest
+ENGLISH	1	items/display-3-Gloves		^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	reduced,Slowing,Potency,of,Debuffs,on,You,Not,supported,in
+ENGLISH	1	items/display-3-Gloves		^xF05050yet)^7	^xF05050yet)^7	yet
+ENGLISH	1	items/display-4-Amulet		^xFFFF77Grim Medallion^7	^xFFFF77Grim Medallion^7	Grim,Medallion
+ENGLISH	1	items/display-5-Ring		^xFFFF77Morbid Gyre^7	^xFFFF77Morbid Gyre^7	Morbid,Gyre
+ENGLISH	1	items/display-5-Ring		(заменяет Grim Hold, Кольцо с топазом)	(заменяет Grim Hold, Кольцо с топазом)	Grim,Hold
+ENGLISH	1	items/display-7-Boots		^xFFFF77Hate Goad^7	^xFFFF77Hate Goad^7	Hate,Goad
+ENGLISH	1	items/display-9-Body_Armour		^xFFFF77Oblivion Suit^7	^xFFFF77Oblivion Suit^7	Oblivion,Suit
+ENGLISH	1	items/display-10-Bow		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vortex,Guide
+ENGLISH	1	items/display-10-Bow		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
+ENGLISH	1	items/display-10-Bow		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge
+ENGLISH	1	items/popup-edit-text		Headhunter	Headhunter	Headhunter
+ENGLISH	1	items/popup-edit-text		Heavy Belt	Heavy Belt	Heavy,Belt
+ENGLISH	1	items/popup-edit-text		Charm Slots: 2	Charm Slots: 2	Charm,Slots
+ENGLISH	1	items/popup-edit-text		Unique ID: f7bd6ee0c31e4adf450ee1f41e8732cc091777f8f97a7ddce4e328b1ecca117f	Unique ID: f7bd6ee0c31e4adf450ee1f41e8732cc091777f8f97a7ddce4e328b1ecca117f	Unique,bd,ee,adf,ee,cc,ddce,ecca
+ENGLISH	1	items/popup-edit-text		Item Level: 82	Item Level: 82	Item,Level
+ENGLISH	1	items/popup-edit-text		LevelReq: 50	LevelReq: 50	LevelReq
+ENGLISH	1	items/popup-edit-text		Implicits: 4	Implicits: 4	Implicits
+ENGLISH	1	items/popup-edit-text		{enchant}18% increased Evasion Rating	{enchant}18% increased Evasion Rating	enchant,increased,Evasion,Rating
+ENGLISH	1	items/popup-edit-text		{enchant}15% increased maximum Energy Shield	{enchant}15% increased maximum Energy Shield	enchant,increased,maximum,Energy,Shield
+ENGLISH	1	items/popup-edit-text		29% increased Stun Threshold	29% increased Stun Threshold	increased,Stun,Threshold
+ENGLISH	1	items/popup-edit-text		Has 2 Charm Slots	Has 2 Charm Slots	Has,Charm,Slots
+ENGLISH	1	items/popup-edit-text		+44 to maximum Life	+44 to maximum Life	to,maximum,Life
+ENGLISH	1	items/popup-edit-text		+36 to Strength	+36 to Strength	to,Strength
+ENGLISH	1	items/popup-edit-text		+23 to Dexterity	+23 to Dexterity	to,Dexterity
+ENGLISH	1	items/popup-edit-text		When you kill a Rare monster, you gain its Modifiers for 60 seconds	When you kill a Rare monster, you gain its Modifiers for 60 seconds	When,you,kill,Rare,monster,you,gain,its,Modifiers,for,seconds
+ENGLISH	1	items/popup-edit-text		Twice Corrupted	Twice Corrupted	Twice,Corrupted
+ENGLISH	1	items/popup-anoint		^xB8DAF1Adamant Recovery	^xB8DAF1Adamant Recovery	Adamant,Recovery
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxContempt	Distilled Contempt	Distilled Contempt	tooltipText: Distilled,Contempt
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxDespair	Distilled Despair	Distilled Despair	tooltipText: Distilled,Despair
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxDisgust	Distilled Disgust	Distilled Disgust	tooltipText: Distilled,Disgust
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxEnvy	Distilled Envy	Distilled Envy	tooltipText: Distilled,Envy
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxFear	Distilled Fear	Distilled Fear	tooltipText: Distilled,Fear
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxFerocity	Distilled Ferocity	Distilled Ferocity	tooltipText: Distilled,Ferocity
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxGreed	Distilled Greed	Distilled Greed	tooltipText: Distilled,Greed
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxGuilt	Distilled Guilt	Distilled Guilt	tooltipText: Distilled,Guilt
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxIre	Distilled Ire	Distilled Ire	tooltipText: Distilled,Ire
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxIsolation	Distilled Isolation	Distilled Isolation	tooltipText: Distilled,Isolation
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxMelancholy	Distilled Melancholy	Distilled Melancholy	tooltipText: Distilled,Melancholy
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxParanoia	Distilled Paranoia	Distilled Paranoia	tooltipText: Distilled,Paranoia
+ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxSuffering	Distilled Suffering	Distilled Suffering	tooltipText: Distilled,Suffering
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^xFFFF30Вариант: Cast on Elemental Ailment (7 variants)^7	^xFFFF30Вариант: Cast on Elemental Ailment (7 variants)^7	Cast,on,Elemental,Ailment,variants
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^x8888FFДарует умение: Level (1-20) Cast on Elemental Ailment^7	^x8888FFДарует умение: Level (1-20) Cast on Elemental Ailment^7	Level,Cast,on,Elemental,Ailment
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^x80A080Подсказка: Hold Shift to display a tooltip for the granted skill.^7	^x80A080Подсказка: Hold Shift to display a tooltip for the granted skill.^7	Hold,to,display,tooltip,for,the,granted,skill
+TIP_ENGLISH	1	items/popup-craft/tip:popup.base		(заменяет Grim Medallion, Солнечный амулет)	(заменяет Grim Medallion, Солнечный амулет)	Grim,Medallion
+ENGLISH	5	config/static-labels		Default	Default	Default
