@@ -50,3 +50,9 @@ runtime/SimpleGraphic/Screenshots
 
 .emmyrc.json
 .luarc.json
+
+# Russian fork local files
+ru/local.json
+ru/cache/
+ru/tools/node_modules/
+__pycache__/
