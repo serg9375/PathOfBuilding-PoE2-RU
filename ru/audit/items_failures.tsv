@@ -1,0 +1,321 @@
+kind	key	check	line	en	ru	detail
+gem	Metadata/Items/Gems/SkillGemAlchemistsBoon	english	9	34% of recovery from your Flasks is also	34% восстановления от ваших Flasks также	Flasks
+gem	Metadata/Items/Gems/SkillGemAncestralCry	sign	16	Consumes all Endurance Charges to increase Warcry duration by 50% per charge (Not supported in PoB yet)	+50% увеличение длительности боевого клича за каждый поглощенный заряд выносливости (Пока не поддерживается в PoB)	[('', '50')] vs [('+', '50')]
+gem	Metadata/Items/Gems/SkillGemAncestralCry	sign	32	Fires 3 Molten Projectiles	Выпускает расплавленных снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemAnimusExchange	english	8	Sacrifices up to 800 Life (Not supported in PoB yet)	Sacrifices вплоть до 800 здоровья (Пока не поддерживается в PoB)	Sacrifices
+gem	Metadata/Items/Gems/SkillGemArc	sign	11	Chains 9 times	+9 удара(-ов) по цепи	[('', '9')] vs [('+', '9')]
+gem	Metadata/Items/Gems/SkillGemArtilleryBallista	english	14	Ballista Bolt	Ballista Bolt	Ballista
+gem	Metadata/Items/Gems/SkillGemArtilleryBallista	sign	19	Pins Enemies as though dealing 600% more Damage	Пригвождает врагов, как если бы по ним было нанесено на +600% больше урона	[('', '600')] vs [('+', '600')]
+gem	Metadata/Items/Gems/SkillGemArtilleryBallista	name	0	Artillery Ballista	Артиллерийская баллиста	Осадная баллиста
+gem	Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles	sign	8	Maximum 8 Corpse Beetles	+8 к максимуму трупных жуков	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemAscendancyElementalExpression	english	9	Triggers Fiery Explosion, Arcing Bolt, or Icy Wave on Melee Critical Hit (Not supported in PoB yet)	Вызывает срабатывание огненного взрыва, дугового заряда или морозной волны при критическом ударе в [Melee|ближнем бою (Пока не поддерживается в PoB)	Melee
+gem	Metadata/Items/Gems/SkillGemAscendancyElementalExpression	sign	18	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemAscendancyElementalExpression	sign	22	Chains 7 times	+7 удара(-ов) по цепи	[('', '7')] vs [('+', '7')]
+gem	Metadata/Items/Gems/SkillGemAscendancyMomentOfVulnerability	sign	12	98% of damage dealt to temporal visages is also dealt to the original targets (Not supported in PoB yet)	+98% наносимого разорванным временем ликам урона также наносится изначальным целям (Пока не поддерживается в PoB)	[('', '98')] vs [('+', '98')]
+gem	Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn	numbers	8	Attacks with Ruzhan's Zealotry when you use a	Атакует Рвением Ружана с перезарядкой в 4 секунды когда вы используете наносящее урон умение, накладывая восприимчивость на пораженных врагов	[] vs [('', '4')]
+gem	Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn	english	9	damaging Skill with a 4 second cooldown, inflicting	damaging Skill with a 4 second cooldown, inflicting	damaging
+gem	Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn	english	10	enemies Struck with Exposure	enemies Struck with Exposure	enemies
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	7	Summon an Azmerian Swarm when you kill a target affected by an Elemental Ailment (Not supported in PoB yet)	Summon an Azmerian Swarm when you kill a target affected by an Elemental Ailment (Пока не поддерживается в PoB)	Summon
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	8	10% chance to summon an Azmerian Swarm when you Hit a Rare or Unique target affected by an Elemental Ailment (Not supported in PoB yet)	10% chance to summon an Azmerian Swarm when you Hit a Rare or Unique target affected by an Elemental Ailment (Пока не поддерживается в PoB)	chance
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	9	Maximum 8 Azmerian Swarms	Maximum 8 Azmerian Swarms	Maximum
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	10	Swarms have 100% chance to inflict 1 Faerie Fire on Hit	Swarms have 100% chance to inflict 1 Faerie Fire on Hit	Swarms
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	11	Swarms Convert 100% of Physical Damage to a random Element	Swarms Convert 100% of Physical Damage to a random Element	Swarms
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	13	Swarms have 1% increased Attack Speed	Swarms have 1% increased Attack Speed	Swarms
+gem	Metadata/Items/Gems/SkillGemAzmerianSwarm	english	15	Swarms deal 30% more Damage with Hits for each type of Elemental Ailment on target	Swarms deal 30% more Damage with Hits for each type of Elemental Ailment on target	Swarms
+gem	Metadata/Items/Gems/SkillGemBallLightning	sign	13	Bolts target enemies within 1.8 metres	Болты выбирают в цель врагов в радиусе +1.8 м	[('', '1.8')] vs [('+', '1.8')]
+gem	Metadata/Items/Gems/SkillGemBallLightning	sign	21	Ignited Ground radius is 0.9 metres	+0.9 м к радиусу подожженной земли	[('', '0.9')] vs [('+', '0.9')]
+gem	Metadata/Items/Gems/SkillGemBarbsSupport	english	9	Deal your thorns damage.	Deal your thorns damage.	Deal
+gem	Metadata/Items/Gems/SkillGemBarbsSupportThree	english	9	Deal twice your thorns damage.	Deal twice your thorns damage.	Deal
+gem	Metadata/Items/Gems/SkillGemBarbsSupportTwo	english	9	Deal your thorns damage.	Deal your thorns damage.	Deal
+gem	Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport	english	6	When you Freeze a target with Supported Skills, for each 2 Rage you have, you and Allies in your Presence gain 1% of Damage as Cold Damage for 15 seconds (Not supported in PoB yet)	Когда вы замораживаете цель усиленными умениями, вы и союзники in your присутствии в течение 15 секунд(-ы) наносите 1% урона в виде урона от холода за каждые 2 единицы свирепости у вас (Пока не поддерживается в PoB)	in
+gem	Metadata/Items/Gems/SkillGemBitterDead	sign	9	Transforms up to 7 Corpses (Not supported in PoB yet)	+7 преобразуемых трупа(-ов) (Пока не поддерживается в PoB)	[('', '7')] vs [('+', '7')]
+gem	Metadata/Items/Gems/SkillGemBlinkReservation	sign	14	Teleports 4.9 metres (Not supported in PoB yet)	Переносит на +4.9 м (Пока не поддерживается в PoB)	[('', '4.9')] vs [('+', '4.9')]
+gem	Metadata/Items/Gems/SkillGemBloodHunt	english	15	Enemies lose Life equal to 25% of Consumed Blood Loss (Not supported in PoB yet)	Enemies lose Life equal to 25% of Consumed Blood Loss (Пока не поддерживается в PoB)	Enemies
+gem	Metadata/Items/Gems/SkillGemBloodhoundsMark	english	26	effect based on the percentage of target's	effect based on the percentage of target's	effect
+gem	Metadata/Items/Gems/SkillGemBloodhoundsMark	english	27	Heavy Stun buildup caused by Blood Loss (Not supported in PoB yet)	Heavy Stun buildup caused by Blood Loss (Пока не поддерживается в PoB)	Heavy
+gem	Metadata/Items/Gems/SkillGemBoneCage	sign	12	Pins Enemies as though dealing 50% more Damage	Пригвождает врагов, как если бы по ним было нанесено на +50% больше урона	[('', '50')] vs [('+', '50')]
+gem	Metadata/Items/Gems/SkillGemBurningRunesSupport	sign	13	Ignited Ground radius is 2 metres	+2 м к радиусу подожженной земли	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemCadenceSupport	numbers	7	Supported Skills are unusable for 10 seconds after being used 6 or more times within four seconds (Not supported in PoB yet)	Усиленные умения становятся недоступными на 10 секунд(-ы) после того, как в течение 4 секунд они будут использованы 6 или более раз(-а) (Пока не поддерживается в PoB)	[('', '10'), ('', '6')] vs [('', '10'), ('', '4'), ('', '6')]
+gem	Metadata/Items/Gems/SkillGemCastOnMeleeStun	english	8	Gains 200 Energy per enemy Power when you Stun an enemy with a Melee Hit (Not supported in PoB yet)	Получает 200 энергии за уровень угрозы врага, когда вы Stun|оглушаете] врага ударом в ближнем бою (Пока не поддерживается в PoB)	Stun
+gem	Metadata/Items/Gems/SkillGemCathasBrillianceSupport	english	6	Supports skills which create Companions, causing enemies near them to be Blinded and Ignited. The damage of the Ignite is based on the Life of the supported Minion.	Усиливает умения, создающие компаньонов, ослепляя и поджигая врагов рядом с ними. Урон, наносимый поджогом, основывается на здоровье усиленного Minion|приспешника].	Minion
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupport	numbers	7	Supported Skills deal 20% more Attack Damage to	Усиленные умения наносят на 20% больше урона от атак по врагам в радиусе 1 м от вас, уменьшая этот бонус до нуля на расстоянии 3.5 м и далее	[('', '20')] vs [('', '20'), ('', '1'), ('', '3.5')]
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupport	english	8	enemies within 1 metre of you, scaling down to	enemies within 1 metre of you, scaling down to	enemies
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupport	english	9	no bonus at 3.5 metres or further	no bonus at 3.5 metres or further	no
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupportTwo	numbers	7	Supported Skills deal 30% more Attack Damage to	Усиленные умения наносят на 30% больше урона от атак по врагам в радиусе 1 м от вас, уменьшая этот бонус до нуля на расстоянии 3.5 м и далее	[('', '30')] vs [('', '30'), ('', '1'), ('', '3.5')]
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupportTwo	english	8	enemies within 1 metre of you, scaling down to	enemies within 1 metre of you, scaling down to	enemies
+gem	Metadata/Items/Gems/SkillGemCloseCombatSupportTwo	english	9	no bonus at 3.5 metres or further	no bonus at 3.5 metres or further	no
+gem	Metadata/Items/Gems/SkillGemClusterGrenade	sign	24	Fires 18 Projectiles	Выпускает снарядов: +18	[('', '18')] vs [('+', '18')]
+gem	Metadata/Items/Gems/SkillGemCoilingBolts	sign	13	Projectiles Split towards 2 targets	Снаряды разделяются в направлении +2 целей	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemCoilingBolts	sign	20	Projectiles Split towards 2 targets	Снаряды разделяются в направлении +2 целей	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemConductiveRunes	sign	10	Runes arm after 0.4 seconds (Not supported in PoB yet)	+0.4 секунд(-ы) к времени подготовки (Пока не поддерживается в PoB)	[('', '0.4')] vs [('+', '0.4')]
+gem	Metadata/Items/Gems/SkillGemConductiveRunes	sign	12	Runes detonate 0.3 seconds after activation (Not supported in PoB yet)	+0.3 секунд(-ы) к времени активации (Пока не поддерживается в PoB)	[('', '0.3')] vs [('+', '0.3')]
+gem	Metadata/Items/Gems/SkillGemContagion	english	11	Debuff deals 100% more Damage for each	Debuff deals 100% more Damage for each	Debuff
+gem	Metadata/Items/Gems/SkillGemContagion	english	12	time it has spread, up to 300% (Not supported in PoB yet)	time it has spread, up to 300% (Пока не поддерживается в PoB)	time
+gem	Metadata/Items/Gems/SkillGemCorpseCloud	numbers	10	Poisons enemies as though dealing Chaos damage equal to 10% of Corpse's maximum Life	Отравляет врагов как при нанесении урона хаосом в размере10% от максимума здоровья трупа	[('', '10')] vs []
+gem	Metadata/Items/Gems/SkillGemCullTheWeak	english	13	Normal and Magic monsters grant 1 Frenzy Charge	Normal and Magic monsters grant 1 Frenzy Charge	Normal
+gem	Metadata/Items/Gems/SkillGemCullTheWeak	english	14	Rare monsters grant 2 Frenzy Charges	Rare monsters grant 2 Frenzy Charges	Rare
+gem	Metadata/Items/Gems/SkillGemCullTheWeak	english	15	Unique monsters grant 3 Frenzy Charges (Not supported in PoB yet)	Unique monsters grant 3 Frenzy Charges (Пока не поддерживается в PoB)	Unique
+gem	Metadata/Items/Gems/SkillGemDeadlyCurrentSupport	sign	14	Chains 6 times	+6 удара(-ов) по цепи	[('', '6')] vs [('+', '6')]
+gem	Metadata/Items/Gems/SkillGemDelayedReactionSupport	english	8	Hazards created by Supported Skills trigger at	Hazards created by Supported Skills trigger at	Hazards
+gem	Metadata/Items/Gems/SkillGemDelayedReactionSupport	english	9	the end of their duration (Not supported in PoB yet)	the end of their duration (Пока не поддерживается в PoB)	the
+gem	Metadata/Items/Gems/SkillGemDetonateMinion	sign	8	Deals additional Fire damage equal to 8% of Minion's maximum Life (Not supported in PoB yet)	Наносит дополнительный урон от огня, равный +8% от максимума здоровья приспешника (Пока не поддерживается в PoB)	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemDetonatingArrow	english	13	Gain 120% of Damage as extra Fire Damage per Stage	Gain 120% of Damage as extra Fire Damage per Stage	Gain
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	sign	11	5% more Damage for each previous Ember fired in sequence (Not supported in PoB yet)	Угли наносят на +5% больше урона за каждый предыдущий последовательно выпущенный уголь (Пока не поддерживается в PoB)	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	english	14	Modifiers to number of Projectiles instead	Modifiers to number of Projectiles instead	Modifiers
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	english	15	apply to number of Embers accumulated (Not supported in PoB yet)	apply to number of Embers accumulated (Пока не поддерживается в PoB)	apply
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	sign	18	5% more Damage for each previous Ember fired in sequence (Not supported in PoB yet)	Угли наносят на +5% больше урона за каждый предыдущий последовательно выпущенный уголь (Пока не поддерживается в PoB)	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	sign	22	Chains 4 times	+4 удара(-ов) по цепи	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemEmberFusillade	sign	23	5% more Damage for each previous Ember fired in sequence (Not supported in PoB yet)	Угли наносят на +5% больше урона за каждый предыдущий последовательно выпущенный уголь (Пока не поддерживается в PoB)	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemEmpoweredSparksSupport	sign	15	Fires 4 Projectiles	Выпускает снарядов: +4	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemEscapeShot	sign	21	Fires 11 Projectiles	Выпускает снарядов: +11	[('', '11')] vs [('+', '11')]
+gem	Metadata/Items/Gems/SkillGemEternalMarch	numbers	8	Spends up to 853 Runic Ward to Revive Minions with total maximum Life equal to 20 times the Runic Ward spent (Not supported in PoB yet)	Тратит вплоть до 853 рунического барьера для возрождения (Пока не поддерживается в PoB)	[('', '853'), ('', '20')] vs [('', '853')]
+gem	Metadata/Items/Gems/SkillGemExplodingPoisonToad	numbers	11	100% chance to Poison on Hit	Всегда отравляет при нанесении удара	[('', '100')] vs []
+gem	Metadata/Items/Gems/SkillGemExplosiveSpear	sign	25	Explosion length is 5.9 metres	+5.9 м к длине взрыва	[('', '5.9')] vs [('+', '5.9')]
+gem	Metadata/Items/Gems/SkillGemExplosiveSpear	sign	27	Ignited Ground radius is 2 metres	+2 м к радиусу подожженной земли	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemExsanguinate	sign	11	Chains 2 times	+2 удара(-ов) по цепи	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemFarCombatSupport	numbers	7	Supported Skills deal 25% more Attack Damage to	Усиленные умения наносят на 25% больше урона от атак по врагам в радиусе 1 м от вас, уменьшая этот бонус до нуля на расстоянии 3.5 м и далее	[('', '25')] vs [('', '25'), ('', '1'), ('', '3.5')]
+gem	Metadata/Items/Gems/SkillGemFarCombatSupport	english	8	enemies further than 7 metres from you, scaling down to	enemies further than 7 metres from you, scaling down to	enemies
+gem	Metadata/Items/Gems/SkillGemFarCombatSupport	english	9	no bonus at 3.5 metres or closer	no bonus at 3.5 metres or closer	no
+gem	Metadata/Items/Gems/SkillGemFarCombatSupportTwo	numbers	7	Supported Skills deal 35% more Attack Damage to	Усиленные умения наносят на 35% больше урона от атак по врагам в радиусе 1 м от вас, уменьшая этот бонус до нуля на расстоянии 3.5 м и далее	[('', '35')] vs [('', '35'), ('', '1'), ('', '3.5')]
+gem	Metadata/Items/Gems/SkillGemFarCombatSupportTwo	english	8	enemies further than 7 metres from you, scaling down to	enemies further than 7 metres from you, scaling down to	enemies
+gem	Metadata/Items/Gems/SkillGemFarCombatSupportTwo	english	9	no bonus at 3.5 metres or closer	no bonus at 3.5 metres or closer	no
+gem	Metadata/Items/Gems/SkillGemFeastOfFlesh	sign	9	Consumes up to 5 Corpses (Not supported in PoB yet)	Поглощаемых трупов: +5 (Пока не поддерживается в PoB)	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemFerocitySupport	english	4	Supports Skills that you use yourself. Supported Skills will consume a Frenzy Charge on use if possible, and will gain significant Skill Speed if they do, but cannot generate Frenzy Charges. Cannot Support Skills which consume Frenzy Charges.	Усиливает умения, которые вы используете самостоятельно. Усиленные умения поглотят заряд ярости при использовании, если возможно, и в этом случае приобретут существенно повышенную [SkillSpeed|скорость умений. Усиленные умения не могут вырабатывать заряды ярости. Не может усиливать умения, поглощающие заряды ярости.	SkillSpeed
+gem	Metadata/Items/Gems/SkillGemFireball	sign	19	Fires 12 Projectiles	Выпускает снарядов: +12	[('', '12')] vs [('+', '12')]
+gem	Metadata/Items/Gems/SkillGemFlameWall	sign	14	Wall length is 6.9 metres (Not supported in PoB yet)	+6.9 м к длине стены (Пока не поддерживается в PoB)	[('', '6.9')] vs [('+', '6.9')]
+gem	Metadata/Items/Gems/SkillGemFlameWall	sign	18	Wall length is 6.9 metres (Not supported in PoB yet)	+6.9 м к длине стены (Пока не поддерживается в PoB)	[('', '6.9')] vs [('+', '6.9')]
+gem	Metadata/Items/Gems/SkillGemFragmentsOfThePast	sign	15	Triggers Ice Fragments every 0.5 seconds (Not supported in PoB yet)	Выпускает куски льда каждые +0.5 секунд(-ы) (Пока не поддерживается в PoB)	[('', '0.5')] vs [('+', '0.5')]
+gem	Metadata/Items/Gems/SkillGemFragmentsOfThePast	sign	21	Fires 2 Projectiles	Выпускает снарядов: +2	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemFreezingMark	sign	12	Hits against Marked enemy cause 35% more Freeze buildup	Удары по помеченным врагам накапливают на +35% больше шкалы заморозки	[('', '35')] vs [('+', '35')]
+gem	Metadata/Items/Gems/SkillGemFreezingShards	sign	11	Fires 5 Projectiles	Выпускает снарядов: +5	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemFrostBomb	numbers	14	Initially applies 20% Elemental Exposure and 2% Exposure per pulse, up to a maximum of 50% (Not supported in PoB yet)	+50% к максимально накладываемой восприимчивости к стихиям (Пока не поддерживается в PoB)	[('', '20'), ('', '2'), ('', '50')] vs [('+', '50')]
+gem	Metadata/Items/Gems/SkillGemFrostDarts	sign	13	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemFrozenSpiteSupport	sign	14	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemFulmination	sign	9	Additional Hits deal 71% less damage	Дополнительные удары наносят на -71% больше урона	[('', '71')] vs [('-', '71')]
+gem	Metadata/Items/Gems/SkillGemFulmination	english	10	Additional Hits convert 100% of Physical and	Additional Hits convert 100% of Physical and	Additional
+gem	Metadata/Items/Gems/SkillGemFulmination	english	11	Elemental damage to Lightning (Not supported in PoB yet)	Elemental damage to Lightning (Пока не поддерживается в PoB)	Elemental
+gem	Metadata/Items/Gems/SkillGemFuturePast	english	7	Grants each of Hindsight, Foresight, and	Grants each of Hindsight, Foresight, and	Grants
+gem	Metadata/Items/Gems/SkillGemFuturePast	english	8	Sight Beyond Sight, in sequence	Sight Beyond Sight, in sequence	Sight
+gem	Metadata/Items/Gems/SkillGemFuturePast	english	9	Hindsight lasts for a 20 second duration	Hindsight lasts for a 20 second duration	Hindsight
+gem	Metadata/Items/Gems/SkillGemFuturePast	english	10	Foresight prevents Dodge Roll from Avoiding Hits and lasts until immediately before you are Hit while Dodge Rolling	Foresight prevents Dodge Roll from Avoiding Hits and lasts until immediately before you are Hit while Dodge Rolling	Foresight
+gem	Metadata/Items/Gems/SkillGemFuturePast	english	11	Sight Beyond Sight makes you unable to die and lasts for a 5.9 second duration	Sight Beyond Sight makes you unable to die and lasts for a 5.9 second duration	Sight
+gem	Metadata/Items/Gems/SkillGemFuturePast	english	12	Fully recover Life when you gain Sight Beyond Sight	Fully recover Life when you gain Sight Beyond Sight	Fully
+gem	Metadata/Items/Gems/SkillGemGalvanicField	sign	13	Chains 3 times	+3 удара(-ов) по цепи	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemGalvanicShards	sign	10	1 Bolt loaded per clip	Болтов в обойме: +1	[('', '1')] vs [('+', '1')]
+gem	Metadata/Items/Gems/SkillGemGlacialBolt	numbers	23	Wall lasts 8 seconds	Длительность стены 8 - 1 секунд(-ы)	[('', '8')] vs [('', '8'), ('', '1')]
+gem	Metadata/Items/Gems/SkillGemGlacialLance	sign	27	Explosion length is 2.6 metres	+2.6 м к длине взрыва	[('', '2.6')] vs [('+', '2.6')]
+gem	Metadata/Items/Gems/SkillGemGrimPillars	sign	12	Creation radius is 4 metres	+4 м к радиусу взрыва	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemGrimPillars	sign	13	Creates 8 Grim Pillars (Not supported in PoB yet)	Создает +8 Мрачных столпа (Пока не поддерживается в PoB)	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemHandOfChayula	sign	15	100% increased duration of socketed Curses	+100% увеличение длительности проклятий	[('', '100')] vs [('+', '100')]
+gem	Metadata/Items/Gems/SkillGemHandOfChayula	sign	16	29% increased Effect of Socketed Marks	+29% усиление эффекта размещенных меток	[('', '29')] vs [('+', '29')]
+gem	Metadata/Items/Gems/SkillGemHeartOfIce	numbers	8	Chills enemies in your Presence as though dealing 888 to 1332 Cold damage	Охлаждает врагов в вашем присутствии как при нанесении от 888 до1332 урона от холода	[('', '888'), ('', '1332')] vs [('', '888')]
+gem	Metadata/Items/Gems/SkillGemHeraldOfBlood	sign	16	Deals 15% of exploded enemy's Blood Loss	Наносит +15% от кровопотери взорванного врага	[('', '15')] vs [('+', '15')]
+gem	Metadata/Items/Gems/SkillGemHighVelocityRounds	english	20	Applies Riven Armour on Hit	Applies Riven Armour on Hit	Applies
+gem	Metadata/Items/Gems/SkillGemHighVelocityRounds	english	21	Riven Armour has 5 second duration, or until Fully	Riven Armour has 5 second duration, or until Fully	Riven
+gem	Metadata/Items/Gems/SkillGemHighVelocityRounds	english	22	Broken Armour is removed	Broken Armour is removed	Broken
+gem	Metadata/Items/Gems/SkillGemHisFoulEmergence	sign	15	Withering Ground duration is 8 seconds	+8 секунд(-ы) к длительности истощающей земли	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemHollowFocus	sign	9	Bells appear within 3 metre radius of you	+3 м к радиусу появления колоколов	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemHollowShell	numbers	8	Pulse spends 100% of your Runic Ward to grant Allies	Пульс дарует дополнительную оборону в размере	[('', '100')] vs []
+gem	Metadata/Items/Gems/SkillGemIceFragments	sign	9	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemIceShot	sign	17	Fires 11 Projectiles	Выпускает снарядов: +11	[('', '11')] vs [('+', '11')]
+gem	Metadata/Items/Gems/SkillGemIceTippedArrows	sign	18	Fires 5 Projectiles	Выпускает снарядов: +5	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemIcestorm	english	18	which Freeze is Consumed (Not supported in PoB yet)	which Freeze is Consumed (Пока не поддерживается в PoB)	which
+gem	Metadata/Items/Gems/SkillGemIncendiaryShot	english	20	gain 100% more Ignite Magnitude (Not supported in PoB yet)	gain 100% more Ignite Magnitude (Пока не поддерживается в PoB)	gain
+gem	Metadata/Items/Gems/SkillGemIncendiaryShot	sign	23	30% increased Ignite duration for each Fragment in a single hit (Not supported in PoB yet)	+30% увеличение длительности поджога за каждый осколок в одном ударе (Пока не поддерживается в PoB)	[('', '30')] vs [('+', '30')]
+gem	Metadata/Items/Gems/SkillGemIncinerate	sign	14	Can store up to 5 seconds of fuel (Not supported in PoB yet)	Может накапливать топлива на +5 секунд(-ы) (Пока не поддерживается в PoB)	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemInevitableAgony	sign	9	Initial cast radius is 3.1 metres	+3.1 м к изначальному радиусу сотворения	[('', '3.1')] vs [('+', '3.1')]
+gem	Metadata/Items/Gems/SkillGemInfernalLegionSupport	english	6	Supports skills which create Minions which can be damaged, causing them and enemies near them to Ignite. The damage of the Ignite is based on the Life of the supported Minion.	Усиливает умения, создающие приспешников, которым можно нанести урон. Приспешники и враги рядом с ними поджигаются. Урон, наносимый поджогом, основывается на здоровье усиленного Minion|приспешника].	Minion
+gem	Metadata/Items/Gems/SkillGemInfernalLegionSupportThree	english	7	Supports skills which create Minions which can be damaged, causing them and enemies near them to Ignite. The damage of the Ignite is based on the Life of the supported Minion.	Усиливает умения, создающие приспешников, которым можно нанести урон. Приспешники и враги рядом с ними поджигаются. Урон, наносимый поджогом, основывается на здоровье усиленного Minion|приспешника].	Minion
+gem	Metadata/Items/Gems/SkillGemInfernalLegionSupportTwo	english	6	Supports skills which create Minions which can be damaged, causing them and enemies near them to Ignite. The damage of the Ignite is based on the Life of the supported Minion.	Усиливает умения, создающие приспешников, которым можно нанести урон. Приспешники и враги рядом с ними поджигаются. Урон, наносимый поджогом, основывается на здоровье усиленного Minion|приспешника].	Minion
+gem	Metadata/Items/Gems/SkillGemInfernallCry	numbers	19	Deals 10% more Fire Damage per 1 Power of exploding Corpse (Not supported in PoB yet)	Наносит на 10% больше урона от огня за каждую единицу силы взорванного трупа (Пока не поддерживается в PoB)	[('', '10'), ('', '1')] vs [('', '10')]
+gem	Metadata/Items/Gems/SkillGemKillingPalm	english	14	Normal and Magic monsters grant 1 Power Charge	Normal and Magic monsters grant 1 Power Charge	Normal
+gem	Metadata/Items/Gems/SkillGemKillingPalm	english	15	Rare monsters grant 2 Power Charges	Rare monsters grant 2 Power Charges	Rare
+gem	Metadata/Items/Gems/SkillGemKillingPalm	english	16	Unique monsters grant 3 Power Charges (Not supported in PoB yet)	Unique monsters grant 3 Power Charges (Пока не поддерживается в PoB)	Unique
+gem	Metadata/Items/Gems/SkillGemLightningArrow	sign	15	Fires beams at up to 4 additional Enemies near the target	Выпускает лучи во вплоть до +4 дополнительных врагов рядом с целью	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemLightningArrow	sign	18	Chains 2 times	+2 удара(-ов) по цепи	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemLightningSpear	english	17	Modifiers to the number of Projectiles fired only affect	Modifiers to the number of Projectiles fired only affect	Modifiers
+gem	Metadata/Items/Gems/SkillGemLightningSpear	english	18	the maximum number of lightning bolt Projectiles	the maximum number of lightning bolt Projectiles	the
+gem	Metadata/Items/Gems/SkillGemLightningSpear	sign	25	Fires 5 bolts	Выпускает снарядов: +5	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemLivingLightningSupport	sign	11	Chains 3 times	+3 удара(-ов) по цепи	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemLivingLightningSupportTwo	sign	15	Chains 3 times	+3 удара(-ов) по цепи	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemMagmaBarrier	sign	11	Grants 25% increased Block chance	+25% увеличение шанса блока	[('', '25')] vs [('+', '25')]
+gem	Metadata/Items/Gems/SkillGemMagneticSalvo	sign	14	Fires up to 8 missiles	Выпускает максимум снарядов: +8	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemManaTempest	sign	12	Empowered Spells Gain 78% of damage as Lightning Damage	Улучшенные чары наносят +78% от урона в виде урона от молнии	[('', '78')] vs [('+', '78')]
+gem	Metadata/Items/Gems/SkillGemMidnightStar	english	12	Consumes 10 Arctic Petals to create 5 Ice Crystals when able (Not supported in PoB yet)	Consumes 10 Arctic Petals to create 5 Ice Crystals when able (Пока не поддерживается в PoB)	Consumes
+gem	Metadata/Items/Gems/SkillGemMirageArcher	sign	14	Mirage duration is 6 seconds	+6 секунд(-ы) к длительности иллюзии	[('', '6')] vs [('+', '6')]
+gem	Metadata/Items/Gems/SkillGemMirageDeadeye	sign	12	Mirage duration is 5 seconds	+5 секунд(-ы) к длительности иллюзии	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemMirrorOfRefraction	sign	9	Projectiles which shatter Mirrors are copied 7 times	Раскалывающие зеркала снаряды копируются +7 раз(-а)	[('', '7')] vs [('+', '7')]
+gem	Metadata/Items/Gems/SkillGemMoltenBlast	sign	23	Fires 8 Projectiles	Выпускает снарядов: +8	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemMoltenShower	sign	10	Fires 4 Projectiles	Выпускает снарядов: +4	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemOilBarrage	sign	12	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemOilBarrage	sign	30	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemOilBarrage	english	37	continue Channelling (Not supported in PoB yet)	continue Channelling (Пока не поддерживается в PoB)	continue
+gem	Metadata/Items/Gems/SkillGemOrbOfStorms	sign	11	Chains 5 times	+5 удара(-ов) по цепи	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemOverreachSupport	numbers	7	Supported Skills have 80% less Accuracy Rating against Enemies within two metres	На 80% меньше меткости для усиленных умений по врагам в радиусе 2 м	[('', '80')] vs [('', '80'), ('', '2')]
+gem	Metadata/Items/Gems/SkillGemParry	sign	14	Parried Debuff duration is 2 seconds	+2 к дополнительной длительности отрицательного эффекта Парирован	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemPinnacleOfPower	sign	8	15% more Elemental Damage per Power Charge Consumed	На +15% больше стихийного урона за каждый поглощенный заряд энергии	[('', '15')] vs [('+', '15')]
+gem	Metadata/Items/Gems/SkillGemPinnacleOfPower	english	9	Buff causes all Elemental Damage to Contribute to Flammability and Ignite Magnitudes, Shock chance, and Freeze buildup	Положительный эффект заставляет весь стихийный урон влиять на силу Горючести and поджога, шанс наложения шока и накопление шкалы заморозки	and
+gem	Metadata/Items/Gems/SkillGemPlasmaBlast	sign	10	1 Bolt loaded per clip	Болтов в обойме: +1	[('', '1')] vs [('+', '1')]
+gem	Metadata/Items/Gems/SkillGemPursuitSupport	numbers	6	Supports Melee Attacks. Supported Skills deal more Melee damage if you have struck with a Projectile Attack Hit in the last eight seconds, but cannot themselves deal Projectile Damage.	Усиливает атаки ближнего боя. Усиленные умения наносят больше урона в ближнем бою, если за последние 8 секунд вы наносили удар атакой снарядами, но сами не могут наносить урон снарядами.	[] vs [('', '8')]
+gem	Metadata/Items/Gems/SkillGemPursuitSupport	numbers	7	Supported Skills deal 20% more Melee Damage if you have Damaged an Enemy with a Projectile Attack Hit in the last eight seconds	Усиленные умения наносят на 20% больше урона в ближнем бою, если за последние 8 секунд наносили удар врагу снарядами от атак	[('', '20')] vs [('', '20'), ('', '8')]
+gem	Metadata/Items/Gems/SkillGemPursuitSupportThree	numbers	6	Supports Melee Attacks. Supported Skills deal more Melee damage if you have struck with a Projectile Attack Hit in the last two seconds, but cannot themselves deal Projectile Damage.	Усиливает атаки ближнего боя. Усиленные умения наносят больше урона в ближнем бою, если за последние 2 секунды вы наносили удар атакой снарядами, но сами не могут наносить урон снарядами.	[] vs [('', '2')]
+gem	Metadata/Items/Gems/SkillGemPursuitSupportTwo	numbers	6	Supports Melee Attacks. Supported Skills deal more Melee damage if you have struck with a Projectile Attack Hit in the last eight seconds, but cannot themselves deal Projectile Damage.	Усиливает атаки ближнего боя. Усиленные умения наносят больше урона в ближнем бою, если за последние 8 секунд вы наносили удар атакой снарядами, но сами не могут наносить урон снарядами.	[] vs [('', '8')]
+gem	Metadata/Items/Gems/SkillGemPursuitSupportTwo	numbers	7	Supported Skills deal 25% more Melee Damage if you have Damaged an Enemy with a Projectile Attack Hit in the last eight seconds	Усиленные умения наносят на 25% больше урона в ближнем бою, если за последние 8 секунд наносили удар врагу снарядами от атак	[('', '25')] vs [('', '25'), ('', '8')]
+gem	Metadata/Items/Gems/SkillGemRapidCastingSupportThree	numbers	7	Supported Skills have 10% increased Cast Speed for each different Spell you've Cast in the last eight seconds	10% повышение скорости сотворения чар усиленными умениями за каждые отдельные чары, которые вы сотворяли за последние 8 секунд	[('', '10')] vs [('', '10'), ('', '8')]
+gem	Metadata/Items/Gems/SkillGemRapidShot	sign	10	100 Bolts loaded per clip	Болтов в обойме: +100	[('', '100')] vs [('+', '100')]
+gem	Metadata/Items/Gems/SkillGemRavenousSwarm	sign	9	Swarms Attack enemies within 4 metre radius of you	+4 м радиусу атаки роя	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemRefutation	sign	13	5% more Stun Threshold while Buff is active per 10 Runic Ward spent (Not supported in PoB yet)	На +5% больше порога оглушения за каждые 10 рунического барьера пока активен положительный эффект (Пока не поддерживается в PoB)	[('', '5'), ('', '10')] vs [('+', '5'), ('', '10')]
+gem	Metadata/Items/Gems/SkillGemRefutation	sign	15	Parried Debuff duration is 3.9 seconds	+3.9 к дополнительной длительности отрицательного эффекта Парирован	[('', '3.9')] vs [('+', '3.9')]
+gem	Metadata/Items/Gems/SkillGemRemnantPotencySupport	english	7	Remnants from Supported Skills have	Remnants from Supported Skills have	Remnants
+gem	Metadata/Items/Gems/SkillGemRemnantPotencySupportThree	english	8	Remnants from Supported Skills have	Remnants from Supported Skills have	Remnants
+gem	Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo	english	8	Remnants from Supported Skills have	Remnants from Supported Skills have	Remnants
+gem	Metadata/Items/Gems/SkillGemRemnantsOfKalguur	numbers	9	50% chance to spawn a Remnant on Stunning an Enemy, no more than once every 3 seconds (Not supported in PoB yet)	+50% шанс породить сгусток при оглушении врага (Пока не поддерживается в PoB)	[('', '50'), ('', '3')] vs [('+', '50')]
+gem	Metadata/Items/Gems/SkillGemRetreatSupport	numbers	7	Supports Skills which create Projectiles. Supported Skills deal more damage with Projectiles if you have struck with a Melee Hit in the last eight seconds, but cannot themselves deal Melee Damage.	Усиливает умения, создающие снаряды. Усиленные умения наносят больше урона снарядами, если за последние 8 секунд вы наносили удар в ближнем бою, но сами не могут наносить урон ближнего боя.	[] vs [('', '8')]
+gem	Metadata/Items/Gems/SkillGemRetreatSupport	client_no_ru	9	Supported Skills deal 20% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last 8 seconds	Supported Skills deal 20% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last 8 seconds	Supported
+gem	Metadata/Items/Gems/SkillGemRetreatSupportThree	numbers	7	Supports Skills which create Projectiles. Supported Skills deal more damage with Projectiles if you have struck with a Melee Hit in the last two seconds, but cannot themselves deal Melee Damage.	Усиливает умения, создающие снаряды. Усиленные умения наносят больше урона снарядами, если за последние 2 секунды вы наносили удар в ближнем бою, но сами не могут наносить урон ближнего боя.	[] vs [('', '2')]
+gem	Metadata/Items/Gems/SkillGemRetreatSupportThree	client_no_ru	9	Supported Skills deal 30% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last 2 seconds	Supported Skills deal 30% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last 2 seconds	Supported
+gem	Metadata/Items/Gems/SkillGemRetreatSupportTwo	numbers	7	Supports Skills which create Projectiles. Supported Skills deal more damage with Projectiles if you have struck with a Melee Hit in the last eight seconds, but cannot themselves deal Melee Damage.	Усиливает умения, создающие снаряды. Усиленные умения наносят больше урона снарядами, если за последние 8 секунд вы наносили удар в ближнем бою, но сами не могут наносить урон ближнего боя.	[] vs [('', '8')]
+gem	Metadata/Items/Gems/SkillGemRetreatSupportTwo	client_no_ru	9	Supported Skills deal 25% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last 8 seconds	Supported Skills deal 25% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last 8 seconds	Supported
+gem	Metadata/Items/Gems/SkillGemRipSupport	english	8	Supported Skills create a Blood Remnant when dealing a killing blow to a Bleeding Enemy	Supported Skills create a Blood Remnant when dealing a killing blow to a Bleeding Enemy	Supported
+gem	Metadata/Items/Gems/SkillGemRollingMagma	sign	12	Chains 5 times	+5 удара(-ов) по цепи	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemRuneforgedBladesSupport	sign	8	Fires 7 Projectiles	Выпускает снарядов: +7	[('', '7')] vs [('+', '7')]
+gem	Metadata/Items/Gems/SkillGemRunicReprieve	sign	11	Requires at least 20% of maximum Runic Ward to be able to use this Skill (Not supported in PoB yet)	Требует +20% от максимума рунического барьера для возможности использовать это умение (Пока не поддерживается в PoB)	[('', '20')] vs [('+', '20')]
+gem	Metadata/Items/Gems/SkillGemSacrifice	english	10	Skills can use your undead Reviving Minions in	Skills can use your undead Reviving Minions in	Skills
+gem	Metadata/Items/Gems/SkillGemSacrifice	english	11	place of Corpses	place of Corpses	place
+gem	Metadata/Items/Gems/SkillGemSacrifice	english	12	Minions Revive 40% more slowly	Minions Revive 40% more slowly	Minions
+gem	Metadata/Items/Gems/SkillGemSalvoSupport	english	7	Supported Skills gain a Seal every 1 second (Not supported in PoB yet)	Усиленные умения получают [Seal|] печать каждую 1 секунду (Пока не поддерживается в PoB)	Seal
+gem	Metadata/Items/Gems/SkillGemSavageFury	english	9	Gain 1 Fury on Attack Hit, no	Gain 1 Fury on Attack Hit, no	Gain
+gem	Metadata/Items/Gems/SkillGemSavageFury	english	10	more than once per Skill use (Not supported in PoB yet)	more than once per Skill use (Пока не поддерживается в PoB)	more
+gem	Metadata/Items/Gems/SkillGemScatteringCalamity	sign	11	Chains 4 times	+4 удара(-ов) по цепи	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemScatteringCalamity	english	15	Modifiers to number of Projectiles instead	Modifiers to number of Projectiles instead	Modifiers
+gem	Metadata/Items/Gems/SkillGemScatteringCalamity	english	16	apply to number of Wellsprites accumulated (Not supported in PoB yet)	apply to number of Wellsprites accumulated (Пока не поддерживается в PoB)	apply
+gem	Metadata/Items/Gems/SkillGemScatteringCalamity	sign	17	10% more Damage for each previous Wellsprite fired in sequence (Not supported in PoB yet)	На +10% больше урона за каждого последовательно выпущенного до этого искрящегося духа (Пока не поддерживается в PoB)	[('', '10')] vs [('+', '10')]
+gem	Metadata/Items/Gems/SkillGemScatteringCalamity	sign	20	10% more Damage for each previous Ember fired in sequence (Not supported in PoB yet)	Угли наносят на +10% больше урона за каждый предыдущий последовательно выпущенный уголь (Пока не поддерживается в PoB)	[('', '10')] vs [('+', '10')]
+gem	Metadata/Items/Gems/SkillGemScavengedPlating	sign	9	Scavenged Plating duration is 8 seconds	+8 секунд(-ы) к длительности Переработанной брони	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemSeismicCry	name	0	Seismic Cry	Сейсм. клич	Сейсмический клич
+gem	Metadata/Items/Gems/SkillGemShardScavenger	numbers	10	Instantly reloads your Crossbow and restores one cooldown use for your Grenades upon Consuming	Мгновенно перезаряжает ваш самострел и восстанавливает 1 заряд для ваших гранат при поглощении	[] vs [('', '1')]
+gem	Metadata/Items/Gems/SkillGemShieldWall	sign	16	Explosion length is 4 metres	+4 м к длине взрыва	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemShockburstRounds	sign	11	19 Bolts loaded per clip	Болтов в обойме: +19	[('', '19')] vs [('+', '19')]
+gem	Metadata/Items/Gems/SkillGemShockingLeapSupport	english	7	Supported Skills create Shocked Ground for 4 seconds when they Critically Hit, no more than once per Skill use	Усиленные умения создают заряженную землю на 4 секунд(-ы) при нанесении ими Critically Hit, но не чаще одного раза за использование умения	Critically
+gem	Metadata/Items/Gems/SkillGemShockingRiftSupport	english	7	On Shocking an enemy where there are at least 3	On Shocking an enemy where there are at least 3	On
+gem	Metadata/Items/Gems/SkillGemShockingRiftSupport	english	8	Shocked enemies within 4 metres that are not already	Shocked enemies within 4 metres that are not already	Shocked
+gem	Metadata/Items/Gems/SkillGemShockingRiftSupport	english	9	in a Shocking Rift, Supported Skills Consume Shock of	in a Shocking Rift, Supported Skills Consume Shock of	in
+gem	Metadata/Items/Gems/SkillGemShockingRiftSupport	english	10	all enemies within 4 metres to trigger Shocking Rift (Not supported in PoB yet)	all enemies within 4 metres to trigger Shocking Rift (Пока не поддерживается в PoB)	all
+gem	Metadata/Items/Gems/SkillGemSiegeBallista	sign	18	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemSiegeBallista	sign	23	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemSiegeCascade	sign	18	100% more damage against Immobilised enemies	На +100% больше урона по обездвиженным врагам	[('', '100')] vs [('+', '100')]
+gem	Metadata/Items/Gems/SkillGemSiegeCascade	sign	23	100% more damage against Immobilised enemies	На +100% больше урона по обездвиженным врагам	[('', '100')] vs [('+', '100')]
+gem	Metadata/Items/Gems/SkillGemSiphonElements	sign	10	5% chance per Power to spawn a Cold Remnant on	+5% шанс создать сгусток холода при заморозке цели за каждый	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemSiphonElements	sign	12	5% chance to spawn a Fire Remnant on	+5% шанс создать сгусток холода при	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemSiphonElements	sign	14	5% chance to spawn a Lightning Remnant on	+5% шанс создать сгусток молнии при	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemSkeletalWarrior	name	0	Skeletal Warrior	Приспешник скелет-воин	Скелет-снайпер
+gem	Metadata/Items/Gems/SkillGemSorceryWard	numbers	9	Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 32,000	размере +30% от вашей брони и уклонения	[('', '30'), ('', '32')] vs [('+', '30')]
+gem	Metadata/Items/Gems/SkillGemSpark	sign	12	Fires 9 Projectiles	Выпускает снарядов: +9	[('', '9')] vs [('+', '9')]
+gem	Metadata/Items/Gems/SkillGemSpearOfSolaris	sign	24	Ignited Ground radius is 2 metres	+2 м к радиусу подожженной земли	[('', '2')] vs [('+', '2')]
+gem	Metadata/Items/Gems/SkillGemStoicismSupport	numbers	6	Supported Skills gain 1% more Damage	Усиленные умения наносят на 1% больше урона за каждую секунду, вплоть до 20% Этот бонус урона обнуляется, если вы использовали кувырок или умение смещения	[('', '1')] vs [('', '1'), ('', '20')]
+gem	Metadata/Items/Gems/SkillGemStoicismSupport	english	7	every second, up to 20%	every second, up to 20%	every
+gem	Metadata/Items/Gems/SkillGemStoicismSupport	english	8	This Damage Bonus resets if you	This Damage Bonus resets if you	This
+gem	Metadata/Items/Gems/SkillGemStoicismSupport	english	9	Dodge Roll or use a Travel Skill	Dodge Roll or use a Travel Skill	Dodge
+gem	Metadata/Items/Gems/SkillGemStoicismSupportTwo	numbers	6	Supported Skills gain 2% more Damage	Усиленные умения наносят на 2% больше урона за каждую секунду, вплоть до 20% Этот бонус урона обнуляется, если вы использовали кувырок или умение смещения	[('', '2')] vs [('', '2'), ('', '20')]
+gem	Metadata/Items/Gems/SkillGemStoicismSupportTwo	english	7	every second, up to 20%	every second, up to 20%	every
+gem	Metadata/Items/Gems/SkillGemStoicismSupportTwo	english	8	This Damage Bonus resets if you	This Damage Bonus resets if you	This
+gem	Metadata/Items/Gems/SkillGemStoicismSupportTwo	english	9	Dodge Roll or use a Travel Skill	Dodge Roll or use a Travel Skill	Dodge
+gem	Metadata/Items/Gems/SkillGemStormLance	sign	33	Fires 16 bolts (Not supported in PoB yet)	Выпускает снарядов: +16 (Пока не поддерживается в PoB)	[('', '16')] vs [('+', '16')]
+gem	Metadata/Items/Gems/SkillGemStormWave	sign	14	Wave width is 1 metre	+1 м к ширине волны	[('', '1')] vs [('+', '1')]
+gem	Metadata/Items/Gems/SkillGemStormblastBolts	sign	10	5 Bolts loaded per clip	Болтов в обойме: +5	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemSummonBeast	name	0	Tamed Companion	Приручённый компаньон	Компаньон: {0}
+gem	Metadata/Items/Gems/SkillGemSummonSpectre	name	0	Summon Spectre	Призыв призрака	Призрак: {0}
+gem	Metadata/Items/Gems/SkillGemSunder	english	16	Inflicts Sundered Armour on hitting	Inflicts Sundered Armour on hitting	Inflicts
+gem	Metadata/Items/Gems/SkillGemSunder	english	17	Fully Armour Broken targets, causing 20% additional	Fully Armour Broken targets, causing 20% additional	Fully
+gem	Metadata/Items/Gems/SkillGemSunder	english	18	increased Physical damage taken (Not supported in PoB yet)	increased Physical damage taken (Пока не поддерживается в PoB)	increased
+gem	Metadata/Items/Gems/SkillGemSuperchargedSlam	english	15	Channelling ends 1 second after reaching maximum Stages	Channelling ends 1 second after reaching maximum Stages	Channelling
+gem	Metadata/Items/Gems/SkillGemSuperchargedSlam	english	16	Releases 1 Aftershock per Stage	Releases 1 Aftershock per Stage	Releases
+gem	Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree	numbers	6	Supports any skill that deals damage, causing effects with a duration of one second or less to deal more non-Ailment damage over time.	Усиливает любое умение, наносящее урон. Эффекты, длящиеся 1 секунду или меньше, наносят больше постепенного урона не от состояний.	[] vs [('', '1')]
+gem	Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree	numbers	7	Supported Skills deal 50% more non-Ailment damage over time if their duration is less than one second	Усиленные умения наносят на 50% больше постепенного урона от не-состояний, если его длительность меньше 1 секунды	[('', '50')] vs [('', '50'), ('', '1')]
+gem	Metadata/Items/Gems/SkillGemTameBeast	numbers	11	Tamed Beast retains up to four monster modifiers when summoned (Not supported in PoB yet)	Приручённый зверь сохраняет вплоть до 4 свойств монстра при призыве (Пока не поддерживается в PoB)	[] vs [('', '4')]
+gem	Metadata/Items/Gems/SkillGemTempestBell	sign	15	Bell is destroyed after 10 Hits (Not supported in PoB yet)	Колокол разрушается после +10 ударов (Пока не поддерживается в PoB)	[('', '10')] vs [('+', '10')]
+gem	Metadata/Items/Gems/SkillGemTempestBell	numbers	22	30% more Area of Effect per 0.1 metres of	На 30% больше области действия за каждые	[('', '30'), ('', '0.1')] vs [('', '30')]
+gem	Metadata/Items/Gems/SkillGemTempestBell	numbers	23	Knockback the triggering Hit would have caused (Not supported in PoB yet)	0.1 м отбрасывания, которое мог вызвать удар (Пока не поддерживается в PoB)	[] vs [('', '0.1')]
+gem	Metadata/Items/Gems/SkillGemTheStarsAnswer	sign	13	Starfall creates a large star every 15 times Triggered (Not supported in PoB yet)	Требуется активаций Звездопада для большой звезды: +15 (Пока не поддерживается в PoB)	[('', '15')] vs [('+', '15')]
+gem	Metadata/Items/Gems/SkillGemTornado	sign	15	Limit 1 Tornado (Not supported in PoB yet)	+1 к лимиту Торнадо (Пока не поддерживается в PoB)	[('', '1')] vs [('+', '1')]
+gem	Metadata/Items/Gems/SkillGemTornadoShot	sign	17	Limit 1 Tornado (Not supported in PoB yet)	+1 к лимиту Торнадо (Пока не поддерживается в PoB)	[('', '1')] vs [('+', '1')]
+gem	Metadata/Items/Gems/SkillGemToxicGrenade	sign	20	Gains 20% more Radius per second, up to a maximum of 80% (Not supported in PoB yet)	Получает на +20% больше радиуса в секунду, вплоть до максимума в +80% (Пока не поддерживается в PoB)	[('', '20'), ('', '80')] vs [('+', '20'), ('+', '80')]
+gem	Metadata/Items/Gems/SkillGemToxicGrowth	sign	14	Fires 5 Pustules	Выпускает пустул: +5	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemToxicGrowth	sign	15	Limit 5 pustules (Not supported in PoB yet)	+5 к лимиту пустул (Пока не поддерживается в PoB)	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemTrinity	sign	9	6% more Elemental Damage per 30 Affinity of any type	На +6% больше урона от стихий за каждые 30 родства любого типа	[('', '6'), ('', '30')] vs [('+', '6'), ('', '30')]
+gem	Metadata/Items/Gems/SkillGemUhtredsRiteSupport	numbers	6	Supported Skills grant Overflowing Chalice when used, for 1 second per 1 second of their cooldown (Not supported in PoB yet)	Усиленные умения даруют эффект Переполненной чаши при использовании на 1 секунду за каждую секунду их времени перезарядки (Пока не поддерживается в PoB)	[('', '1'), ('', '1')] vs [('', '1')]
+gem	Metadata/Items/Gems/SkillGemUniqueAtziriHerald	sign	12	Deals 25% of exploded enemy's Blood Loss	Наносит +25% от кровопотери взорванного врага	[('', '25')] vs [('+', '25')]
+gem	Metadata/Items/Gems/SkillGemValakosCharge	sign	15	Chains 5 times	+5 удара(-ов) по цепи	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemValakosCharge	name	0	Valako's Charge	Раж Валако	Натиск Валако
+gem	Metadata/Items/Gems/SkillGemVanguardSupport	numbers	7	Gain 2 Guard per ten Strength when you Stun an Enemy	Получает 2 обороны за каждые 10 силы, когда вы оглушаете врага	[('', '2')] vs [('', '2'), ('', '10')]
+gem	Metadata/Items/Gems/SkillGemVanguardSupport	numbers	8	Gain an additional 4 Guard per ten Strength if Heavily Stunning	Получает дополнительно 4 обороны за каждые 10 силы, когда вы сильно оглушаете врага	[('', '4')] vs [('', '4'), ('', '10')]
+gem	Metadata/Items/Gems/SkillGemVanguardSupportTwo	numbers	7	Gain 2 Guard per ten Strength when you Stun an Enemy	Получает 2 обороны за каждые 10 силы, когда вы оглушаете врага	[('', '2')] vs [('', '2'), ('', '10')]
+gem	Metadata/Items/Gems/SkillGemVanguardSupportTwo	numbers	8	Gain an additional 6 Guard per ten Strength if Heavily Stunning	Получает дополнительно 6 обороны за каждые 10 силы, когда вы сильно оглушаете врага	[('', '6')] vs [('', '6'), ('', '10')]
+gem	Metadata/Items/Gems/SkillGemVaultingImpact	sign	17	Broken Stance is removed after the affected enemy takes 10 Hits (Not supported in PoB yet)	Разбитая стойка удаляется после получения врагом с ней +10 ударов (Пока не поддерживается в PoB)	[('', '10')] vs [('+', '10')]
+gem	Metadata/Items/Gems/SkillGemVerisiumManifestation	sign	13	Limit 10 Summoned Verisium Manifestations (Not supported in PoB yet)	+10 к лимиту проявлений веризия (Пока не поддерживается в PoB)	[('', '10')] vs [('+', '10')]
+gem	Metadata/Items/Gems/SkillGemVerisiumManifestation	sign	14	Manifestation duration is 8 seconds	+8 секунд(-ы) к длительности проявлений	[('', '8')] vs [('+', '8')]
+gem	Metadata/Items/Gems/SkillGemVolcanicEruptionSupport	sign	15	Fires 4 Molten Projectiles	Выпускает расплавленных снарядов: +4	[('', '4')] vs [('+', '4')]
+gem	Metadata/Items/Gems/SkillGemVolcano	sign	21	Fires 5 Projectiles	Выпускает снарядов: +5	[('', '5')] vs [('+', '5')]
+gem	Metadata/Items/Gems/SkillGemVoltaicBarrier	sign	15	Wall length is 6 metres	+6 м к длине стены	[('', '6')] vs [('+', '6')]
+gem	Metadata/Items/Gems/SkillGemVoltaicBarrier	sign	22	Chains 3 times	+3 удара(-ов) по цепи	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemVoltaicBarrier	sign	24	Fires beams at up to 3 additional Enemies near the target (Not supported in PoB yet)	Выпускает лучи во вплоть до +3 дополнительных врагов рядом с целью (Пока не поддерживается в PoB)	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemVoltaicMark	sign	17	Hits against Marked enemy cause 35% increased Electrocute buildup	Удары по помеченному врагу вызывают +35% увеличение накопления шкалы электризации	[('', '35')] vs [('+', '35')]
+gem	Metadata/Items/Gems/SkillGemWalkingCalamity	sign	14	A large Meteor falls every 15 Meteors (Not supported in PoB yet)	-15 к числу падающих метеоритов перед появлением большого метеорита (Пока не поддерживается в PoB)	[('', '15')] vs [('-', '15')]
+gem	Metadata/Items/Gems/SkillGemWalkingCalamity	sign	22	Buff grants 30% of damage Gained as Fire damage (Not supported in PoB yet)	Положительный эффект дарует +30% от наносимого урона в виде урона от огня (Пока не поддерживается в PoB)	[('', '30')] vs [('+', '30')]
+gem	Metadata/Items/Gems/SkillGemWardboundMinions	sign	8	Limit 24 Summoned Wardbound Minions	+24 к лимиту барьерных приспешников	[('', '24')] vs [('+', '24')]
+gem	Metadata/Items/Gems/SkillGemWardboundMinions	sign	10	Minions disperse after casting 6 Spells (Not supported in PoB yet)	+6 сотворений чар перед рассеиванием (Пока не поддерживается в PoB)	[('', '6')] vs [('+', '6')]
+gem	Metadata/Items/Gems/SkillGemWhirlingSlash	sign	18	Collapse deals 150% more damage per additional stage	Схлопывание наносит на +150% больше урона за каждую дополнительную стадию	[('', '150')] vs [('+', '150')]
+gem	Metadata/Items/Gems/SkillGemWhirlwindLance	sign	17	Collapse deals 150% more damage per additional stage	Схлопывание наносит на +150% больше урона за каждую дополнительную стадию	[('', '150')] vs [('+', '150')]
+gem	Metadata/Items/Gems/SkillGemWindDancer	english	13	On being Hit by an Enemy, consume all	On being Hit by an Enemy, consume all	On
+gem	Metadata/Items/Gems/SkillGemWindDancer	english	14	stages to trigger Gale Force	stages to trigger Gale Force	stages
+gem	Metadata/Items/Gems/SkillGemWingBlast	sign	14	15% Surpassing chance to grant a Power Charge on	+15% к превосходящему шансу даровать заряд энергии при сильном	[('', '15')] vs [('+', '15')]
+gem	Metadata/Items/Gems/SkillGemWitheringTouchSupport	english	11	Supported Skills have 1% chance to inflict	Supported Skills have 1% chance to inflict	Supported
+gem	Metadata/Items/Gems/SkillGemWitheringTouchSupport	english	12	Withered on Hit for every 0.57% of enemy	Withered on Hit for every 0.57% of enemy	Withered
+gem	Metadata/Items/Gems/SkillGemWitheringTouchSupport	english	13	Ailment Threshold dealt as Chaos damage	Ailment Threshold dealt as Chaos damage	Ailment
+gem	Metadata/Items/Gems/SkillGemWolfShred	sign	30	Fires 3 Projectiles	Выпускает снарядов: +3	[('', '3')] vs [('+', '3')]
+gem	Metadata/Items/Gems/SkillGemWyvernDevour	english	11	Up to +0.5 seconds to Total	Up to +0.5 seconds to Total	Up
+gem	Metadata/Items/Gems/SkillGemWyvernDevour	english	12	Attack Time based on distance travelled (Not supported in PoB yet)	Attack Time based on distance travelled (Пока не поддерживается в PoB)	Attack
+gem	Metadata/Items/Gems/SkillGemWyvernDevour	numbers	14	Regenerates 337 life per enemy or	Регенерирует 337 здоровья за 1 секунду за	[('', '337')] vs [('', '337'), ('', '1')]
+gem	Metadata/Items/Gems/SkillGemWyvernDevour	numbers	15	Corpse consumed over 1 second (Not supported in PoB yet)	каждого поглощенного врага или труп (Пока не поддерживается в PoB)	[('', '1')] vs []
+unique	Against the Darkness, Time-Lost Diamond	english	2	Variant: Chaos Resistance (23 variants)	Variant: Chaos Resistance (23 variants)	Variant
+unique	Against the Darkness, Time-Lost Diamond	english	7	Small Passive Skills in Radius also grant +(2-3)% to Chaos Resistance	Small Passive Skills in Radius also grant +(2-3)% to Chaos Resistance	Small
+unique	Against the Darkness, Time-Lost Diamond	english	8	Small Passive Skills in Radius also grant +(2-4)% to Cold Resistance	Small Passive Skills in Radius also grant +(2-4)% to Cold Resistance	Small
+unique	Berek's Respite, Two-Stone Ring	english	16	And fled."	And fled."	And
+unique	Briarpatch, Laced Boots	name	0	Briarpatch	Колючие кусты	Терновники
+unique	Controlled Metamorphosis, Diamond	english	3	Variant: Medium Ring	Variant: Medium Ring	Variant
+unique	Cursecarver, Acrid Wand	english	2	Variant: Temporal Chains (5 variants)	Variant: Temporal Chains (5 variants)	Variant
+unique	Darkness Enthroned, Fine Belt	english	2	Variant: Shield (5 variants)	Variant: Shield (5 variants)	Variant
+unique	Flesh Crucible, Diamond	english	2	Variant: (10-20)% less Armour, Evasion and Energy Shield (39 variants)	Variant: (10-20)% less Armour, Evasion and Energy Shield (39 variants)	Variant
+unique	From Nothing, Diamond	english	2	Variant: Everything (QoL Test Variant) (34 variants)	Variant: Everything (QoL Test Variant) (34 variants)	Variant
+unique	Fury of the King, Ashbark Talisman	english	18	Bear Skills Convert 80% of Physical Damage to Fire Damage	Умения медведя преобразуют 80% of физического урона в урон от огня	of
+unique	Gamblesprint, Embossed Boots	numbers	11	Gain 0% to 40% increased Movement Speed at random when Hit, until Hit again	При получении удара дарует случайное повышение скорости передвижения вплоть до 40%, вплоть до получения следующего удара	[('', '0'), ('', '40')] vs [('', '40')]
+unique	Greymake, Brimmed Helm	english	12	Has 4 Augment Sockets (Not supported in PoB yet)	Has 4 Augment Sockets (Пока не поддерживается в PoB)	Has
+unique	Grip of Kulemak, Abyssal Signet	english	2	Variant: Amanamu Abyssal Wasting Doubled Power (92 variants)	Variant: Amanamu Abyssal Wasting Doubled Power (92 variants)	Variant
+unique	Guiding Palm, Shrine Sceptre	english	2	Variant: Lightning (6 variants)	Variant: Lightning (6 variants)	Variant
+unique	Heart of the Well, Diamond	english	2	Variant: Prefix Aggravate Bleed On Attack Hit Chance (73 variants)	Variant: Prefix Aggravate Bleed On Attack Hit Chance (73 variants)	Variant
+unique	Heroic Tragedy, Timeless Jewel	english	2	Variant: Olroth (3 variants)	Variant: Olroth (3 variants)	Variant
+unique	Horns of Bynden, Rusted Greathelm	numbers	10	Every Rage also grants 1% increased Armour	1% увеличение брони за 1 свирепости	[('', '1')] vs [('', '1'), ('', '1')]
+unique	Ingenuity, Utility Belt	name	0	Ingenuity	Изобретательность	Находчивость
+unique	Ironbound, Warden Bow	english	3	Ezomyte Bow	Ezomyte Bow	Ezomyte
+unique	Keeper of the Arc, Spiritbone Crown	name	0	Keeper of the Arc	Хранитель молний	Хранитель свода
+unique	Loreweave, Ornate Ringmail	english	2	Variant: Cracklecreep 1 (96 variants)	Variant: Cracklecreep 1 (96 variants)	Variant
+unique	Mageblood, Utility Belt	english	2	Variant: Legacy of Amethyst (14 variants)	Variant: Legacy of Amethyst (14 variants)	Variant
+unique	Megalomaniac, Diamond	english	2	Variant: Abasement (874 variants)	Variant: Abasement (874 variants)	Variant
+unique	Olrovasara, Torment Club	numbers	17	On Hitting an enemy, gains maximum added Lightning damage equal to (Not supported in PoB yet)	При нанесении удара, на 20 секунд увеличивает наносимый максимум дополнительного (Пока не поддерживается в PoB)	[] vs [('', '20')]
+unique	Olrovasara, Torment Club	numbers	18	the enemy's Power for 20 seconds, up to a total of 500 (Not supported in PoB yet)	урона от молнии на уровень угрозы монстра, вплоть до максимума в 500 (Пока не поддерживается в PoB)	[('', '20'), ('', '500')] vs [('', '500')]
+unique	Prism of Belief, Diamond	english	2	Variant: Wolf Pack (261 variants)	Variant: Wolf Pack (261 variants)	Variant
+unique	Quill Rain, Shortbow	english	2	Ezomyte Bow	Ezomyte Bow	Ezomyte
+unique	Rite of Passage, Golden Charm	english	2	Variant: Cat (9 variants)	Variant: Cat (9 variants)	Variant
+unique	Seeing Stars, Marching Mace	name	0	Seeing Stars	Искры в глазах	Звездочёт
+unique	Split Personality, Ruby	english	2	Variant: Warrior (6 variants)	Variant: Warrior (6 variants)	Variant
+unique	Stone of Lazhwar, Lapis Amulet	english	10	I am not.	I am not.	am
+unique	Sunsplinter, Array Buckler	english	2	Variant: Max Res: 1 Fire, 2 Cold, 3 Lightning (12 variants)	Variant: Max Res: 1 Fire, 2 Cold, 3 Lightning (12 variants)	Variant
+unique	The Bringer of Rain, Decorated Helm	english	16	Has 4 Augment Sockets (Not supported in PoB yet)	Has 4 Augment Sockets (Пока не поддерживается в PoB)	Has
+unique	The Flesh Poppet, Vicious Talisman	english	14	Copy a random Modifier from each enemy in your Presence when (Not supported in PoB yet)	Copy a random Modifier from each enemy in your Presence when (Пока не поддерживается в PoB)	Copy
+unique	The Flesh Poppet, Vicious Talisman	english	15	you Shapeshift to an Animal form (Not supported in PoB yet)	you Shapeshift to an Animal form (Пока не поддерживается в PoB)	you
+unique	The Flesh Poppet, Vicious Talisman	english	16	Modifiers gained this way are lost after 30 seconds or when you next Shapeshift (Not supported in PoB yet)	Modifiers gained this way are lost after 30 seconds or when you next Shapeshift (Пока не поддерживается в PoB)	Modifiers
+unique	The Unborn Lich, Ravenous Staff	english	2	Variant: Elemental Damage and Ailment Duration (12 variants)	Variant: Elemental Damage and Ailment Duration (12 variants)	Variant
+unique	The Vertex, Tribal Mask	english	2	Variant: Skill Gems (3 variants)	Variant: Skill Gems (3 variants)	Variant
+unique	Undying Hate, Timeless Jewel	english	2	Variant: Ulaman (5 variants)	Variant: Ulaman (5 variants)	Variant
+unique	Undying Hate, Timeless Jewel	english	8	Passives in radius are Conquered by the Abyssals	Passives in radius are Conquered by the Abyssals	Passives
+unique	Voices, Sapphire	english	2	Variant: 4 Sinister Sockets (3 variants)	Variant: 4 Sinister Sockets (3 variants)	Variant
