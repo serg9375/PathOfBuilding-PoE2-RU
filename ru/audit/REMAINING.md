@@ -79,3 +79,25 @@
 * `Flask uptime: #% average, #% minimum`
 * `Grants Skill: Level # <умение>`
 * `Passives in radius of <имя> can be Allocated without being connected to your tree`
+
+## Передача от аудитора интерфейса (126 английских строк в интерфейсе)
+
+Исправлено в генераторе и `src/Russian/Init.lua` (отдельный блок "content-handoff rules"): названия редких
+предметов ("Grim Crest" -> "Зловещий гребень": прилагательное и существительное из `words.dat`, согласование по
+роду, таблица `src/Russian/Data/Words.lua` пишется `export_data.py`), "Distilled <эмоция>" ("Очищенный гнев"),
+"Notable/Small Passive Skills in Radius also grant ...", "(N DPS)" -> "(N УВС)", подписи "N% as Cold",
+шаблонные имена предметов PoB ("+4 Elemental Bow"), обрывки "(Not supported in PoB" / "yet)", узел
+"Adamant Recovery" старого дерева, подписи разбора расчётов ("maximum survivable enemy damage", "(N remaining)",
+"(base)", "Inc/red", границы области действия) в `src/Russian/Legacy.lua`. Строки "Variant: ...", "Tip: ...",
+"Grants Skill: Level (1-20) ...", цветовой код `^0` в названии умения уже обрабатывались на этой ветке
+(в ветке аудита интерфейса этих правил нет, поэтому они попали в список).
+
+Не исправляются, причины:
+* `list/popup-path` (окно ошибки загрузчика "User settings path cannot be loaded..."): строка интерфейса,
+  относится к `ru/ui_tr` (файлы ui_* не меняю).
+* `main/about-help-1`: ложное срабатывание, это путь `\src\Data\TimelessJewelData`.
+* `items/popup-edit-text` (Unique ID, LevelReq, Implicits, `{enchant}...`, текст предмета целиком): это сырой текст
+  предмета в формате PoB, который пользователь редактирует и который обратно разбирается по английским ключам;
+  перевод сломал бы разбор.
+* Остальные строки разбора расчётов (`items/display-1-Jewel/tip:*`) закрыты только перечисленными фразами;
+  новые подписи Calcs, не попавшие в аудит, остаются английскими.

@@ -1482,7 +1482,7 @@ version	id	stringId	type	kind	name_en	name_ru	stat_lines	oracle	status	failed_ch
 0_3	23915		Normal	Normal	Critical Damage	Критический урон	1	no-dat-row	OK	
 0_3	23930		Normal	Normal	Elemental Damage	Урон от стихий	1	no-dat-row	OK	
 0_3	23939		Notable	Notable	Glazed Flesh	Просушенная плоть	1	no-dat-row	OK	
-0_3	23940		Notable	Notable	Adamant Recovery	Adamant Recovery	2	no-dat-row	OK	
+0_3	23940		Notable	Notable	Adamant Recovery	Твёрдое восстановление	2	no-dat-row	OK	
 0_3	23961		Normal	Normal	Ailment Threshold and Companion Resistance	Порог наложения состояний и сопротивление компаньонов	2	no-dat-row	OK	
 0_3	23993		Normal	Normal	Physical Damage	Физический урон	1	no-dat-row	OK	
 0_3	23996		Normal	Normal	Ballista Damage	Урон баллист	1	no-dat-row	OK	

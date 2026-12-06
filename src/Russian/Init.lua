@@ -518,6 +518,61 @@ local compositeRules = {
 	end },
 }
 
+-- ==== BEGIN content-handoff rules (ветка ru-audit-content): названия редких предметов, очищенные эмоции и т.п. ====
+local rareName -- название редкого предмета из слов Words.dat ("Grim Crest" -> "Зловещий герб")
+do
+	local words = (function()
+		local ok, data = pcall(LoadModule, "Russian/Data/Words")
+		return ok and type(data) == "table" and data or { adj = { }, noun = { } }
+	end)()
+	-- Род русского названия эмоции (английское "Distilled <Emotion>" -> "Очищенный гнев")
+	local emotionForm = {
+		Contempt = "Очищенное", Despair = "Очищенное", Disgust = "Очищенное", Isolation = "Очищенное", Suffering = "Очищенное",
+		Envy = "Очищенная", Ferocity = "Очищенная", Greed = "Очищенная", Guilt = "Очищенная", Melancholy = "Очищенная",
+		Paranoia = "Очищенная", Fear = "Очищенный", Ire = "Очищенный",
+	}
+	rareName = function(body)
+		local from = 1
+		while true do
+			local space = body:find(" ", from, true)
+			if not space then
+				return nil
+			end
+			local adj, noun = words.adj[body:sub(1, space - 1)], words.noun[body:sub(space + 1)]
+			if adj and noun and adj[noun[2]] then
+				return adj[noun[2]] .. " " .. noun[1]
+			end
+			from = space + 1
+		end
+	end
+	local contentRules = {
+		-- Название редкого предмета: прилагательное (Words, списки 1 и 3) согласуется с родом существительного (список 2)
+		{ "^([%a'%-]+[%a'%- ]*)$", function(body)
+			return rareName(body)
+		end },
+		{ "^Distilled (%a+)$", function(emotion)
+			local form, ru = emotionForm[emotion], names[emotion]
+			return form and ru and (form .. " " .. lowerFirst(ru))
+		end },
+		{ "^(%u%a*) Passive Skills in Radius also grant (.+)$", function(kind, stat)
+			local template = names[kind .. " Passive Skills in Radius also grant {0}"]
+			local ru = template and lookup(stat)
+			return ru and (template:gsub("{0}", (ru:gsub("%%", "%%%%"))))
+		end },
+		{ "^([%d%.,%-]+) %(([%d%.,]+) DPS%)$", function(range, dps)
+			return range .. " (" .. dps .. " УВС)"
+		end },
+		{ "^(%d+)%% as (%a+)$", function(percent, kind)
+			local ru = names[kind]
+			return ru and (percent .. "% как " .. lowerFirst(ru))
+		end },
+	}
+	for _, rule in ipairs(contentRules) do
+		compositeRules[#compositeRules + 1] = rule
+	end
+end
+-- ==== END content-handoff rules ====
+
 -- Условия-приставки вида "While a Unique Enemy is in your Presence, {0}": ключи словаря с "{0}" в конце
 local prefixRules = { }
 for _, dict in ipairs({ uiStrings, names }) do
@@ -717,6 +772,16 @@ lookup = function(body)
 			return weapon .. " очков пассивных умений становятся очками умений для набора оружия"
 		end
 	end
+	-- ==== content-handoff: "Название редкого, База" (подпись предмета в списках) ====
+	do
+		local name, base = body:match("^([%a'%-]+[%a'%- ]*), (.+)$")
+		local ruName = name and rareName(name)
+		local ruBase = ruName and lookup(base)
+		if ruBase then
+			return ruName .. ", " .. ruBase
+		end
+	end
+	-- ==== end content-handoff ====
 	-- Вручную переведённые тексты (Legacy.lua): строки, которых нет в клиенте
 	do
 		local key, tokens = normalizeNumbers((s_gsub(body, "  +", " ")))

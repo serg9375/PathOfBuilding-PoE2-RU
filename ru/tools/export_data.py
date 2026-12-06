@@ -579,6 +579,35 @@ def write_names(names, reverse):
 	write_lua_map(OUT_DIR / "NamesReverse.lua", [(r, lua_str(reverse[r])) for r in sorted(reverse)])
 
 
+def write_words():
+	"""Слова для названий редких предметов (Words.dat): "Grim Crest" = прилагательное из списка 1/3 + существительное
+	из списка 2 (с пробелом в начале). По-русски прилагательное согласуется с родом существительного
+	("Зловещий герб"), поэтому пишется таблица форм и таблица существительных с родом."""
+	sys.path.insert(0, str(Path(__file__).parent))
+	import datlib
+	en, ru = datlib.Table("words"), datlib.Table("words", "ru")
+	adj, noun = {}, {}
+	for i in range(en.rows):
+		key, wordlist = en.get(i, "Text"), en.get(i, "Wordlist")
+		text = ru.get(i, "Text2")
+		if wordlist in (1, 3) and "<if:" in text:
+			forms = dict(re.findall(r"<(?:el)?if:(\w+)>\{([^}]*)\}", text))
+			if forms and key.strip() and key.strip() not in adj:
+				adj[key.strip()] = forms
+		elif wordlist == 2 and key.startswith(" ") and text and "<" not in text:
+			noun.setdefault(key.strip(), (text, ru.get(i, "Inflection") or "MS"))
+	out = ["-- Сгенерировано ru/tools/export_data.py из words.datc64, не редактировать вручную",
+		"return {", "\tadj = {"]
+	for key in sorted(adj):
+		out.append(f"\t\t[{lua_str(key)}] = {{ " + ", ".join(f"{g} = {lua_str(v)}" for g, v in sorted(adj[key].items())) + " },")
+	out += ["\t}, noun = {"]
+	for key in sorted(noun):
+		out.append(f"\t\t[{lua_str(key)}] = {{ {lua_str(noun[key][0])}, {lua_str(noun[key][1])} }},")
+	out += ["\t},", "}"]
+	(OUT_DIR / "Words.lua").write_text("\n".join(out) + "\n", encoding="utf-8")
+	return len(adj), len(noun)
+
+
 def write_lua_map(path, items):
 	"""Пишет пары (ключ, Lua-значение) как PoB пишет Data/ModCache.lua: присваивания
 	пачками по 1000 в отдельных функциях, иначе LuaJIT упирается в лимит констант."""
@@ -619,6 +648,7 @@ def main():
 	names, reverse = build_names(ruTables, load_schema(), statKeys)
 	write_names(names, reverse)
 	print(f"Пассивных узлов (названия и цитаты): {write_passives(load_schema())}")
+	print("Слова для названий редких предметов (прилагательных, существительных): %d, %d" % write_words())
 	write_report()
 	bad = [t for t, s in TABLE_STATS.items() if s["status"] not in ("ok", "empty")]
 	print(f"Названий: {len(names)}, обратных: {len(reverse)}; таблиц: {len(ruTables)}, проблемных: {bad}")
