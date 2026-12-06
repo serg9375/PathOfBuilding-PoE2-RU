@@ -102,6 +102,10 @@ if ($Force -or $signature -ne $previous) {
 } else {
 	Write-Host 'Клиент не менялся с прошлой выгрузки.'
 }
+if (-not $merged -and -not ($Force -or $signature -ne $previous)) {
+	Write-Host "`nНечего делать: апстрим и клиент без изменений." -ForegroundColor Green
+	exit 0
+}
 python ru\tools\build_ui.py
 if ($LASTEXITCODE -ne 0) { throw 'Сборка словаря интерфейса завершилась с ошибкой' }
 
