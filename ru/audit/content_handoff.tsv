@@ -3,6 +3,8 @@ ENGLISH	1	list/popup-path		^7User settings path cannot be loaded: Access denied\
 ENGLISH	1	main/about-help-1		^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	src,Data,TimelessJewelData
 ENGLISH	3	skills/gemlist		^0Rhoa Mount	^0Rhoa Mount	Rhoa,Mount
 ENGLISH	1	skills/gemlist-slot2		^0Brutus' Brain	^0Brutus' Brain	Brutus',Brain
+ENGLISH	1	skills/gemlist-slot2		Sorting 65%	Sorting 65%	Sorting
+ENGLISH	1	skills/gemlist-slot2		Sorting 67%	Sorting 67%	Sorting
 ENGLISH	18	items/default		^xFFFF77Vortex Guide, Obliterator Bow	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
 ENGLISH	18	items/default		^xFFFF77Grim Crest, Ancestral Tiara	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
 ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Vile Robe	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
@@ -12,6 +14,15 @@ ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Breach Ring	^xFFFF77Morbid Gyre, 
 ENGLISH	18	items/default		^xFFFF77Grim Hold, Topaz Ring	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
 ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Sapphire	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
 ENGLISH	18	items/default		^xFFFF77Dragon Prism, Time-Lost Emerald	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Сапфир	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
+ENGLISH	18	items/default		^xFFFF77Dragon Prism, Утерянный изумруд	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Grim Crest, Фамильная тиара	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
+ENGLISH	18	items/default		^xFFFF77Grim Medallion, Солнечный амулет	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Кольцо Разлома	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
+ENGLISH	18	items/default		^xFFFF77Grim Hold, Кольцо с топазом	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	18	items/default		^xFFFF77Hate Goad, Сандалии Сехемы	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
+ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Нечестивое облачение	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
+ENGLISH	18	items/default		^xFFFF77Vortex Guide, Лук изничтожителя	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
 ENGLISH	18	items/default		^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	Critical,Quiver
 ENGLISH	18	items/default		^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	Poison,Quiver
 ENGLISH	18	items/default		^xFFFF77+4 Chaos Bow, Лук фанатика	^xFFFF77+4 Chaos Bow, Лук фанатика	Chaos,Bow
@@ -28,15 +39,6 @@ ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Самострел оп
 ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Гибкий самострел	^xFFFF77+6 Elemental Crossbow, Гибкий самострел	Elemental,Crossbow
 ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Двойной самострел	^xFFFF77+6 Elemental Crossbow, Двойной самострел	Elemental,Crossbow
 ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Осадный самострел	^xFFFF77+6 Elemental Crossbow, Осадный самострел	Elemental,Crossbow
-ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Сапфир	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
-ENGLISH	18	items/default		^xFFFF77Dragon Prism, Утерянный изумруд	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
-ENGLISH	18	items/default		^xFFFF77Grim Crest, Фамильная тиара	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
-ENGLISH	18	items/default		^xFFFF77Grim Medallion, Солнечный амулет	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
-ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Кольцо Разлома	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
-ENGLISH	18	items/default		^xFFFF77Grim Hold, Кольцо с топазом	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
-ENGLISH	18	items/default		^xFFFF77Hate Goad, Сандалии Сехемы	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
-ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Нечестивое облачение	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
-ENGLISH	18	items/default		^xFFFF77Vortex Guide, Лук изничтожителя	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
 TIP_ENGLISH	15	items/default/tip:tab.1		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vortex,Guide
 TIP_ENGLISH	15	items/default/tip:tab.1		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
 TIP_ENGLISH	15	items/default/tip:tab.1		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge

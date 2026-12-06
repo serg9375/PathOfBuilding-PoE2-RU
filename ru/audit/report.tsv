@@ -2,17 +2,12 @@ kind	scenes	first_scene	path	en	ru	detail
 CLIPPED	10	list/main		^xE0E070Ур. 96 Легионер каменитов	^xE0E070Ур. 96 Легионер каменитов	text=1216..1392 viewport=488..1368
 ENGLISH	1	list/popup-path		^7User settings path cannot be loaded: Access denied\\nCurrent Path: C:/does/not/exist/Path of Building/\\nIf this location is managed by OneDrive, navigate to that folder and manually try\\nto open Settings.xml in a text editor before re-opening Path of Building\\nOtherwise, specify a new location for your Settings.xml:	^7Не удаётся загрузить путь к пользовательским настройкам: Отказано в доступе\\nТекущий путь: C:/does/not/exist/Path of Building/\\nЕсли это расположение управляется OneDrive, откройте эту папку и вручную попробуйте\\nоткрыть Settings.xml в текстовом редакторе, прежде чем снова запускать Path of Building\\nИначе укажите новое расположение для вашего Settings.xml:	OneDrive
 ENGLISH	1	main/about-help-1		^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	^x8888FFЭффект вневременных самоцветов на узел определяется по «таблицам поиска» в \\src\\Data\\TimelessJewelData	src,Data,TimelessJewelData
-OVERLAP_TEXT	1	main/toast-update		No update available || ^xDD0022Dev Mode	Обновлений нет || ^xDD0022Реж. разраб.	a=4..138 b=4..111 y=997
-OVERLAP_TEXT	1	main/toast-update		^xDD0022Dev Mode || You are running the latest version.	^xDD0022Реж. разраб. || У вас последняя версия.	a=4..111 b=4..163 y=1007
-OVERLAP_TEXT	1	main/toast-update		^8PoB Community Fork || You are running the latest version.	^8PoB RU (неофиц.) || У вас последняя версия.	a=152..269 b=4..163 y=1011
-OVERLAP_TEXT	1	main/toast-noupdate		Update Available || ^xDD0022Dev Mode	Доступно обновление || ^xDD0022Реж. разраб.	a=4..184 b=4..111 y=997
 OVERLAP_TEXT	1	main/toast-noupdate		^xDD0022Dev Mode || An update has been downloaded and is ready\\nto be applied.	^xDD0022Реж. разраб. || Обновление загружено и готово\\nчтобы применить.	a=4..111 b=4..209 y=1007
 OVERLAP_TEXT	1	main/toast-noupdate		^8PoB Community Fork || An update has been downloaded and is ready\\nto be applied.	^8PoB RU (неофиц.) || Обновление загружено и готово\\nчтобы применить.	a=152..269 b=4..209 y=1011
-OVERLAP_TEXT	1	main/toast-failed		No update available || ^xDD0022Dev Mode	Обновлений нет || ^xDD0022Реж. разраб.	a=4..138 b=4..111 y=998
 OVERLAP_TEXT	1	main/toast-failed		^xDD0022Dev Mode || You are running the latest version.	^xDD0022Реж. разраб. || У вас последняя версия.	a=4..111 b=4..163 y=1007
 OVERLAP_TEXT	1	main/toast-failed		^8PoB Community Fork || You are running the latest version.	^8PoB RU (неофиц.) || У вас последняя версия.	a=152..269 b=4..163 y=1011
-OVERLAP_TEXT	1	build/sidebar-group2		^7Skill Movement Speed: || ^xDD00221 Warnings	^7Скорость передвижения умения: || ^xDD00221 предупреждение	a=18..176 b=4..140 y=900
-OVERLAP_TEXT	1	build/sidebar-group5		^7Skill Movement Speed: || ^xDD00221 Warnings	^7Скорость передвижения умения: || ^xDD00221 предупреждение	a=18..176 b=4..140 y=900
+OVERLAP_TEXT	1	build/sidebar-group2		^7Skill Movement Speed: || ^xDD00221 Warnings	^7Скор. передв. умения: || ^xDD00221 предупреждение	a=32..176 b=4..140 y=898
+OVERLAP_TEXT	1	build/sidebar-group5		^7Skill Movement Speed: || ^xDD00221 Warnings	^7Скор. передв. умения: || ^xDD00221 предупреждение	a=32..176 b=4..140 y=898
 OFFSCREEN	1	tree/popup-export		^7	^7	x=-1278..-1278 screen=1872
 ENGLISH	3	skills/gemlist		^0Rhoa Mount	^0Rhoa Mount	Rhoa,Mount
 OVERLAP_CONTROL	1	skills/gemlist-hover1	tab.gemSlot3Level	^x74CABF            Ездовой роа^7	^x74CABF            Ездовой роа^7	text=1045..1227 box=1036..1096 (EditControl)
@@ -31,9 +26,12 @@ OVERLAP_CONTROL	1	skills/gemlist-search-support	tab.gemSlot6Level	^x6F9A98   Р�
 OVERLAP_CONTROL	1	skills/gemlist-search-ru	tab.gemSlot3Quality	^x6F9A98                  Чары^7	^x6F9A98                  Чары^7	text=1045..1159 box=1098..1158 (EditControl)
 OVERLAP_CONTROL	1	skills/gemlist-search-ru	tab.gemSlot6Level	^x6F9A98   Ранг: ^73	^x6F9A98   Ранг: ^73	text=1045..1104 box=1036..1096 (EditControl)
 ENGLISH	1	skills/gemlist-slot2		^0Brutus' Brain	^0Brutus' Brain	Brutus',Brain
+ENGLISH	1	skills/gemlist-slot2		Sorting 65%	Sorting 65%	Sorting
 OVERLAP_CONTROL	1	skills/gemlist-slot2	tab.gemSlot3Quality	^x74CABF    Ослепление I^7	^x74CABF    Ослепление I^7	text=1045..1186 box=1098..1158 (EditControl)
 OVERLAP_CONTROL	1	skills/gemlist-slot2	tab.gemSlot4Level	^x6F9A98      Поддержка^7	^x6F9A98      Поддержка^7	text=1045..1148 box=1036..1096 (EditControl)
 OVERLAP_CONTROL	1	skills/gemlist-slot2	tab.gemSlot6Level	^x6F9A98   Категория: Ослепление^7	^x6F9A98   Категория: Ослепление^7	text=1045..1216 box=1036..1096 (EditControl)
+ENGLISH	1	skills/gemlist-slot2		Sorting 67%	Sorting 67%	Sorting
+OVERLAP_TEXT	1	skills/gemlist-slot2		Sorting 67% || Sorting 65%	Sorting 67% || Sorting 65%	a=942..1030 b=942..1030 y=180
 OVERLAP_CONTROL	1	skills/gem-hover	tab.gemSlot5Level	^x6F9A98   Ранг: ^714	^x6F9A98   Ранг: ^714	text=1045..1112 box=1036..1096 (EditControl)
 OVERLAP_CONTROL	1	skills/gem-hover	tab.gemSlot6Level	^x6F9A98   Уровень: ^7^x8888FF20^7	^x6F9A98   Уровень: ^7^x8888FF20^7	text=1045..1136 box=1036..1096 (EditControl)
 ENGLISH	18	items/default		^xFFFF77Vortex Guide, Obliterator Bow	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
@@ -45,6 +43,15 @@ ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Breach Ring	^xFFFF77Morbid Gyre, 
 ENGLISH	18	items/default		^xFFFF77Grim Hold, Topaz Ring	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
 ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Sapphire	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
 ENGLISH	18	items/default		^xFFFF77Dragon Prism, Time-Lost Emerald	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Сапфир	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
+ENGLISH	18	items/default		^xFFFF77Dragon Prism, Утерянный изумруд	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
+ENGLISH	18	items/default		^xFFFF77Grim Crest, Фамильная тиара	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
+ENGLISH	18	items/default		^xFFFF77Grim Medallion, Солнечный амулет	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
+ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Кольцо Разлома	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
+ENGLISH	18	items/default		^xFFFF77Grim Hold, Кольцо с топазом	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
+ENGLISH	18	items/default		^xFFFF77Hate Goad, Сандалии Сехемы	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
+ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Нечестивое облачение	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
+ENGLISH	18	items/default		^xFFFF77Vortex Guide, Лук изничтожителя	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
 ENGLISH	18	items/default		^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	^xFFFF77+2 Critical Quiver, Колчан жестоких стрел	Critical,Quiver
 ENGLISH	18	items/default		^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	^xFFFF77+2 Poison Quiver, Колчан отравленных стрел	Poison,Quiver
 ENGLISH	18	items/default		^xFFFF77+4 Chaos Bow, Лук фанатика	^xFFFF77+4 Chaos Bow, Лук фанатика	Chaos,Bow
@@ -61,15 +68,6 @@ ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Самострел оп
 ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Гибкий самострел	^xFFFF77+6 Elemental Crossbow, Гибкий самострел	Elemental,Crossbow
 ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Двойной самострел	^xFFFF77+6 Elemental Crossbow, Двойной самострел	Elemental,Crossbow
 ENGLISH	18	items/default		^xFFFF77+6 Elemental Crossbow, Осадный самострел	^xFFFF77+6 Elemental Crossbow, Осадный самострел	Elemental,Crossbow
-ENGLISH	18	items/default		^xFFFF77Empyrean Stone, Сапфир	^xFFFF77Empyrean Stone, Сапфир	Empyrean,Stone
-ENGLISH	18	items/default		^xFFFF77Dragon Prism, Утерянный изумруд	^xFFFF77Dragon Prism, Утерянный изумруд	Dragon,Prism
-ENGLISH	18	items/default		^xFFFF77Grim Crest, Фамильная тиара	^xFFFF77Grim Crest, Фамильная тиара	Grim,Crest
-ENGLISH	18	items/default		^xFFFF77Grim Medallion, Солнечный амулет	^xFFFF77Grim Medallion, Солнечный амулет	Grim,Medallion
-ENGLISH	18	items/default		^xFFFF77Morbid Gyre, Кольцо Разлома	^xFFFF77Morbid Gyre, Кольцо Разлома	Morbid,Gyre
-ENGLISH	18	items/default		^xFFFF77Grim Hold, Кольцо с топазом	^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
-ENGLISH	18	items/default		^xFFFF77Hate Goad, Сандалии Сехемы	^xFFFF77Hate Goad, Сандалии Сехемы	Hate,Goad
-ENGLISH	18	items/default		^xFFFF77Oblivion Suit, Нечестивое облачение	^xFFFF77Oblivion Suit, Нечестивое облачение	Oblivion,Suit
-ENGLISH	18	items/default		^xFFFF77Vortex Guide, Лук изничтожителя	^xFFFF77Vortex Guide, Лук изничтожителя	Vortex,Guide
 TIP_ENGLISH	15	items/default/tip:tab.1		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vortex,Guide
 TIP_ENGLISH	15	items/default/tip:tab.1		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
 TIP_ENGLISH	15	items/default/tip:tab.1		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge
@@ -95,13 +93,13 @@ OVERLAP_CONTROL	1	items/display-1-Jewel	build.statSet	^7Body Armour:	^7Досп�
 OFFSCREEN	1	items/display-1-Jewel		^7Charm 1:	^7Оберег 1:	x=-11..29 screen=1872
 OFFSCREEN	1	items/display-1-Jewel		^7Charm 2:	^7Оберег 2:	x=-11..29 screen=1872
 OFFSCREEN	1	items/display-1-Jewel		^7Charm 3:	^7Оберег 3:	x=-11..29 screen=1872
-OFFSCREEN	1	items/display-1-Jewel		^7Flask 1:	^7флакон 1:	x=-12..29 screen=1872
-OFFSCREEN	1	items/display-1-Jewel		^7Flask 2:	^7флакон 2:	x=-12..29 screen=1872
+OFFSCREEN	1	items/display-1-Jewel		^7Flask 1:	^7Флакон 1:	x=-12..29 screen=1872
+OFFSCREEN	1	items/display-1-Jewel		^7Flask 2:	^7Флакон 2:	x=-12..29 screen=1872
 OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeCalcs	Trade for these items	Обмен на эти предметы	text=129..286 box=232..304 (ButtonControl)
-OFFSCREEN	1	items/display-1-Jewel		^7Item set:	^7Набор предм.:	x=-43..50 screen=1872
-OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeImport	^7Item set:	^7Набор предм.:	text=-43..50 box=4..138 (ButtonControl)
 OFFSCREEN	1	items/display-1-Jewel		^7Passive tree:	^7Древо умений:	x=-44..51 screen=1872
 OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeCompare	^7Equipped items:	^7Экипированные предметы:	text=53..228 box=80..152 (ButtonControl)
+OFFSCREEN	1	items/display-1-Jewel		^7Item set:	^7Набор предм.:	x=-43..50 screen=1872
+OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeImport	^7Item set:	^7Набор предм.:	text=-43..50 box=4..138 (ButtonControl)
 OVERLAP_CONTROL	1	items/display-1-Jewel	build.modeConfig	Manage...	Управл...	text=288..347 box=204..304 (ButtonControl)
 OVERLAP_CONTROL	1	items/display-1-Jewel	tab.setSelect	Import/Export Build	Импорт/экспорт	text=19..122 box=53..269 (DropDownControl)
 OVERLAP_CONTROL	1	items/display-1-Jewel	tab.setManage	Configuration	Конфигурация	text=207..300 box=273..363 (ButtonControl)
@@ -131,7 +129,6 @@ TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		^7+0.04 per 1 Mana, Condition: N
 TIP_ENGLISH	1	items/display-1-Jewel/tip:tab.94		^7^xFFFF77Grim Hold, Topaz Ring	^7^xFFFF77Grim Hold, Кольцо с топазом	Grim,Hold
 ENGLISH	1	items/display-2-Helmet		^xFFFF77Grim Crest^7	^xFFFF77Grim Crest^7	Grim,Crest
 OVERLAP_TEXT	1	items/display-2-Helmet		^x7F7F7FS || 2	^x7F7F7Fсек. || 2	a=1151..1183 b=1166..1174 y=68
-OVERLAP_TEXT	1	items/display-2-Helmet		20 || ^7Quality:	20 || ^7Качество:	a=1199..1215 b=1147..1210 y=124
 DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	Increases and Reductions to Life Regeneration Rate also apply to Mana Regeneration Rate	Повышения и снижения скорости регенерации здоровья также применяются к скорости регенерации маны	width=694>410
 DROPDOWN_ITEM	1	items/display-2-Helmet	tab.displayItemRune1	+40% of Armour also applies to Cold Damage	+40% брони также применяется к получаемому урону от холода	width=413>410
 DROPDOWN_ITEM	5	items/display-2-Helmet	tab.displayItemRune1	When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power	При размещении в уникальном калгууранском или эзомитском предмете, разрушает предмет и создает руну, наделенную силой этого предмета	width=938>410
@@ -172,7 +169,6 @@ DD_CLIPPED	2	items/display-2-Helmet/dd:tab.displayItemRune1		Deal 4% increased D
 ENGLISH	1	items/display-3-Gloves		^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	^xF05050Связанный: 20% reduced Slowing Potency of Debuffs on You (Not supported in PoB^7	reduced,Slowing,Potency,of,Debuffs,on,You,Not,supported,in
 ENGLISH	1	items/display-3-Gloves		^xF05050yet)^7	^xF05050yet)^7	yet
 OVERLAP_TEXT	1	items/display-3-Gloves		^x7F7F7FS || 2	^x7F7F7Fсек. || 2	a=1151..1183 b=1166..1174 y=68
-OVERLAP_TEXT	1	items/display-3-Gloves		20 || ^7Quality:	20 || ^7Качество:	a=1199..1215 b=1147..1210 y=124
 DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Destroys all Augment Sockets on the item to create a Jewel Socket	Разрушает все гнезда под усилители на предмете и создает гнездо под самоцвет	width=529>410
 DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	Your Energy Shield Recharge starts when your Minions are Reformed	Ваша перезарядка энергетического щита начинается, когда преобразуются ваши приспешники	width=617>410
 DROPDOWN_ITEM	1	items/display-3-Gloves	tab.displayItemRune1	10% increased Quantity of Gold Dropped by Slain Enemies	10% увеличение количества золота, выпадающего из убитых врагов	width=442>410
@@ -198,7 +194,6 @@ ENGLISH	1	items/display-5-Ring		^xFFFF77Morbid Gyre^7	^xFFFF77Morbid Gyre^7	Morb
 ENGLISH	1	items/display-5-Ring		(заменяет Grim Hold, Кольцо с топазом)	(заменяет Grim Hold, Кольцо с топазом)	Grim,Hold
 ENGLISH	1	items/display-7-Boots		^xFFFF77Hate Goad^7	^xFFFF77Hate Goad^7	Hate,Goad
 OVERLAP_TEXT	1	items/display-7-Boots		^x7F7F7FS || 1	^x7F7F7Fсек. || 1	a=1151..1183 b=1166..1174 y=68
-OVERLAP_TEXT	1	items/display-7-Boots		^7Quality: || 30	^7Качество: || 30	a=1147..1210 b=1199..1215 y=124
 DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	10% increased Movement Speed when on Low Life	10% повышение скорости передвижения при малом количестве здоровья	width=478>410
 DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	+40% of Armour also applies to Lightning Damage	+40% брони также применяется к получаемому урону от молнии	width=417>410
 DROPDOWN_ITEM	1	items/display-7-Boots	tab.displayItemRune1	15% reduced Slowing Potency of Debuffs on You	15% ослабление влияния замедления от отрицательных эффектов на вас	width=480>410
@@ -220,10 +215,8 @@ DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		Sacrifice 10% of max
 DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		15% chance when you gain an Endurance Charge to gain an additional Endurance Charge	15% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости	text=1193..1622 viewport=1193..1589
 DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward	1% повышение скорости перезарядки энергетического щита за каждые 30 максимума рунического барьера	text=1193..1645 viewport=1193..1589
 DD_CLIPPED	1	items/display-7-Boots/dd:tab.displayItemRune1		When you stop Sprinting, gain Guard equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds	Когда вы перестаете бежать, вы получаете оборону в размере 4% от максимума здоровья за каждую секунду бега на 4 секунды, вплоть до 20%	text=1193..1803 viewport=1193..1589
-OVERLAP_TEXT	1	items/display-8-Flask		^7Quality: || 0	^7Качество: || 0	a=1147..1210 b=1199..1207 y=68
 ENGLISH	1	items/display-9-Body_Armour		^xFFFF77Oblivion Suit^7	^xFFFF77Oblivion Suit^7	Oblivion,Suit
 OVERLAP_TEXT	1	items/display-9-Body_Armour		^x7F7F7FS || 2	^x7F7F7Fсек. || 2	a=1151..1183 b=1166..1174 y=68
-OVERLAP_TEXT	1	items/display-9-Body_Armour		25 || ^7Quality:	25 || ^7Качество:	a=1199..1215 b=1147..1210 y=124
 DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	Hits against you have 50% reduced Critical Damage Bonus	50% уменьшение дополнительного критического урона от ударов по вам	width=470>410
 DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	+75% of Armour also applies to Chaos Damage while on full Energy Shield	+75% брони также применяется к получаемому урону хаосом при полном энергетическом щите	width=618>410
 DROPDOWN_ITEM	1	items/display-9-Body_Armour	tab.displayItemRune1	10% of Physical Damage prevented Recouped as Life	10% предотвращенного получаемого физического урона восполняется в виде здоровья	width=567>410
@@ -248,7 +241,6 @@ ENGLISH	1	items/display-10-Bow		^xFFFF77Vortex Guide^7	^xFFFF77Vortex Guide^7	Vo
 ENGLISH	1	items/display-10-Bow		^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	^x7F7F7FФизический урон: 147-272 (249.3 DPS)^7	DPS
 ENGLISH	1	items/display-10-Bow		^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	^xF05050Связанный: 8% chance to gain an additional random Charge when you gain a Charge^7	chance,to,gain,an,additional,random,Charge,when,you,gain,Charge
 OVERLAP_TEXT	1	items/display-10-Bow		^x7F7F7FS || 3	^x7F7F7Fсек. || 3	a=1137..1169 b=1152..1160 y=68
-OVERLAP_TEXT	1	items/display-10-Bow		20 || ^7Quality:	20 || ^7Качество:	a=1185..1201 b=1133..1196 y=124
 DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	Attacks with this Weapon Penetrate 25% Elemental Resistances	Атаки этим оружием пробивают 25% вражеского сопротивления стихиям	width=473>410
 DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	50% chance when you gain an Endurance Charge to gain an additional Endurance Charge	50% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости	width=657>410
 DROPDOWN_ITEM	1	items/display-10-Bow	tab.displayItemRune1	50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge	50% шанс при получении вами заряда ярости получить дополнительный заряд ярости	width=564>410
@@ -276,7 +268,6 @@ DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		50% chance when you g
 DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage	Атаки расходуют 5% от вашего максимума рунического барьера, если возможно, и наносят дополнительный физический урон	text=1179..1711 viewport=1179..1575
 DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32	При нанесении удара по врагу, добавляет максимум урона от холода в размере значения уровня угрозы врага на 20 секунд, вплоть до 32	text=1179..1763 viewport=1179..1575
 DD_CLIPPED	3	items/display-10-Bow/dd:tab.displayItemRune1		Minions gain 10% of their Physical Damage as Extra Lightning Damage	Приспешники наносят 10% от ох физического урона в виде дополнительного урона от молнии	text=1179..1577 viewport=1179..1575
-OVERLAP_TEXT	1	items/display-11-Charm		0 || ^7Quality:	0 || ^7Качество:	a=1199..1207 b=1147..1210 y=68
 ENGLISH	1	items/popup-edit-text		Headhunter	Headhunter	Headhunter
 ENGLISH	1	items/popup-edit-text		Heavy Belt	Heavy Belt	Heavy,Belt
 ENGLISH	1	items/popup-edit-text		Charm Slots: 2	Charm Slots: 2	Charm,Slots
@@ -309,8 +300,8 @@ ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxIsolation	Distilled 
 ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxMelancholy	Distilled Melancholy	Distilled Melancholy	tooltipText: Distilled,Melancholy
 ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxParanoia	Distilled Paranoia	Distilled Paranoia	tooltipText: Distilled,Paranoia
 ENGLISH	1	items/popup-anoint	popup.notableDB.emotionCheckboxSuffering	Distilled Suffering	Distilled Suffering	tooltipText: Distilled,Suffering
-BORDER	1	items/popup-corrupt	popup	^7Enchant #2:	^7Зачарование №2:	text=605..721 border=628 (Popup) allowed=87
 BORDER	1	items/popup-corrupt	popup	^7Enchant #1:	^7Зачарование №1:	text=605..721 border=628 (Popup) allowed=87
+BORDER	1	items/popup-corrupt	popup	^7Enchant #2:	^7Зачарование №2:	text=605..721 border=628 (Popup) allowed=87
 TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^xFFFF30Вариант: Cast on Elemental Ailment (7 variants)^7	^xFFFF30Вариант: Cast on Elemental Ailment (7 variants)^7	Cast,on,Elemental,Ailment,variants
 TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^x8888FFДарует умение: Level (1-20) Cast on Elemental Ailment^7	^x8888FFДарует умение: Level (1-20) Cast on Elemental Ailment^7	Level,Cast,on,Elemental,Ailment
 TIP_ENGLISH	1	items/popup-craft/tip:popup.base		^x80A080Подсказка: Hold Shift to display a tooltip for the granted skill.^7	^x80A080Подсказка: Hold Shift to display a tooltip for the granted skill.^7	Hold,to,display,tooltip,for,the,granted,skill

@@ -11,6 +11,7 @@
 # of Siphoning Charges (if not maximum):	Зарядов переливания (не макс.):
 # of seconds Affected by a Warcry Buff:	Секунд под боевым кличем:
 #/# (Cannot apply to any of the active skills)	#/# (не применимо ни к одному активному умению)
+%Inc Evasion from Tree	%Укл. от древа
 ("Any" will just use the first conqueror if you add it to build, more on that later)	(«Любой» при добавлении в билд просто возьмёт первого завоевателя; подробнее ниже)
 (Current)	(текущий)
 (Immune)	(иммун.)
@@ -93,7 +94,7 @@ Combo is built by successfully Striking Enemies.	Комбо накапливае
 Companion Ally	Союз. компаньон
 Configure the radius of an enemy hitbox to calculate some area overlapping (shotgunning) effects.	Радиус хитбокса врага для расчёта некоторых эффектов наложения областей («дробовика»).
 Contents	Содержание
-Copy	Копировать
+Copy	Копир.
 Copy + Convert	Копия + конверт.
 Copy Build	Копировать билд
 Copy export xml to clipboard (hold key during export)	Скопировать экспортируемый xml в буфер (удерживайте клавишу при экспорте)
@@ -122,6 +123,7 @@ Developer Use	Для разработчиков
 Disable Dev AutoSave:	Не автосохранять в ветке dev:
 Disable EHP gain on block/suppress:	Не считать EHP от блока/подавления:
 Discard	Отбросить
+Dismiss	Закрыть
 Dmg. of all Bleeds	Урон кровотеч.
 Dmg. of all Ignites	Урон поджогов
 Dmg. of all Poisons	Урон отравлений
@@ -179,6 +181,8 @@ FAQ	Частые вопросы
 Faster text delete	Быстрое удаление текста
 File exists	Файл уже существует
 Finally, underneath the Socket Groups window is the Gem Options box. This will let you configure the level of your skills gems as well as sort them by different types of DPS. Really useful for viewing total potential damage vs damage at different levels.	Наконец, под окном групп гнёзд находится блок «Параметры камня». В нём настраивается уровень камней умений и сортировка по разным видам УВС. Очень удобно сравнивать потенциальный урон на разных уровнях.
+Flask 1	Флакон 1
+Flask 2	Флакон 2
 For Militant Faith, if you don't want any nodes to change, you can just sort by devotion. As unchanged nodes add devotion, the ones with the most devotion will be the ones with unchanged nodes	Для «Воинствующей веры», если не нужно менять узлы, просто сортируйте по преданности: неизменённые узлы добавляют преданность, поэтому больше всего её у зёрен с неизменёнными узлами
 For best results, make sure to select your main item set, tree, and skills before opening the popup.	Для лучшего результата перед открытием окна выберите основной набор предметов, древо и умения.
 For example, you could add a socket group for Vitality and then attach Arrogance to the group as a support.	Например, можно добавить группу гнёзд для «Живучести» и подключить к ней «Высокомерие» как поддержку.
@@ -188,6 +192,7 @@ Freeze Chance	Шанс заморозки
 From here, you can view all of the gear slots for your character, such as your weapon, chest armour, and boots. To add an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items available in your build, which are visible in the "All items" window.	Здесь видны все слоты снаряжения персонажа: оружие, нательная броня, сапоги и т. д. Чтобы добавить предмет в слот, нажмите кнопку со стрелкой справа от слота: откроется список всех предметов билда, которые видны в окне «Все предметы».
 From here, you can view all of the skills in your build. There are a few different UI elements that you can use to group your skills and make DPS calculations easier.	Здесь видны все умения билда. Для группировки умений и упрощения расчёта УВС есть несколько элементов интерфейса.
 Full DPS	Полный УВС
+Gem Level	Ур. камня
 Gem Level:	Ур. камня:
 General Shortcuts:	Общие горячие клавиши:
 Generate a code to share this build with other Path of Building users:	Создайте код, чтобы поделиться билдом с другими пользователями Path of Building:
@@ -383,12 +388,14 @@ Permission denied	Отказано в доступе
 PgUp/PgDn/MWheel	PgUp/PgDn/колесо
 Pin Buildup	Накоп. пригвожд.
 Player and Minion Attacks incur an Accuracy penalty based on distance from the origin of the damage to the target,	Атаки игрока и приспешников получают штраф к меткости в зависимости от расстояния от источника урона до цели,
+Points	Оч.
 Poison DPS	УВС яда
 Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.	Мощь определяет силу баффов боевых кличей и зависит от суммарной силы ближайших врагов.
 Power is assumed to be 20 if your target is a Boss, but you can override it here if necessary.	Если цель - босс, мощь считается равной 20, но здесь её можно задать вручную.
 Presence Radius	Рад. присутствия
 Projectile avoid chance	Избег. снарядов
 PvP Tvalue override (ms):	Своё значение T для PvP (мс):
+Quality:	Кач.:
 Rage is capped at Minion's Maximum Rage.	Свирепость ограничена максимумом приспешника.
 Rampage grants the following, up to 1000 stacks:	«Буйство» даёт следующее, до 1000 зарядов:
 Rarity of Items found	Редкость предметов
@@ -410,11 +417,15 @@ Run garbage collector	Запустить сборщик мусора
 Rune #1	Руна №1
 Rune #2	Руна №2
 Rune #3	Руна №3
+Rune #4	Руна №4
+Rune #5	Руна №5
+Rune #6	Руна №6
 Runic Ward	Рун. барьер
 Runic Ward % Cost	Цена барьера, %
 Runic Ward Cost	Цена барьера
 Runic Ward on Block	Барьер за блок
 Rupture applies more bleed damage and faster bleeds for 3 seconds, up to 3 stacks	«Разрывание» усиливает урон от кровотечения и ускоряет его на 3 секунды, до 3 зарядов
+S	S
 Save build to file	Сохранить билд в файл
 Save changes?	Сохранить изменения?
 Save location: ...\Path of Exile 2\BuildPlanner\Unnamed Build [0.4].build	Место сохранения: ...\Path of Exile 2\BuildPlanner\Unnamed Build [0.4].build
@@ -447,6 +458,7 @@ Show full path	Полный путь
 Show tooltip for unsupported mods :	Подсказка для неподдерживаемых модов:
 Shrink with PoEURL	Сократить через PoEURL
 Similar Builds Popup	Окно «Похожие билды»
+Skill Movement Speed	Скор. передв. умения
 Skill sets can be thought of as collections of socket groups. There is a select box above the socket groups window that will let you switch between them.	Наборы умений — это коллекции групп гнёзд. Переключаться между ними можно в списке над окном групп гнёзд.
 Skills Tab	Вкладка «Умения»
 Some Enemy conditions and Modifiers may not be properly exported, please let us know if something is broken	Некоторые условия и модификаторы врага могут экспортироваться неверно; если что-то сломалось, сообщите нам
@@ -641,6 +653,7 @@ Total life pool of Sentinel of Radiance	Здоровье Стража сияни
 Tvalue in milliseconds. This overrides the Tvalue of a given skill, for instance any with fixed Tvalues, or modified Tvalues	Значение T в миллисекундах. Заменяет значение T умения, например для умений с фиксированным или изменённым значением T
 Undo	Отменить
 Undo / Redo path respectively (in build selection menu)	Отменить / повторить путь (в списке билдов)
+Unique	Уникальный
 Unique enemies always have 20 Power.	У уникальных врагов всегда 20 мощи.
 Unnamed Build	Без имени
 Up/Down arrow	Стрелка вверх/вниз
