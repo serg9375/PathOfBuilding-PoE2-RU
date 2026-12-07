@@ -1018,3 +1018,4 @@ x Deflection	x отклонение
 your total Dexterity support gems.	вашего общего числа камней поддержки ловкости.
 your total Intelligence support gems.	вашего общего числа камней поддержки интеллекта.
 your total Strength support gems.	вашего общего числа камней поддержки силы.
+You have too many gem groups allocated. Max allowed is {0}. You have {1} non-item/non-granted gem groups allocated.	Слишком много групп камней: {1}, а максимум {0}. Группы из предметов и выданные умения не считаются.

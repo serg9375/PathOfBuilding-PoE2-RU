@@ -4802,6 +4802,7 @@ t["You have 1% less damage taken from hits per stack of fortification:"]="Вы �
 t["You have too many"]="У вас слишком много"
 t["You have too many ascendancy points allocated"]="Распределено слишком много очков Восхождения"
 t["You have too many gem groups allocated. Max allowed is"]="Выбрано слишком много групп камней. Максимум:"
+t["You have too many gem groups allocated. Max allowed is {0}. You have {1} non-item/non-granted gem groups allocated."]="Слишком много групп камней: {1}, а максимум {0}. Группы из предметов и выданные умения не считаются."
 t["You have too many gems in your"]="У вас слишком много камней в"
 t["You have too many passive points allocated"]="Распределено слишком много пассивных очков"
 t["You have too many secondary ascendancy points allocated"]="Распределено слишком много дополнительных очков Восхождения"

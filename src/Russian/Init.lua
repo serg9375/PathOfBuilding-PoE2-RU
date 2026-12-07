@@ -1214,6 +1214,17 @@ russian.drawHook = nil
 russian.inDropDown = false
 
 function DrawString(left, top, align, height, font, text)
+	if russian.suspend == 0 and type(text) == "string" then
+		-- "Current build:  <имя>": подпись переводится, имя билда выводится как есть и там, где его ждёт оригинал
+		local name = text:match("^Current build:  (.*)$")
+		if name then
+			local label = translate("Current build") .. ":"
+			-- метка прижата вправо: заканчивается там, где заканчивается английская "Current build:"
+			local labelX = left + drawStringWidth(height, font, "Current build:") - drawStringWidth(height, font, label)
+			DrawString(labelX, top, align, height, font, label)
+			return drawString(left + drawStringWidth(height, font, "Current build:  "), top, align, height, font, name)
+		end
+	end
 	local orig = text
 	if russian.suspend == 0 then
 		text = translate(text)
