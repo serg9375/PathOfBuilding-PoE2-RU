@@ -558,7 +558,7 @@ local compositeRules = {
 		return ru and ("[" .. a .. "." .. b .. "] " .. ru)
 	end },
 	{ "^(.-) %((.-), (%d+) points%)$", function(name, cls, n)
-		return (lookup(name) or name) .. " (" .. (lookup(cls) or cls) .. ", " .. n .. " " .. russian.Plural(tonumber(n), "очко", "очка", "очков") .. ")"
+		return (lookup(name) or name) .. " (" .. (lookup(cls) or cls) .. ", " .. n .. " оч.)"
 	end },
 	-- Моды в квадратных скобках (подсказки списков модов): "[+(312-351) to Armour]"
 	{ "^%[(.+)%]$", function(inner)
@@ -595,12 +595,19 @@ local compositeRules = {
 	{ "^Path of Building Community Fork (v.+)$", function(v)
 		return "Path of Building (PoE2), русская версия " .. v
 	end },
+	-- Индикатор сортировки списка камней ("Sorting 83%")
+	{ "^Sorting (%d+%%)$", function(p)
+		return "Сортировка " .. p
+	end },
+	{ "^The default location is: '(.+)'$", function(path)
+		return "Папка по умолчанию: '" .. path .. "'"
+	end },
 	-- Подсказки сравнения предметов: слот подставляется в шаблон
 	{ "^Equipping this item in (.+) will give you:$", function(slot)
-		return "Если надеть этот предмет в слот «" .. (lookup(slot) or slot) .. "», вы получите:"
+		return "Если надеть в слот «" .. (lookup(slot) or slot) .. "»:"
 	end },
 	{ "^Removing this item from (.+) will give you:$", function(slot)
-		return "Если снять этот предмет из слота «" .. (lookup(slot) or slot) .. "», вы получите:"
+		return "Если снять из слота «" .. (lookup(slot) or slot) .. "»:"
 	end },
 	-- "[+7 (+0.0%) per point]" в подсказках узлов древа
 	{ "^%[(.-) per point%]$", function(inner)
@@ -1211,6 +1218,44 @@ function DrawString(left, top, align, height, font, text)
 	if russian.suspend == 0 then
 		text = translate(text)
 	end
+	if russian.calcHeader and font == "VAR BOLD" and type(text) == "string" then
+		text = (s_gsub(text, "Энергетический щит", "Энерг. щит"))
+	end
+	if russian.calcRight and russian.calcHeader and align == "LEFT" and height == 16 and type(text) == "string" then
+		-- Заголовок секции Расчётов ("Характеристики:") и значение справа ("150, 173, 146") должны уместиться до кнопок
+		-- сворачивания: если не помещаются, оба выводятся шрифтом поменьше. Ширина значения известна по прошлым кадрам
+		if font == "VAR BOLD" then
+			local plain = s_gsub(s_gsub(text, "%^x%x%x%x%x%x%x", ""), "%^%d", "")
+			plain = s_gsub(plain, ":$", "")
+			local headW = drawStringWidth(16, font, text)
+			local extraW = russian.calcExtra[plain] or 0
+			local avail = russian.calcRight - left
+			local fit = 16
+			if extraW > 0 and headW + 8 + extraW > avail then
+				fit = 12
+				for _, h in ipairs({ 14, 12 }) do
+					if (headW + 8 + extraW) * h / 16 <= avail then
+						fit = h
+						break
+					end
+				end
+			end
+			russian.calcHeadKey, russian.calcHeadTop, russian.calcFit = plain, top, fit
+			if fit < 16 then
+				top = top + math.floor((16 - fit) / 2)
+				height = fit
+			end
+			russian.calcHeadEnd = left + drawStringWidth(fit, font, text)
+		elseif font == "VAR" and top == russian.calcHeadTop and russian.calcHeadKey then
+			russian.calcExtra[russian.calcHeadKey] = drawStringWidth(16, font, text)
+			local fit = russian.calcFit or 16
+			if fit < 16 then
+				left = math.min(left, russian.calcHeadEnd + 8)
+				top = top + math.floor((16 - fit) / 2)
+				height = fit
+			end
+		end
+	end
 	local fitWidth = russian.fitWidth
 	if fitWidth and type(text) == "string" and drawStringWidth(height, font, text) > fitWidth then
 		local fit = fitHeight(height, font, text, fitWidth)
@@ -1255,6 +1300,12 @@ end
 function DrawStringWidth(height, font, text)
 	if russian.suspend == 0 then
 		text = translate(text)
+	end
+	if russian.wrapFont and font == "VAR" then
+		font = russian.wrapFont
+	end
+	if russian.calcHeader and font == "VAR BOLD" and type(text) == "string" then
+		text = (s_gsub(text, "Энергетический щит", "Энерг. щит"))
 	end
 	return drawStringWidth(height, font, text)
 end
@@ -1321,9 +1372,29 @@ function editClass:Draw(...)
 	if buf and buf ~= "" and not self.hasFocus and (self.gems or prompt == "Label") then
 		self.buf = translate(buf)
 	end
+	-- Поле названия камня получает фокус с выделенным целиком текстом (английское имя, ^0 - цвет выделения):
+	-- пока выделено всё, показываем русское название, индексы выделения временно пересчитываем
+	local caret, sel = self.caret, self.sel
+	local swapped
+	if self.gems and buf and buf ~= "" and self.hasFocus and sel and caret and not self.drag
+		and math.min(caret, sel) == 1 and math.max(caret, sel) == #buf + 1 then
+		local ruBuf = translate(buf)
+		if ruBuf ~= buf then
+			swapped = true
+			self.buf = ruBuf
+			if caret > sel then
+				self.caret, self.sel = #ruBuf + 1, 1
+			else
+				self.caret, self.sel = 1, #ruBuf + 1
+			end
+		end
+	end
 	russian.suspend = russian.suspend + 1
 	local ok, err = pcall(editDraw, self, ...)
 	russian.suspend = russian.suspend - 1
+	if swapped then
+		self.caret, self.sel = caret, sel
+	end
 	self.prompt, self.placeholder, self.buf = prompt, placeholder, buf
 	if not ok then
 		error(err, 0)
@@ -1525,7 +1596,17 @@ do
 	local calcClass = common.classes.CalcSectionControl
 	local calcContent = calcClass.DrawContent
 	function calcClass:DrawContent(drawX, ...)
-		return withBound(drawX + 4, nil, calcContent, self, drawX, ...)
+		-- Заголовок секции + значение ("Энергетический щит: 4,490") не помещаются до кнопок сворачивания: в заголовках сокращаем
+		local prev, prevRight = russian.calcHeader, russian.calcRight
+		local _, drawWidth, _, _, isOverlay = ...
+		russian.calcHeader = true
+		russian.calcRight = type(drawWidth) == "number" and (drawX + drawWidth - (isOverlay and 22 or 44)) or nil
+		russian.calcExtra = russian.calcExtra or { }
+		local ok, err = pcall(withBound, drawX + 4, nil, calcContent, self, drawX, ...)
+		russian.calcHeader, russian.calcRight = prev, prevRight
+		if not ok then
+			error(err, 0)
+		end
 	end
 end
 
@@ -1576,6 +1657,12 @@ do
 	end
 	local dropDraw = dropClass.Draw
 	function dropClass:Draw(...)
+		-- Часть списков (руны в предметах, базы в окне создания предмета) подменяют .list напрямую, минуя SetList:
+		-- ширина раскрытого списка остаётся от прежнего содержимого и обрезает длинные русские пункты
+		if self.enableDroppedWidth and self.list and self.ruListSeen ~= self.list then
+			self.ruListSeen = self.list
+			self:CheckDroppedWidth(true)
+		end
 		if self.dropped and self.droppedWidth and self.droppedWidth > self.width then
 			-- Раскрытый список не должен выходить за правый край экрана
 			local x = self:GetPos()
@@ -1620,6 +1707,39 @@ do
 	local openPopup = main.OpenPopup
 	function main:OpenPopup(...)
 		local popup = openPopup(self, ...)
+		local _, _, popupTitle, popupControls = ...
+		if popup and popupTitle == "Craft Item" and popupControls and popupControls.type and popupControls.base then
+			-- Окно создания предмета: поля типа и базы фиксированной ширины, русские названия длиннее
+			local build = self.modes.BUILD
+			local data = build and build.data
+			local typeNeed, baseNeed = 0, 0
+			for _, label in ipairs(popupControls.type.list or { }) do
+				typeNeed = math.max(typeNeed, drawStringWidth(14, "VAR", translate(label)) + 26)
+			end
+			if data and data.itemBaseLists then
+				for _, bases in pairs(data.itemBaseLists) do
+					for _, base in ipairs(bases) do
+						local label = type(base) == "table" and base.label or base
+						if type(label) == "string" then
+							baseNeed = math.max(baseNeed, drawStringWidth(14, "VAR", translate(label)) + 26)
+						end
+					end
+				end
+			end
+			local typeW = math.min(math.max(popupControls.type.width, typeNeed), 600)
+			local baseW = math.min(math.max(popupControls.base.width, baseNeed), 600)
+			popupControls.type.width = typeW
+			popupControls.base.width = baseW
+			local need = 55 + math.max(typeW, baseW) + 20
+			if popup.width < need then
+				popup.width = need
+				popup.x = function()
+					return math.floor((self.screenW - popup.width) / 2)
+				end
+			end
+			popupControls.type:CheckDroppedWidth(true)
+			popupControls.base:CheckDroppedWidth(true)
+		end
 		if popup and popup.controls then
 			local need = 0
 			for _, c in pairs(popup.controls) do
@@ -1701,6 +1821,89 @@ function launch:OnExit(...)
 	return launchExit(self, ...)
 end
 
+-- Колонка "Ур. N Класс" списка сборок фиксированной ширины 172 px: русские названия классов длиннее,
+-- колонку расширяем за счёт колонки названий
+function russian.PatchBuildList(buildList)
+	if rawget(buildList, "ruListPatched") or not (buildList.colList and buildList.colList[1]) then
+		return
+	end
+	rawset(buildList, "ruListPatched", true)
+	local col = buildList.colList[1]
+	local origWidth = col.width
+	local need, needAt = 172, -10000
+	col.width = function(...)
+		local width = type(origWidth) == "function" and origWidth(...) or origWidth
+		if type(width) ~= "number" then
+			return width
+		end
+		local now = GetTime()
+		if now - needAt > 1000 then
+			needAt = now
+			local widest = 0
+			for i, b in ipairs(buildList.list or { }) do
+				if b.buildName then
+					local ok, text = pcall(buildList.GetRowValue, buildList, 2, i, b)
+					if ok and type(text) == "string" then
+						widest = math.max(widest, drawStringWidth(16, "VAR", translate(text)))
+					end
+				end
+			end
+			need = math.max(172, math.floor(widest + 34)) -- 20 px под полосу прокрутки списка
+		end
+		return width + 172 - math.min(need, math.floor((width + 172) * 0.4))
+	end
+end
+
+-- Правки классов, которые появляются уже после запуска слоя (создаются при первом обращении) и экземпляров,
+-- созданных при запуске: выполняются на ближайших кадрах, по одному разу
+local function patchLate()
+	local tipClass = common.classes.Tooltip
+	if tipClass and not rawget(tipClass, "ruPatched") then
+		tipClass.ruPatched = true
+		-- Строки подсказки переносятся по ширине шрифта "VAR", а рисуются шрифтом с малыми заглавными (FONTIN): реальная
+		-- ширина больше расчётной, и подсказки выходят шире заданного предела. Переносим по шрифту, которым рисуем
+		local addLine = tipClass.AddLine
+		function tipClass:AddLine(size, text, font, ...)
+			local prev = russian.wrapFont
+			russian.wrapFont = (main.showFlavourText and font and font ~= "VAR") and font or nil
+			local ok, err = pcall(addLine, self, size, text, font, ...)
+			russian.wrapFont = prev
+			if not ok then
+				error(err, 0)
+			end
+		end
+	end
+	local itemsClass = common.classes.ItemsTab
+	if itemsClass and not rawget(itemsClass, "ruPatched") then
+		itemsClass.ruPatched = true
+		-- Подсказка выбранного предмета делается шириной до 600 px; длинные русские моды занимают всю ширину, и вкладка
+		-- "Предметы" (подсказка + колонка сравнения) получает горизонтальную прокрутку, уводя подписи слотов за край
+		local addTooltip = itemsClass.AddItemTooltip
+		function itemsClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
+			if tooltip == self.displayItemTooltip and not maxWidth then
+				maxWidth = 500
+			end
+			return addTooltip(self, tooltip, item, slot, dbMode, maxWidth)
+		end
+	end
+	local list = main.modes and main.modes.LIST
+	local buildList = list and list.controls and list.controls.buildList
+	if buildList then
+		russian.PatchBuildList(buildList)
+	end
+	local blClass = common.classes.BuildListControl
+	if blClass and not rawget(blClass, "ruClassPatched") then
+		blClass.ruClassPatched = true
+		-- Окна, создающие свой список сборок (сравнение: импорт из папки), берут тот же класс
+		local ctor = blClass.BuildListControl
+		rawset(blClass, "BuildListControl", function(self, ...)
+			local ret = ctor(self, ...)
+			russian.PatchBuildList(self)
+			return ret
+		end)
+	end
+end
+
 local launchFrame = launch.OnFrame
 local nextSave = 0
 local firstFrame = true
@@ -1723,6 +1926,7 @@ function launch:OnFrame(...)
 		nextSave = GetTime() + 5000
 		russian.SaveMissing()
 	end
+	patchLate()
 	if main.mode == "BUILD" and not main.newMode then
 		fitTopBar(main.modes.BUILD)
 	end

@@ -1,9 +1,9 @@
-﻿-- Path of Building: русская локализация
+-- Path of Building: русская локализация
 --
 -- Module: Russian Audit
 -- Dev-only: обход живого дерева контролов по всем экранам/окнам, сбор выведенного текста и проверки
 -- (английские остатки, обрезка, наложение, плейсхолдеры). Включается POB_RU_AUDIT=<каталог отчёта>;
--- POB_RU_BUILD=<имя .xml из src/Builds>; POB_RU_NOSHOT=1 - без скриншотов; POB_RU_ONLY=<шаблон имён сцен>;
+-- POB_RU_BUILD=<имя .xml из src/Builds>; POB_RU_NOSHOT=1 - без скриншотов; POB_RU_ONLY=<шаблоны (Lua) имён, через | сцен>;
 -- POB_RU_TAG=<ru|en> (en: слой перевода выключен POB_RU_OFF=1, для сравнения чисел).
 -- Запуск: ru\tools\audit_ui.ps1 <каталог> [имя сборки.xml]
 local russian, main = ...
@@ -305,7 +305,10 @@ local function analyzeRecs(scene, recs, ctls, kindPrefix, baselineKeys)
 			end
 		end
 		-- пересечение с чужими рамками контролов
-		if plain:match("%S") and not r.vp and kindPrefix == "" then
+		-- Подсказки (подслой 100) и раскрытые списки/списки камней (подслой выше нуля, пока нет окна) рисуются поверх контролов
+		-- на своём непрозрачном фоне: это не наложение
+		local overlay = r.sub >= 100 or (r.sub > 0 and not main.popups[1])
+		if plain:match("%S") and not r.vp and kindPrefix == "" and not overlay then
 			local area = (r.x1 - r.x0) * (r.y1 - r.y0)
 			for _, b in ipairs(boxes) do
 				local dx, dy = overlapArea(r, { x0 = b.x, x1 = b.x + b.w, y0 = b.y, y1 = b.y + b.h })
@@ -475,8 +478,14 @@ local function elementRows(scene, ctls)
 					local selW = (c.width or 100) - 20
 					local flag = ""
 					if i == c.selIndex and width > selW and e.shown then
-						flag = "SELECTED_TRUNCATED"
-						fail(scene, "DROPDOWN_SELECTED", e.path, label, ru, string.format("width=%d>%d", width, selW))
+						-- слой перевода ужимает подпись выбранного пункта до 10 px (russian.inDropDown); сбой - только если и так не влезает
+						local w12 = DrawStringWidth(math.min(lineH, 10), "VAR", ru)
+						if w12 > selW then
+							flag = "SELECTED_TRUNCATED"
+							fail(scene, "DROPDOWN_SELECTED", e.path, label, ru, string.format("width=%d>%d (10px: %d)", width, selW, w12))
+						else
+							flag = "SELECTED_SHRUNK"
+						end
 					end
 					if width > limit and e.shown then
 						flag = flag .. "ITEM_TRUNCATED"
@@ -580,7 +589,11 @@ end
 -- opts: dropdowns=true, tooltips=true, shotDropdowns, shotTips, crop (rect), noShot, popupCrop
 local function scene(name, setup, opts)
 	opts = opts or { }
-	if only and not name:find(only) then return end
+	if only then
+		local hit
+		for pat in only:gmatch("[^|]+") do if name:find(pat) then hit = true break end end
+		if not hit then return end
+	end
 	currentScene = name
 	scenes = scenes + 1
 	recFilter = nil
