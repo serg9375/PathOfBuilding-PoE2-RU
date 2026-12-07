@@ -636,7 +636,7 @@ local scenarios = LoadModule("Russian/AuditScenes")
 
 local function findBuild()
 	local want = os.getenv("POB_RU_BUILD")
-	local dir = main.buildPath
+	local dir = os.getenv("POB_RU_BUILDS") or main.buildPath
 	if not dir:match("[/\\]$") then dir = dir .. "/" end
 	local handle = NewFileSearch(dir .. "*.xml")
 	local first

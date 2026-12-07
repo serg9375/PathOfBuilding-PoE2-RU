@@ -708,3 +708,14 @@ up to 40% more damage over time to the skills it supports.	до 40% увелич
 used in-game to calculate the estimate shown on the character sheet.	что игра использует для оценки на листе персонажа.
 will allocate any attribute nodes in the path to the selected attribute	установит выбранную характеристику всем узлам характеристик на пути
 with no penalty for targets within 2 metres and up to 90% less Accuracy for targets further than 12 metres away-	без штрафа для целей ближе 2 метров и до 90% меньшей меткости для целей дальше 12 метров -
+Current Path	Текущий путь
+Font	Шрифт
+POSITIVE	Положит.
+NEGATIVE	Отрицат.
+Enter name for this passive tree:	Название древа:
+Enter passive tree link:	Ссылка на древо:
+Enchant #1:	Чары №1:
+Enchant #2:	Чары №2:
+No changes from unallocating this node.	Снятие этого узла ничего не меняет.
+No changes from allocating this node or the nodes leading to it.	Выбор этого узла и ведущих к нему узлов ничего не меняет.
+No changes from unallocating this node or the nodes leading to it.	Снятие этого узла и ведущих к нему узлов ничего не меняет.

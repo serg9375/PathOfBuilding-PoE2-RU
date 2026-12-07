@@ -964,7 +964,8 @@ lookup = function(body)
 				-- Значение с английскими словами, которое не нашлось, не склеиваем с переведённой подписью:
 				-- иначе строка считается переведённой, и её английский хвост не получает шанса
 				-- быть переведённым по частям (цветовые коды) или попасть в Missing.txt
-				if trValue or not s_find(value, "%a%a") then
+				-- (название сборки пользователя - его собственный текст, подпись "Current build:" переводится всегда)
+			if trValue or not s_find(value, "%a%a") or label == "Current build" or s_find(value, "^%a?:?[/\\]") then
 					result = trLabel .. sep .. (trValue or value)
 				end
 			end
@@ -1025,6 +1026,19 @@ function russian.Translate(text)
 		result = translate(head) .. s_gsub(tail, "%(replacing ", "(заменяет ")
 	elseif s_find(text, "[\208\209]") and s_find(text, "(replacing ", 1, true) then
 		result = (s_gsub(text, "%(replacing ", "(заменяет "))
+	elseif s_find(text, "[\208\209]") and (function()
+		-- Подпись предмета PoB "+4 Elemental Bow, Лук стража": английское шаблонное имя и уже русская база
+		local prefix = text:match("^%^x%x%x%x%x%x%x") or text:match("^%^%d") or ""
+		local head, rest = text:sub(#prefix + 1):match("^([^\208\209\n]-), ([^\n]*[\208\209].*)$")
+		if head and s_find(head, "%a%a") then
+			local ru, ok = translateSegment(head, true)
+			if ok then
+				result = prefix .. ru .. ", " .. rest
+				return true
+			end
+		end
+	end)() then
+		-- result уже задан
 	elseif s_find(text, "[\208\209]") or not s_find(text, "%a") then
 		-- Уже по-русски или без слов
 		result = text

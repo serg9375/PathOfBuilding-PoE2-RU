@@ -1,7 +1,7 @@
 ﻿# Dev-only: обход интерфейса PoB на отдельном рабочем столе (см. src/Russian/Audit.lua).
-# Запуск: powershell -File ru\tools\audit_ui.ps1 <каталог отчёта> [имя сборки.xml] [-Tag ru|en] [-NoShot] [-Only шаблон]
+# Запуск: powershell -File ru\tools\audit_ui.ps1 <каталог отчёта> [имя сборки.xml] [-Tag ru|en] [-NoShot] [-Only шаблон] [-Builds каталог_копии]
 # Окно PoB стартует свёрнутым без активации; мышь и клавиатура пользователя не используются.
-param([Parameter(Mandatory)][string]$Out, [string]$Build = "", [string]$Tag = "ru", [switch]$NoShot, [string]$Only = "", [int]$TimeoutSec = 900)
+param([Parameter(Mandatory)][string]$Out, [string]$Build = "", [string]$Tag = "ru", [switch]$NoShot, [string]$Only = "", [int]$TimeoutSec = 900, [string]$Builds = "")
 
 $root = (Resolve-Path "$PSScriptRoot\..\..").Path
 New-Item -ItemType Directory -Force $Out | Out-Null
@@ -35,6 +35,7 @@ $env:POB_RU_TAG = $Tag
 if ($Build) { $env:POB_RU_BUILD = $Build } else { Remove-Item Env:POB_RU_BUILD -ErrorAction SilentlyContinue }
 if ($NoShot) { $env:POB_RU_NOSHOT = "1" } else { Remove-Item Env:POB_RU_NOSHOT -ErrorAction SilentlyContinue }
 if ($Only) { $env:POB_RU_ONLY = $Only } else { Remove-Item Env:POB_RU_ONLY -ErrorAction SilentlyContinue }
+if ($Builds) { $env:POB_RU_BUILDS = (Resolve-Path $Builds).Path.Replace([string][char]92, "/") } else { Remove-Item Env:POB_RU_BUILDS -ErrorAction SilentlyContinue }
 if ($Tag -eq "en") { $env:POB_RU_OFF = "1" } else { Remove-Item Env:POB_RU_OFF -ErrorAction SilentlyContinue }
 Remove-Item Env:POB_RU_SHOTS -ErrorAction SilentlyContinue
 Get-ChildItem $Out -File | Remove-Item -ErrorAction SilentlyContinue
