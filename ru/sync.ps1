@@ -62,6 +62,12 @@ if ($LASTEXITCODE -eq 0) {
 	}
 	$short = git rev-parse --short upstream/dev
 	& git merge --no-edit -m "Слияние upstream/dev $short" upstream/dev
+	if ($LASTEXITCODE -ne 0 -and "$(git diff --name-only --diff-filter=U)" -eq 'manifest.xml') {
+		# manifest.xml правим сами (URL форка, sha1) - берём апстримовский, ниже он пересоберётся (ru/manifest.ps1)
+		Invoke-Git checkout --theirs manifest.xml
+		Invoke-Git add manifest.xml
+		Invoke-Git commit --no-edit
+	}
 	if ($LASTEXITCODE -ne 0) {
 		$conflicts = git diff --name-only --diff-filter=U
 		& git merge --abort
@@ -108,6 +114,7 @@ if (-not $merged -and -not ($Force -or $signature -ne $previous)) {
 }
 python ru\tools\build_ui.py
 if ($LASTEXITCODE -ne 0) { throw 'Сборка словаря интерфейса завершилась с ошибкой' }
+& $PSScriptRoot\manifest.ps1
 
 # ---------------------------------------------------------------- итоги
 
@@ -135,7 +142,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 Step 'Коммит и пуш'
-Invoke-Git add -- src/Russian/Data ru/ui_tr ru/ui_overrides.tsv
+Invoke-Git add -- src/Russian/Data ru/ui_tr ru/ui_overrides.tsv manifest.xml
 if (git diff --cached --name-only) {
 	Invoke-Git commit -m "Русские данные из клиента игры, $(Get-Date -Format 'yyyy-MM-dd')" -m 'Co-authored-by: OpenBot <335604065+openbotgit[bot]@users.noreply.github.com>'
 } elseif (-not $merged) {
