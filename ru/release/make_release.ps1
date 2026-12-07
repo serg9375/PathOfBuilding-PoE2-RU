@@ -13,7 +13,7 @@ $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path -Parent (Split-Path -Parent $PSScriptRoot))
 
 & ru\manifest.ps1
-if (git status --porcelain --untracked-files=no) { throw 'Есть незакоммиченные изменения (в т.ч. manifest.xml после пересчёта): закоммитьте, потом собирайте релиз.' }
+if (git status --porcelain --untracked-files=no -- manifest.xml manifest.cfg src runtime) { throw 'Есть незакоммиченные изменения в manifest.xml, src или runtime (в т.ч. после пересчёта манифеста): закоммитьте, потом собирайте релиз.' }
 
 $manifest = Get-Content manifest.xml -Raw
 $version = ([xml]$manifest).PoBVersion.Version.number
