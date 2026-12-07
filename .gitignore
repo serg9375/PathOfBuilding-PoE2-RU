@@ -71,3 +71,6 @@ runtime/SimpleGraphic/Screenshots/
 runtime/SimpleGraphic/SimpleGraphic.cfg
 
 ru/audit/elements.tsv
+
+# Russian fork release output
+ru/release/dist/
