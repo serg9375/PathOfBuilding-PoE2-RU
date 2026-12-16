@@ -62,13 +62,17 @@ if ($LASTEXITCODE -eq 0) {
 	}
 	$short = git rev-parse --short upstream/dev
 	& git merge --no-edit -m "Слияние upstream/dev $short" upstream/dev
-	if ($LASTEXITCODE -ne 0 -and "$(git diff --name-only --diff-filter=U)" -eq 'manifest.xml') {
+	$mergeExit = $LASTEXITCODE
+	$unmerged = @(git diff --name-only --diff-filter=U)
+	if ($mergeExit -ne 0 -and $unmerged.Count -gt 0 -and @($unmerged | Where-Object { $_ -ne 'manifest.xml' -and $_ -ne 'manifest.cfg' }).Count -eq 0) {
 		# manifest.xml правим сами (URL форка, sha1) - берём апстримовский, ниже он пересоберётся (ru/manifest.ps1)
-		Invoke-Git checkout --theirs manifest.xml
-		Invoke-Git add manifest.xml
+		# manifest.cfg у форка свой (исключает runtime/SimpleGraphic/Screenshots и SimpleGraphic.log) - оставляем наш
+		if ($unmerged -contains 'manifest.xml') { Invoke-Git checkout --theirs manifest.xml; Invoke-Git add manifest.xml }
+		if ($unmerged -contains 'manifest.cfg') { Invoke-Git checkout --ours manifest.cfg; Invoke-Git add manifest.cfg }
 		Invoke-Git commit --no-edit
+		$mergeExit = 0
 	}
-	if ($LASTEXITCODE -ne 0) {
+	if ($mergeExit -ne 0) {
 		$conflicts = git diff --name-only --diff-filter=U
 		& git merge --abort
 		Write-Host 'Конфликт при слиянии, слияние отменено. Файлы:' -ForegroundColor Yellow
