@@ -716,3 +716,15 @@ Ctrl + Shift + LMB/RMB/MMB	Ctrl + Shift + ЛКМ/ПКМ/СКМ
 Allocate node to weapon set 1 / 2 / 3	Выбрать узел для набора оружия 1 / 2 / 3
 Alt + MWheel	Alt + колесо
 Change weapon set allocation mode	Сменить режим выбора узлов для наборов оружия
+MH Life Leech Base	База похищ. здор. ОсР
+MH Mana Leech Base	База похищ. маны ОсР
+MH ES Leech Base	База похищ. ЭЩ ОсР
+OH Life Leech Base	База похищ. здор. ОР
+OH Mana Leech Base	База похищ. маны ОР
+OH ES Leech Base	База похищ. ЭЩ ОР
+Decay Uptime	Время Разложения
+Minion Physical Max Hit	Присп. макс. физ. удар
+Minion Fire Max Hit	Присп. макс. удар огнём
+Minion Cold Max Hit	Присп. макс. удар холодом
+Minion Lightning Max Hit	Присп. макс. удар молнией
+Minion Chaos Max Hit	Присп. макс. удар хаосом

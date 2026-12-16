@@ -483,6 +483,11 @@ local compositeRules = {
 	{ "^Tip: Hold Shift to display a tooltip for the granted skills?%.$", function()
 		return "Подсказка: Удерживайте Shift, чтобы показать описание дарованного умения."
 	end },
+	-- Предупреждение боковой панели: "You do not meet the Strength requirement of <предмет или камень>"
+	{ "^(You do not meet the %a+ requirement of) (.+)$", function(head, source)
+		local ru = uiStrings[head]
+		return ru and (ru .. " " .. (lookup(source) or source))
+	end },
 	-- Тексты предметов, которых нет в клиенте как шаблонов
 	{ "^Grants Skill: Level (%S+) (.+)$", function(lvl, gem)
 		local ru = skillName(gem)

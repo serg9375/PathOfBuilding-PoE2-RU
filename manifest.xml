@@ -1381,9 +1381,9 @@
 	<File name="Russian/Data/Passives.lua" part="program" sha1="4f511777b91eacf93f7ae6eb9c1eaf22f69f162e" />
 	<File name="Russian/Data/StatDescriptions.lua" part="program" sha1="eda781f210b151124c3cbd5f3bc336ed1ed84657" />
 	<File name="Russian/Data/StatReverse.lua" part="program" sha1="3bb06ab8366add2a3642e16d9913faf8a9bb96ed" />
-	<File name="Russian/Data/UI.lua" part="program" sha1="35ef46e9e11ed1790cd8b7d199952cef0864ddcb" />
+	<File name="Russian/Data/UI.lua" part="program" sha1="77442b75086e968b4bedba74d6e6d768ac81636f" />
 	<File name="Russian/Data/Words.lua" part="program" sha1="03143bf40548c7443ea08588cfd25763d65f2724" />
-	<File name="Russian/Init.lua" part="program" sha1="991d3e685f17a0cd505fa70d5f60b9a468f2f7fc" />
+	<File name="Russian/Init.lua" part="program" sha1="983eace8f7336bf40ae8db16046295ab4006c63f" />
 	<File name="Russian/Legacy.lua" part="program" sha1="31d84276a3b53f4831cf41c06ddd0cf3819d8b6d" />
 	<File name="Russian/Shots.lua" part="program" sha1="dc6cc6fce65b1acada8b881ac4da7b09a3390022" />
 	<File name="UpdateApply.lua" part="program" sha1="747d1e0687c60bad17fc2e04e6b020679c83a0bc" />
