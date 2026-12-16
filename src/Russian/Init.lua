@@ -334,6 +334,17 @@ local function noteMissing(text)
 end
 
 local lookup
+-- Апстрим ключует data.itemBases по id метаданных; по названию ищем через itemBasesByName
+-- (откат на itemBases[название] - для старого кода, где ключом было название)
+local function isItemBase(name)
+	if not data then
+		return false
+	end
+	if data.itemBasesByName then
+		return data.itemBasesByName[name] ~= nil
+	end
+	return data.itemBases ~= nil and data.itemBases[name] ~= nil
+end
 
 -- Русское склонение по числу: 1 предупреждение / 2 предупреждения / 5 предупреждений
 local function ruPlural(n, one, few, many)
@@ -616,6 +627,40 @@ local compositeRules = {
 	{ "^%(replacing (.+)%)$", function(name)
 		return "(заменяет " .. (lookup(name) or name) .. ")"
 	end },
+	-- Строки разбивок в Calcs: "= 15.00% more damage taken", "45.00% of Maximum ailment DPS", "(10.0% per second)"
+	-- "Interlude 2: Qimah": названия некоторых областей наград за задания отсутствуют в клиенте, остаются как есть
+	{ "^Interlude (%d+): (.+)$", function(n, area)
+		return "Интерлюдия " .. n .. ": " .. (lookup(area) or area)
+	end },
+	-- Сортировка базы уникальных: "Sort by Fire Max Hit", "Sort by Minion Fire Max Hit"
+	{ "^Sort by (.+ Max Hit)$", function(what)
+		local minion = what:match("^Minion (.+)$")
+		local ru = lookup(minion or what)
+		if not ru then
+			return nil
+		end
+		return "Сортировка: " .. (minion and ("приспешник, " .. lowerFirst(ru)) or ru)
+	end },
+	-- Список камней в группе: "1/0 (Superseded)" - число гнёзд и причина в скобках
+	{ "^([%d/]+) (%(.+%))$", function(n, reason)
+		local ru = lookup(reason)
+		return ru and (n .. " " .. ru)
+	end },
+	-- Названия модов-мастерства в данных: "- A Solid Plan"
+	{ "^%- (%a.+)$", function(rest)
+		local ru = names[rest]
+		return ru and ("- " .. ru)
+	end },
+	{ "^= ([%d%.,]+%%? .+)$", function(rest)
+		local ru = lookup(rest)
+		return ru and ("= " .. lowerFirst(ru))
+	end },
+	{ "^([%d%.,]+)%% of Maximum ailment DPS$", function(p)
+		return p .. "% от максимального УВС состояния"
+	end },
+	{ "^%(([%d%.,]+)%% per second%)$", function(p)
+		return "(" .. p .. "% в секунду)"
+	end },
 	{ "^Grants Summon (.+)$", function(gem)
 		local ru = names["Summon " .. gem] or names[gem]
 		return ru and ("Дарует умение " .. ru)
@@ -736,6 +781,21 @@ local function translateComposite(body)
 			return ruOuter .. " (" .. ruInner .. ")"
 		end
 	end
+	-- Подпись базы в списке выбора: "База (Level 23)", "База (#2)", "База (строка неявного свойства)"
+	local baseOuter, baseInner = body:match("^([^%(]-)%s+%((.+)%)$")
+	if baseOuter and isItemBase(baseOuter) and names[baseOuter] then
+		local level = baseInner:match("^Level (%d+)$")
+		if level then
+			return names[baseOuter] .. " (уровень " .. level .. ")"
+		elseif baseInner:match("^#%d+$") then
+			return names[baseOuter] .. " (" .. baseInner .. ")"
+		else
+			local ruInner = lookup(baseInner)
+			if ruInner then
+				return names[baseOuter] .. " (" .. ruInner .. ")"
+			end
+		end
+	end
 	-- Названия свойств-зачарований: "Enchantment A and B"
 	local enchantBody = body:match("^Enchantment (.+)$")
 	if enchantBody then
@@ -808,10 +868,10 @@ local function translateComposite(body)
 	-- Название предмета: "Имя, База" (имя редкого предмета - текст игры, переводим базу)
 	-- и магический "Приставка База суффикс"
 	local itemName, itemBase = body:match("^(.-), ([^,]+)$")
-	if itemBase and data and data.itemBases and data.itemBases[itemBase] and names[itemBase] then
+	if itemBase and isItemBase(itemBase) and names[itemBase] then
 		return (uiStrings[itemName] or names[itemName] or namesFold[foldKey(itemName)] or itemName) .. ", " .. names[itemBase]
 	end
-	if data and data.itemBases and not s_find(body, "[%d%(%)%%:]") then
+	if data and (data.itemBasesByName or data.itemBases) and not s_find(body, "[%d%(%)%%:]") then
 		local words = { }
 		for word in body:gmatch("%S+") do
 			t_insert(words, word)
@@ -819,7 +879,7 @@ local function translateComposite(body)
 		for len = math.min(5, #words), 2, -1 do
 			for first = 1, #words - len + 1 do
 				local base = t_concat(words, " ", first, first + len - 1)
-				if data.itemBases[base] and names[base] then
+				if isItemBase(base) and names[base] then
 					local before = t_concat(words, " ", 1, first - 1)
 					local after = t_concat(words, " ", first + len)
 					local ruBefore = before == "" and "" or (names[before] and (names[before] .. " "))
@@ -972,7 +1032,7 @@ lookup = function(body)
 				-- иначе строка считается переведённой, и её английский хвост не получает шанса
 				-- быть переведённым по частям (цветовые коды) или попасть в Missing.txt
 				-- (название сборки пользователя - его собственный текст, подпись "Current build:" переводится всегда)
-			if trValue or not s_find(value, "%a%a") or label == "Current build" or s_find(value, "^%a?:?[/\\]") then
+			if trValue or not s_find(value, "%a%a") or label == "Current build" or s_find(value, "^%a?:?[/\\]") or s_find(value, "^%.%.%.[/\\]") then
 					result = trLabel .. sep .. (trValue or value)
 				end
 			end

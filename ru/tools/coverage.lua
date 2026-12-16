@@ -48,6 +48,7 @@ local totals = { }
 local function check(cat, text)
 	if type(text) ~= "string" then return end
 	for line in (text .. "\n"):gmatch("([^\n]*)\n") do
+		line = line:gsub("^{[^}]*}", "") -- теги {variant:N}, {unscalable}: PoB убирает их при показе
 		if line:match("%a") then
 			totals[cat] = (totals[cat] or 0) + 1
 			local key = cat .. "\t" .. line
@@ -122,7 +123,8 @@ safe("tree", function()
 		check("passive.name", node.dn)
 		local tt = newTooltip()
 		safe("node " .. tostring(node.dn), function()
-			viewer:AddNodeTooltip(tt, node, build)
+			node.finalModList = node.finalModList or node.modList
+			viewer:AddNodeTooltip(tt, node, build, 0)
 		end)
 		checkTooltip("passive.tooltip", tt)
 	end
@@ -148,14 +150,22 @@ safe("uniques", function()
 end)
 
 safe("bases", function()
-	for name, base in pairs(data.itemBases) do
-		check("base.name", name)
+	for _, base in pairs(data.itemBases) do
+		check("base.name", base.name)
 		check("base.type", base.type)
 		check("base.subType", base.subType)
 		check("base.implicit", base.implicit)
 		if base.tags then
 			for tag in pairs(base.tags) do
 				-- теги внутренние, не показываются
+			end
+		end
+	end
+	-- подписи выпадающего списка баз: "База (Level 23)", "База (#2)", "База (неявное свойство)"
+	for _, list in pairs(data.itemBaseLists or { }) do
+		for _, entry in ipairs(list) do
+			if entry.label ~= entry.name then
+				check("base.label", entry.label)
 			end
 		end
 	end
