@@ -161,3 +161,39 @@ warriors under Kaom
 warriors under Rakiata
 with no penalty for targets within 2 metres and up to 90% less Accuracy for targets further than 12 metres away-
 — Unscalable Value$
+1 / %.3fs
+<div class="card">
+<div class="container">
+<html lang="en">
+<meta charset="UTF-8">
+Base Type Id
+Flat
+Flesh
+Geofri's Sanctuary, Revered Vestments
+HC SSF
+HC SSF R
+Hex
+ImportFromNodeList] Invalid variant override for node
+Load] Invalid variant override for node
+MAXMONK
+Maxroll
+Mine
+Offhand3
+Pastebin
+Path of Building
+Path of Building (PoE2)
+Path of Exile 2
+PoE 2
+PoE2
+PoEAPI
+SSF R
+Scale
+Shift +
+Shrine Sceptre (Purity of Fire)
+Tabula Rasa, Garment
+The Adorned, Diamond
+Weapon3
+Xbox
+pobb.in
+poe.ninja
+poe2db.tw

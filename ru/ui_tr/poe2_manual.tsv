@@ -1019,3 +1019,208 @@ your total Dexterity support gems.	вашего общего числа камн
 your total Intelligence support gems.	вашего общего числа камней поддержки интеллекта.
 your total Strength support gems.	вашего общего числа камней поддержки силы.
 You have too many gem groups allocated. Max allowed is {0}. You have {1} non-item/non-granted gem groups allocated.	Слишком много групп камней: {1}, а максимум {0}. Группы из предметов и выданные умения не считаются.
+# of Buried Blades in your Presence	# вкопанных клинков в вашем присутствии
+# of Hazards triggered in past 8s	# помех сработало за последние 8 с
+# of seconds stationary	# секунд без движения
+% of `dmgType` leeched as `resource`	% урона (`dmgType`), похищаемого как `resource`
+%.2f Ignites per second, %.2f base Energy each (Monster Power x unmitigated Ignite damage / enemy Ailment Threshold, up to Monster Power)	%.2f поджогов в секунду, по %.2f базовой энергии за каждый (угроза монстра × неослабленный урон поджога / порог состояний врага, не более угрозы монстра)
+%.2f Shocks per second, %.2f base Energy each (Monster Power)	%.2f шоков в секунду, по %.2f базовой энергии за каждый (угроза монстра)
+(%.1f DPS)	(%.1f УВС)
+(%.1f%% leech uptime; non-overlapping instances use average roll)	(%.1f%% времени действия похищения; непересекающиеся эффекты используют среднее значение)
+(100% of leech is instant)	(100% похищения мгновенно)
+(Critical Weakness)	(критическая уязвимость)
+(Decay inflicted per second)	(Разложение накладывается в секунду)
+(Decay removed per second)	(Разложение снимается в секунду)
+(Decay uptime)	(время действия Разложения)
+(Energy per second)	(энергия в секунду)
+(Estimated impact of cooldown alignment and trigger chance)	(оценка влияния совпадения перезарядки и шанса срабатывания)
+(Main Hand)	(основная рука)
+(Off Hand)	(вторая рука)
+(active instance over-time amount)	(количество активного эффекта за время)
+(active instances when no hit crits)	(активные эффекты, если ни один удар не крит)
+(average active at once)	(в среднем одновременно активно)
+(average base leech)	(средний базовый объём похищения)
+(base damage)	(базовый урон)
+(base leech duration)	(базовая длительность похищения)
+(capped at 100%%)	(ограничено 100%%)
+(crit instances)	(критические эффекты)
+(doubled effect of Flames of Chayula on you)	(удвоенный эффект Огней Чаюлы на вас)
+(each capped at %.2f base Energy, as no more can be stored)	(каждый ограничен %.2f базовой энергии, так как больше не вместить)
+(enemy is always Decayed)	(враг всегда с Разложением)
+(expected roll)	(ожидаемое значение)
+(extra damage while target has Decay)	(доп. урон, пока у цели есть Разложение)
+(from other sources)	(из других источников)
+(gain on hit)	(прирост при ударе)
+(gain per hit)	(прирост за удар)
+(increased Energy gained)	(увеличение получаемой энергии)
+(instant leech)	(мгновенное похищение)
+(instant portion)	(мгновенная часть)
+(leech amount modifier)	(модификатор объёма похищения)
+(leech duration)	(длительность похищения)
+(maximum guard	(максимум обороны
+(min + (max - min) x expected roll)	(мин + (макс - мин) × ожидаемое значение)
+(non-crit portion)	(некритическая часть)
+(non-instant portion)	(немгновенная часть)
+(over-time leech per hit)	(похищение за время на удар)
+(over-time leech)	(похищение за время)
+(trigger rate cap)	(предел частоты срабатывания)
+(triggers per use, %.0f stored Energy / %.2f average Energy per trigger)	(срабатываний за использование, %.0f накопленной энергии / %.2f средней энергии на срабатывание)
+(uptime with %.2f active instances)	(время действия при %.2f активных эффектах)
+(uses average instance, not strongest active instance)	(берётся средний эффект, а не сильнейший активный)
+, clamped at 99% slower	, не медленнее чем на 99%
+, rounded up to nearest server tick	, с округлением вверх до ближайшего тика сервера
+-- Select Metric --	-- Выберите показатель --
+-20% Less Accuracy	20% меньше меткости
+-30% Reduced Movement Speed	30% снижение скорости передвижения
+20% less Elemental Damage taken	20% меньше получаемого урона от стихий
+50% more Elemental Damage	50% больше урона от стихий
+Active Instances	Активные эффекты
+Additional Decay inflicted per second	Доп. Разложение в секунду
+Allies in Presence	Союзники в присутствии
+Already active from	Уже активно от
+Are you Readied?	Вы в боевой стойке?
+Are you in Stealth?	Вы в скрытности?
+Assuming every use kills	Если каждое использование убивает
+Available node options are	Доступные варианты узла:
+Avg. Overlapping	Ср. пересечение
+Base Leech	Базовое похищение
+Base damage per second	Базовый урон в секунду
+Building Power Report	Построение отчёта о силе
+Building Report Paths	Построение путей отчёта
+Chaos Resist Max	Макс. сопр. хаосу
+Charm Charge	Заряд оберега
+Charm Charges used per second	Зарядов оберега в секунду
+Choose	Выбрать
+Cold Resist Max	Макс. сопр. холоду
+Combined Base Leech (alternating weapons)	Суммарное базовое похищение (оружие попеременно)
+Combined Base Leech (alternating, non-overlapping)	Суммарное базовое похищение (попеременно, без пересечения)
+Combined Base Leech (both weapons hit as one)	Суммарное базовое похищение (оба оружия бьют как одно)
+Combined Base Leech (both weapons hit separately)	Суммарное базовое похищение (оба оружия бьют раздельно)
+Condition: Not Ignore Movement Penalties	Условие: не игнорирует штрафы к передвижению
+Crit Base Leech	Базовое похищение (крит)
+Crit Dmg	Крит. урон
+Critical Hit	Критический удар
+Critical Weakness stacks	Стаки критической уязвимости
+Critical hits have no added effect due to damage cap	Критические удары не дают доп. эффекта из-за предела урона
+Custom modifiers	Свои модификаторы
+Damage Type	Тип урона
+Decay Debuff	Дебафф Разложения
+Decay Inflicted	Наложено Разложения
+Decay Inflicted/s	Наложено Разложения/с
+Decay Uptime	Время действия Разложения
+Decay inflicted on the enemy per second by sources Path of Building does not calculate,	Разложение, накладываемое на врага в секунду источниками, которые Path of Building не рассчитывает,
+Decayed	С Разложением
+Do you have a	Есть ли у вас
+Does the enemy always have Decay?	Всегда ли на враге Разложение?
+ES % Cost	Цена ЭЩ, %
+ES Leech Amount	Объём похищ. ЭЩ
+ES Leech Base	База похищ. ЭЩ
+ES Leech Duration	Длит. похищ. ЭЩ
+Each enemy's Power is its base Power multiplied by a rarity coefficient	Сила каждого врага равна его базовой силе, умноженной на коэффициент редкости
+Each stack adds +1% to Total Critical Hit Chance against the enemy, up to 10 stacks.	Каждый стак добавляет +1% к общему шансу критического удара по врагу, максимум 10 стаков.
+Effective Base Leech	Эффективное базовое похищение
+Effective Base Leech (average hit; 100% instant)	Эффективное базовое похищение (средний удар; 100% мгновенно)
+Elemental Ailment	Стихийное состояние
+Energy cost of each socketed skill (100 per second of base cast time, 200 per second of added total cast time)	Цена энергии каждого вставленного умения (100 за секунду базового времени сотворения, 200 за секунду добавленного общего времени сотворения)
+Energy per second	Энергия в секунду
+Energy per trigger	Энергия на срабатывание
+Enter the amount of your current Guard buff.	Введите величину вашего текущего баффа Обороны.
+Final Leech Amount	Итоговый объём похищения
+Fire Resist Max	Макс. сопр. огню
+Flask active?	активный флакон?
+Fresh Clip I	Сменный магазин I
+Fresh Clip II	Сменный магазин II
+Gain an additional Weapon Set	Дополнительный набор оружия
+Gain on Hit	Прирост при ударе
+Gain on Hit Rate	Скорость прироста при ударе
+Guard absorbs damage from Hits before your Energy Shield and Life.	Оборона поглощает урон от ударов раньше энергетического щита и здоровья.
+Has Stealth broken Recently?	Скрытность была прервана недавно?
+Has no Energy Shield	Нет энергетического щита
+Hit Dmg	Урон удара
+Hit Share	Доля удара
+Hits against Critically Weak enemies gain up to +10% to Total Critical Hit Chance. Critical Weakness lasts 8 seconds by default.	Удары по критически уязвимым врагам получают до +10% к общему шансу критического удара. Критическая уязвимость по умолчанию длится 8 секунд.
+Inexorable Critical I	Неотвратимые критические удары I
+Inexorable Critical II	Неотвратимые критические удары II
+Instant Leech Amount (average instance)	Объём мгновенного похищения (средний эффект)
+Instant Leech Rate	Скорость мгновенного похищения
+Intimidate is a Debuff that inflicts 10% increased damage taken and 10% reduced damage dealt.	Устрашение — дебафф, повышающий получаемый урон на 10% и снижающий наносимый урон на 10%.
+Is the hit an Opening Blow?	Это открывающий удар?
+Leech %	Похищение, %
+Leech Rate	Скорость похищения
+Leech Speed	Скорость похищения
+Leech per Hit	Похищение за удар
+Leechable Dmg	Урон для похищения
+Life Leech Amount	Объём похищ. здоровья
+Life Leech Base	База похищ. здоровья
+Life Leech Duration	Длит. похищ. здоровья
+MH ES Leech Base	База похищ. ЭЩ (осн. рука)
+MH Life Leech Base	База похищ. здоровья (осн. рука)
+MH Mana Leech Base	База похищ. маны (осн. рука)
+Mana Leech Amount	Объём похищ. маны
+Mana Leech Base	База похищ. маны
+Mana Leech Duration	Длит. похищ. маны
+Maximum Energy	Максимум энергии
+Meta Skills	Мета-умения
+Meta Skills gain Energy in proportion to the Power of the enemies involved.	Мета-умения получают энергию пропорционально силе задействованных врагов.
+Non-Crit Base Leech	Базовое похищение (не крит)
+Non-Crit Hits	Некритические удары
+OH ES Leech Base	База похищ. ЭЩ (вторая рука)
+OH Life Leech Base	База похищ. здоровья (вторая рука)
+OH Mana Leech Base	База похищ. маны (вторая рука)
+Over-Time Leech	Похищение за время
+Over-Time Leech Amount	Объём похищения за время
+Over-Time Leech Rate	Скорость похищения за время
+Overlapping Instances	Пересекающиеся эффекты
+Power is assumed to be 20, the Power of a Unique enemy, but you can override it here.	Сила считается равной 20 (сила уникального врага), но здесь это можно изменить.
+Prospero's Coin 1	Монета Просперо 1
+Prospero's Coin 2	Монета Просперо 2
+Recovery Rate	Скорость восстановления
+Remnant Recipient	Получатель остатков
+Reserved Nightguard	Зарезервировано Завесы ночи
+Skills that remove Decay deal their extra damage all of the time, instead of only as long as	Умения, снимающие Разложение, всегда наносят свой доп. урон, а не только пока
+Sets	Наборы
+The number of seconds grenades have been stationary, which is used to determine the damage bonus from Adhesive Grenades.	Число секунд, в течение которых гранаты неподвижны; по нему определяется бонус к урону от Липких гранат.
+The rarity coefficient is 1, 2 or 5 for Normal, Magic or Rare enemies	Коэффициент редкости равен 1, 2 или 5 для обычных, магических или редких врагов
+The total Power of a full pack is usually also around 15 to 20, but only if you hit every monster in it.	Общая сила полной группы обычно тоже около 15–20, но только если вы бьёте каждого монстра в ней.
+These gems are not recognised by this version of Path of Building and were not imported	Эти камни не распознаются этой версией Path of Building и не были импортированы
+This is added to the Decay inflicted by your skills when working out how long the enemy has Decay.	Добавляется к Разложению от ваших умений при расчёте того, как долго на враге держится Разложение.
+This is automatically enabled if you have a Life flask active,	Включается автоматически, если у вас активен флакон здоровья,
+This is automatically enabled if you have a Mana flask active,	Включается автоматически, если у вас активен флакон маны,
+This skill reserves Spirit in all weapon sets and must be enabled in all sets.	Это умение резервирует дух во всех наборах оружия и должно быть включено во всех наборах.
+Total Inflicted	Всего наложено
+Total Leech Rate	Общая скорость похищения
+Total Leech per Hit	Общее похищение за удар
+Total Nightguard	Всего Завесы ночи
+Total Recovery on Hit	Общее восстановление при ударе
+Total Recovery per Hit	Общее восстановление за удар
+Total Removed	Всего снято
+Unique enemies always have 20 Power	У уникальных врагов сила всегда равна 20
+Unrecognised Gems	Неопознанные камни
+Use this for burst damage against an enemy that is already fully Decayed.	Используйте для взрывного урона по врагу, у которого уже полное Разложение.
+Used a Skill from Ready Stance Recently?	Недавно использовали умение из боевой стойки?
+Weapon 1 Set 3	Оружие 1, набор 3
+Weapon 2 Set 3	Оружие 2, набор 3
+Withered applies 5% increased Damage over Time taken per stack to the enemy, up to 10 stacks.	Истощение повышает получаемый врагом периодический урон на 5% за каждый стак, максимум 10 стаков.
+Withered applies 5% increased Damage over Time taken per stack to you, up to 10 stacks.	Истощение повышает получаемый вами периодический урон на 5% за каждый стак, максимум 10 стаков.
+active instance	активный эффект
+all Elemental Resistances	все сопротивления стихиям
+armour/energy shield	броня/энергетический щит
+capped at %.2f	ограничено %.2f
+catalysts can be applied to this item	к этому предмету можно применить катализаторы
+combined base leech	суммарное базовое похищение
+crest shield	щит-гребень
+crit chance	шанс крита
+crit instance	критический эффект
+dodge roll metre	шкала уворота кувырком
+effective base leech	эффективное базовое похищение
+energy shield	энергетический щит
+expected strongest simultaneous hit	ожидаемый сильнейший одновременный удар
+grants skill	даёт умение
+hit chance	шанс попадания
+maximum Energy	максимум энергии
+melee Hit	удар в ближнем бою
+per hit	за удар
+strongest active instance applies	применяется сильнейший активный эффект
+such as Herald of Chayula or allies.	например, от Вестника Чаюлы или союзников.
+the Decay you inflict lasts.	длится накладываемое вами Разложение.
+tower shield	ростовой щит
