@@ -712,7 +712,7 @@ Enchant #2:	Чары №2:
 No changes from unallocating this node.	Снятие этого узла ничего не меняет.
 No changes from allocating this node or the nodes leading to it.	Выбор этого узла и ведущих к нему узлов ничего не меняет.
 No changes from unallocating this node or the nodes leading to it.	Снятие этого узла и ведущих к нему узлов ничего не меняет.
-Ctrl + Shift + LMB/RMB/MMB	Ctrl + Shift + ЛКМ/ПКМ
-Allocate node to weapon set 1 / 2 / 3	Выбрать узел для набора оружия 1 / 2
+Ctrl + Shift + LMB/RMB/MMB	Ctrl + Shift + ЛКМ/ПКМ/СКМ
+Allocate node to weapon set 1 / 2 / 3	Выбрать узел для набора оружия 1 / 2 / 3
 Alt + MWheel	Alt + колесо
 Change weapon set allocation mode	Сменить режим выбора узлов для наборов оружия
