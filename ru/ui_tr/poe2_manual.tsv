@@ -60,7 +60,7 @@
 (Negative resistance unaffected by penetration)	(отрицательное сопротивление не меняется от пробивания)
 (Penetration cannot bring resistances below 0)	(пробивание не опускает сопротивление ниже 0)
 (Perfect Timing Window)	(окно идеального тайминга)
-(Power / per = base)	(сила / за = база)
+(Power / per = base)	(уровень угрозы / за = база)
 (Total Revival Time)	(общее время возрождения)
 (Uncapped ailment DPS Range)	(диапазон УВС состояния без ограничения)
 (Uncapped raw ailment DPS)	(исходный УВС состояния без ограничения)
@@ -78,10 +78,10 @@
 (base cast time)	(базовое время каста)
 (base chaos gain per flame)	(базовый прирост хаоса за пламя)
 (base life leech per flame)	(базовое похищение здоровья за пламя)
-(base life per remnant)	(базовое здоровье за остаток)
+(base life per remnant)	(базовое здоровье за сгусток)
 (base magnitude)	(базовая сила)
 (base mana leech per flame)	(базовое похищение маны за пламя)
-(base mana per remnant)	(базовая мана за остаток)
+(base mana per remnant)	(базовая мана за сгусток)
 (base parry range for non-projectiles)	(базовая дальность парирования, не снаряды)
 (base parry range for projectiles)	(базовая дальность парирования снарядов)
 (base reload rate)	(базовая скорость перезарядки)
@@ -116,14 +116,14 @@
 (if not maximum)	(если не максимум)
 (increased cull threshold)	(повышенный порог добивания)
 (increased magnitude)	(повышенная сила)
-(increased/reduced cast speed)	(повышение/снижение скорости каста)
+(increased/reduced cast speed)	(повышение/снижение скорости сотворения чар)
 (increased/reduced detonation time)	(повышение/снижение времени подрыва)
 (increased/reduced penalty)	(повышение/снижение штрафа)
 (level from corruption)	(уровень от осквернения)
 (life leech per flame)	(похищение здоровья за пламя)
-(life per remnant)	(здоровье за остаток)
+(life per remnant)	(здоровье за сгусток)
 (mana leech per flame)	(похищение маны за пламя)
-(mana per remnant)	(мана за остаток)
+(mana per remnant)	(мана за сгусток)
 (minimum channel time)	(минимальное время поддержки)
 (more magnitude)	(больше силы)
 (more threshold)	(больше порога)
@@ -143,7 +143,7 @@
 (quality from supports)	(качество от поддержек)
 (reload rate)	(скорость перезарядки)
 (reload time)	(время перезарядки)
-(remnant effect modifier)	(модификатор эффекта остатков)
+(remnant effect modifier)	(модификатор эффекта сгустков)
 (skill hits once with each weapon)	(умение бьёт по разу каждым оружием)
 (taken from deflected hits, scaled by deflect chance)	(из отклонённых ударов, с учётом шанса отклонения)
 (taken from hits)	(из ударов)
@@ -368,7 +368,7 @@ Crit Bifurcate Chance	Шанс раздвоения крита
 Crit Max	Крит. макс.
 Crit Min	Крит. мин.
 Critical Hit Range	Диапазон крит. ударов
-Critical weakness stacks	Стаки критической слабости
+Critical weakness stacks	Стаки критической уязвимости
 Current Energy Shield percentage	Текущий энергетический щит, %
 Current Energy Shield percentage:	Текущий энергетический щит, %:
 Current build	Текущий билд
@@ -419,13 +419,13 @@ Downsizing socket not found	Гнездо уменьшения не найден�
 Duration of parry debuff on enemy	Длительность эффекта парирования на враге
 ENERGY SHIELD	ЭНЕРГЕТИЧЕСКИЙ ЩИТ
 Each Faerie Fire Debuff causes Hits against the affected target to Gain 2% of damage as Extra Damage of a random Element.	Каждый эффект Огня фей заставляет удары по цели получать 2% урона как дополнительный урон случайной стихии.
-Each Magic enemy grants 2 Power	Каждый магический враг даёт 2 силы
-Each Normal enemy grants 1 Power	Каждый обычный враг даёт 1 силу
-Each Rare enemy grants 10 Power	Каждый редкий враг даёт 10 силы
-Each Unique enemy grants 20 Power	Каждый уникальный враг даёт 20 силы
+Each Magic enemy grants 2 Power	Каждый магический враг даёт 2 ед. уровня угрозы
+Each Normal enemy grants 1 Power	Каждый обычный враг даёт 1 ед. уровня угрозы
+Each Rare enemy grants 10 Power	Каждый редкий враг даёт 10 ед. уровня угрозы
+Each Unique enemy grants 20 Power	Каждый уникальный враг даёт 20 ед. уровня угрозы
 Each file holds one passive tree, one skill set and one item set.	Каждый файл содержит одно древо, один набор умений и один набор предметов.
 Each stack of Corrosion applies -5000 to total Armour and -1000 to total Evasion Rating to the enemy.	Каждый стак Коррозии даёт врагу -5000 к броне и -1000 к уклонению.
-Each stack of critical weakness applies +0.5% to critical strike chance against the affected target	Каждый стак критической слабости даёт +0.5% к шансу критического удара по цели
+Each stack of critical weakness applies +0.5% to critical strike chance against the affected target	Каждый стак критической уязвимости даёт +0.5% к шансу критического удара по цели
 Earthquake of Amplification	Землетрясение: усиление
 Edit...	Изменить...
 Eff. Bolt Count	Эфф. число болтов
@@ -595,7 +595,7 @@ Levels from Supports	Уровни от поддержек
 Life Flask	Флакон здоровья
 Life Leech/Flame	Похищение здоровья/пламя
 Life change prevented by Eternal Life	Изменение здоровья предотвращено Вечной жизнью
-Life per Remnant	Здоровье за остаток
+Life per Remnant	Здоровье за сгусток
 Lightning Infused?	Насыщено молнией?
 Lightning Skill used Recently	Умение молнии использовано недавно
 Lightning Spire Trap	Ловушка с шпилем молнии
@@ -611,7 +611,7 @@ MS While Casting	СП при касте
 Magnitude Effect	Эффект силы
 Maim applies the following effects.	Увечье даёт следующие эффекты.
 Mana Leech/Flame	Похищение маны/пламя
-Mana per Remnant	Мана за остаток
+Mana per Remnant	Мана за сгусток
 Mana through MoM	Мана через Мантию маны
 Manaforged Arrows	Стрелы из маны
 Manage Beasts...	Управление зверями...
@@ -629,7 +629,7 @@ Medium Cluster Jewel	Средний кластерный самоцвет
 Medium sets the radius to 3.	Средний: радиус 3.
 Metres	Метры
 Minimum Movement Speed while using this skill	Мин. скорость передвижения при использовании умения
-Minimum Warcry Power from CryWolf	Минимальная сила боевого клича от Волчьего воя
+Minimum Warcry Power from CryWolf	Минимальный уровень угрозы боевого клича от Волчьего воя
 Minion Revival Time	Время возрождения приспешника
 Minion Skill Stat Set	Набор свойств умения приспешника
 Missing LUT	Нет таблицы LUT
@@ -655,7 +655,7 @@ Number of Purple Flames of Chayula collected (max 10).	Число собранн
 Number of different Ammunition types used in tha past 10s	Число разных типов боеприпасов за последние 10 с
 Number of different Grenade types used in tha past 10s	Число разных типов гранат за последние 10 с
 OH Crit Bifurcates	Раздвоение крита ОР
-Offerings created by culling enemies gain 1% increased effect per Power.	Подношения, созданные добиванием врагов, получают 1% повышения эффекта за единицу силы.
+Offerings created by culling enemies gain 1% increased effect per Power.	Подношения, созданные добиванием врагов, получают 1% повышения эффекта за каждую единицу уровня угрозы.
 Oil	Масло
 One	Один
 One of the following	Одно из следующего
@@ -697,8 +697,8 @@ Please Wait	Подождите
 Please wait while we complete installation...	Подождите, идёт завершение установки...
 Pool	Пул
 Position	Позиция
-Power is assumed to be 20 if your target is a Boss, but you can override it here if necessary.	Если цель — босс, сила считается равной 20, но здесь это можно изменить.
-Power of Culled Enemy?	Сила добитого врага?
+Power is assumed to be 20 if your target is a Boss, but you can override it here if necessary.	Если цель — босс, уровень угрозы считается равным 20, но здесь это можно изменить.
+Power of Culled Enemy?	Уровень угрозы добитого врага?
 Precise Technique	Точная техника
 Predator	Хищник
 Prefix your search with "oil	Начните поиск с "oil
@@ -726,13 +726,13 @@ Reaver (Attack)	Разоритель (атака)
 Redirect URI	URI перенаправления
 Reduction from combined Defence	Снижение от общей защиты
 Regular Hit	Обычный удар
-Remnant Effect Mod	Мод эффекта остатков
+Remnant Effect Mod	Мод эффекта сгустков
 Requests are being sent too fast, try again in	Запросы отправляются слишком часто, повторите через
 Required Stats	Требуемые свойства
 Requires PoB to restart for it to take effect	Требуется перезапуск PoB, чтобы изменение вступило в силу
 Requires allocation of node	Требуется взять узел
 Requires an active Jewel Socket.	Требуется активное гнездо самоцвета.
-Reserved Darkness	Зарезервированная тьма
+Reserved Darkness	Удержанная тьма
 Resolving PoEURL link...	Разбор ссылки PoEURL...
 Restarting...	Перезапуск...
 Resulting Parry Debuff Magnitude	Итоговая сила эффекта парирования
@@ -876,7 +876,7 @@ This option prevents EE from being reset by the hit damage of your main skill.	�
 This option sets whether or not the enemy has hit you with Cold Damage in the last 4 seconds.	Задаёт, наносил ли вам враг урон от холода за последние 4 секунды.
 This option sets whether or not the enemy has hit you with Fire Damage in the last 4 seconds.	Задаёт, наносил ли вам враг урон от огня за последние 4 секунды.
 This option sets whether or not the enemy has hit you with Lightning Damage in the last 4 seconds.	Задаёт, наносил ли вам враг урон от молнии за последние 4 секунды.
-This option will also allow you to input the effect of Critical Weakness.	Эта опция также позволяет задать эффект критической слабости.
+This option will also allow you to input the effect of Critical Weakness.	Эта опция также позволяет задать эффект критической уязвимости.
 This overrides the default enemy level used to estimate your hit,	Заменяет уровень врага по умолчанию, используемый для оценки вашего удара,
 This overrides the default enemy level used to estimate your hit, evade chance, and damage reduction.	Заменяет уровень врага по умолчанию, используемый для оценки вашего удара, шанса уклонения и снижения урона.
 This setting has no effect if you have 100% chance to Defend with Double Armour.	Эта настройка не действует, если у вас 100% шанс защититься двойной бронёй.
@@ -916,7 +916,7 @@ Underline	Подчёркнутый
 Unhandled OP	Необработанная операция
 Unhinge	Безумие
 Unidentified item	Неопознанный предмет
-Unique enemies always have 20 Power.	У уникальных врагов всегда 20 силы.
+Unique enemies always have 20 Power.	У уникальных врагов уровень угрозы всегда равен 20.
 Unnamed	Без имени
 Unnamed Build	Билд без имени
 Unravel	Распутывание
@@ -1023,8 +1023,8 @@ You have too many gem groups allocated. Max allowed is {0}. You have {1} non-ite
 # of Hazards triggered in past 8s	# помех сработало за последние 8 с
 # of seconds stationary	# секунд без движения
 % of `dmgType` leeched as `resource`	% урона (`dmgType`), похищаемого как `resource`
-%.2f Ignites per second, %.2f base Energy each (Monster Power x unmitigated Ignite damage / enemy Ailment Threshold, up to Monster Power)	%.2f поджогов в секунду, по %.2f базовой энергии за каждый (угроза монстра × неослабленный урон поджога / порог состояний врага, не более угрозы монстра)
-%.2f Shocks per second, %.2f base Energy each (Monster Power)	%.2f шоков в секунду, по %.2f базовой энергии за каждый (угроза монстра)
+%.2f Ignites per second, %.2f base Energy each (Monster Power x unmitigated Ignite damage / enemy Ailment Threshold, up to Monster Power)	%.2f поджогов в секунду, по %.2f базовой энергии за каждый (уровень угрозы монстра × неослабленный урон поджога / порог состояний врага, не более уровня угрозы монстра)
+%.2f Shocks per second, %.2f base Energy each (Monster Power)	%.2f шоков в секунду, по %.2f базовой энергии за каждый (уровень угрозы монстра)
 (%.1f DPS)	(%.1f УВС)
 (%.1f%% leech uptime; non-overlapping instances use average roll)	(%.1f%% времени действия похищения; непересекающиеся эффекты используют среднее значение)
 (100% of leech is instant)	(100% похищения мгновенно)
@@ -1078,7 +1078,7 @@ Active Instances	Активные эффекты
 Additional Decay inflicted per second	Доп. Разложение в секунду
 Allies in Presence	Союзники в присутствии
 Already active from	Уже активно от
-Are you Readied?	Вы в боевой стойке?
+Are you Readied?	Ваше оружие наизготовку?
 Are you in Stealth?	Вы в скрытности?
 Assuming every use kills	Если каждое использование убивает
 Available node options are	Доступные варианты узла:
@@ -1116,7 +1116,7 @@ ES % Cost	Цена ЭЩ, %
 ES Leech Amount	Объём похищ. ЭЩ
 ES Leech Base	База похищ. ЭЩ
 ES Leech Duration	Длит. похищ. ЭЩ
-Each enemy's Power is its base Power multiplied by a rarity coefficient	Сила каждого врага равна его базовой силе, умноженной на коэффициент редкости
+Each enemy's Power is its base Power multiplied by a rarity coefficient	Уровень угрозы каждого врага равен его базовому уровню угрозы, умноженному на коэффициент редкости
 Each stack adds +1% to Total Critical Hit Chance against the enemy, up to 10 stacks.	Каждый стак добавляет +1% к общему шансу критического удара по врагу, максимум 10 стаков.
 Effective Base Leech	Эффективное базовое похищение
 Effective Base Leech (average hit; 100% instant)	Эффективное базовое похищение (средний удар; 100% мгновенно)
@@ -1161,7 +1161,7 @@ Mana Leech Base	База похищ. маны
 Mana Leech Duration	Длит. похищ. маны
 Maximum Energy	Максимум энергии
 Meta Skills	Мета-умения
-Meta Skills gain Energy in proportion to the Power of the enemies involved.	Мета-умения получают энергию пропорционально силе задействованных врагов.
+Meta Skills gain Energy in proportion to the Power of the enemies involved.	Мета-умения получают энергию пропорционально уровню угрозы задействованных врагов.
 Non-Crit Base Leech	Базовое похищение (не крит)
 Non-Crit Hits	Некритические удары
 OH ES Leech Base	База похищ. ЭЩ (вторая рука)
@@ -1171,17 +1171,17 @@ Over-Time Leech	Похищение за время
 Over-Time Leech Amount	Объём похищения за время
 Over-Time Leech Rate	Скорость похищения за время
 Overlapping Instances	Пересекающиеся эффекты
-Power is assumed to be 20, the Power of a Unique enemy, but you can override it here.	Сила считается равной 20 (сила уникального врага), но здесь это можно изменить.
+Power is assumed to be 20, the Power of a Unique enemy, but you can override it here.	Уровень угрозы считается равным 20 (уровень угрозы уникального врага), но здесь это можно изменить.
 Prospero's Coin 1	Монета Просперо 1
 Prospero's Coin 2	Монета Просперо 2
 Recovery Rate	Скорость восстановления
-Remnant Recipient	Получатель остатков
-Reserved Nightguard	Зарезервировано Завесы ночи
+Remnant Recipient	Получатель сгустков
+Reserved Nightguard	Удержано Завесы ночи
 Skills that remove Decay deal their extra damage all of the time, instead of only as long as	Умения, снимающие Разложение, всегда наносят свой доп. урон, а не только пока
 Sets	Наборы
 The number of seconds grenades have been stationary, which is used to determine the damage bonus from Adhesive Grenades.	Число секунд, в течение которых гранаты неподвижны; по нему определяется бонус к урону от Липких гранат.
 The rarity coefficient is 1, 2 or 5 for Normal, Magic or Rare enemies	Коэффициент редкости равен 1, 2 или 5 для обычных, магических или редких врагов
-The total Power of a full pack is usually also around 15 to 20, but only if you hit every monster in it.	Общая сила полной группы обычно тоже около 15–20, но только если вы бьёте каждого монстра в ней.
+The total Power of a full pack is usually also around 15 to 20, but only if you hit every monster in it.	Общий уровень угрозы полной группы обычно тоже около 15–20, но только если вы бьёте каждого монстра в ней.
 These gems are not recognised by this version of Path of Building and were not imported	Эти камни не распознаются этой версией Path of Building и не были импортированы
 This is added to the Decay inflicted by your skills when working out how long the enemy has Decay.	Добавляется к Разложению от ваших умений при расчёте того, как долго на враге держится Разложение.
 This is automatically enabled if you have a Life flask active,	Включается автоматически, если у вас активен флакон здоровья,
@@ -1194,10 +1194,10 @@ Total Nightguard	Всего Завесы ночи
 Total Recovery on Hit	Общее восстановление при ударе
 Total Recovery per Hit	Общее восстановление за удар
 Total Removed	Всего снято
-Unique enemies always have 20 Power	У уникальных врагов сила всегда равна 20
+Unique enemies always have 20 Power	У уникальных врагов уровень угрозы всегда равен 20
 Unrecognised Gems	Неопознанные камни
 Use this for burst damage against an enemy that is already fully Decayed.	Используйте для взрывного урона по врагу, у которого уже полное Разложение.
-Used a Skill from Ready Stance Recently?	Недавно использовали умение из боевой стойки?
+Used a Skill from Ready Stance Recently?	Недавно использовали умение наизготовку?
 Weapon 1 Set 3	Оружие 1, набор 3
 Weapon 2 Set 3	Оружие 2, набор 3
 Withered applies 5% increased Damage over Time taken per stack to the enemy, up to 10 stacks.	Истощение повышает получаемый врагом периодический урон на 5% за каждый стак, максимум 10 стаков.
@@ -1224,3 +1224,34 @@ strongest active instance applies	применяется сильнейший а
 such as Herald of Chayula or allies.	например, от Вестника Чаюлы или союзников.
 the Decay you inflict lasts.	длится накладываемое вами Разложение.
 tower shield	ростовой щит
+Do you have a Life Flask active?	Действует ли на вас флакон здоровья?
+Do you have a Mana Flask active?	Действует ли на вас флакон маны?
+Enemy Life % higher than Player?	У врага здоровья в % больше, чем у игрока?
+-30% Reduced Movement Speed	Скорость передвижения снижена на 30%
+-15% Reduced Evasion	Уклонение снижено на 15%
+-20% Less Accuracy	Меткость снижена на 20% (множитель «меньше»)
+-20% Less Evasion	Уклонение снижено на 20% (множитель «меньше»)
+Base Power is usually between 0.5 and 3, depending on how strong the monster is	Базовый уровень угрозы обычно от 0,5 до 3 в зависимости от силы монстра
+(cast speed)	(скорость сотворения чар)
+(trigger speed)	(скорость срабатывания)
+(trap throwing speed)	(скорость броска ловушки)
+(mine laying speed)	(скорость установки мин)
+(totem placement speed)	(скорость установки тотема)
+(effective reload speed)	(эффективная скорость перезарядки)
+(full unleash speed)	(скорость полного высвобождения)
+(This is the lowest movement speed you will reach while using this skill,	(Это самая низкая скорость передвижения, которой вы достигнете при использовании умения,
+subject to acceleration and deceleration)	с учётом ускорения и замедления)
+(Raw ailment DPS is	(Исходный УВС состояния
+(Raw Max ailment DPS is	(Исходный макс. УВС состояния
+overcapped	превышен
+by	на
+(equipped)	(надето)
+Save location	Место сохранения
+Is the enemy on Scorched Ground?	Враг на опалённой земле?
+Is the enemy on Chilled Ground?	Враг на замёрзшей земле?
+Is the enemy on Brittle Ground?	Враг на хрупкой земле?
+Is the enemy on Shocked Ground?	Враг на заряженной земле?
+Is the enemy on Sapped Ground?	Враг на ошеломляющей земле?
+(Superseded)	(заменён)
+Physical Max Hit	Макс. физ. удар
+Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.	Уровень угрозы определяет силу эффектов ваших боевых кличей и зависит от общего уровня угрозы ближайших врагов.

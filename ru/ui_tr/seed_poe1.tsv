@@ -904,8 +904,8 @@ Damage?	Урон?
 Damaging Hits	Наносящие урон удары
 Debilitated	Ослабленный
 Debilitated enemies deal 10% less damage.	Ослабленные враги наносят на 10% меньше урона.
-Decay DPS	УВС распада
-DecayDPS	УВС распада
+Decay DPS	УВС разложения
+DecayDPS	УВС разложения
 Decimal separator	Десятичный разделитель
 Default Item Set	Набор предметов по умолчанию
 Default character level	Уровень персонажа по умолчанию
@@ -1181,7 +1181,7 @@ Frost Shield Life	Здоровье щита мороза
 Frozen?	Заморожен?
 Full Culling DPS	Полный УВС добивания
 Full DPS	Полный УВС
-Full Decay DPS	Полный УВС распада
+Full Decay DPS	Полный УВС разложения
 Full Impale DPS	Полный УВС прокола
 FullDPS	Полный УВС
 GV needs to be split manually	ГВ нужно разделить вручную
@@ -1478,7 +1478,7 @@ Life?	Здоровье?
 Light Recoup	Возврат молнии
 Light.	Молния.
 Light. Damage	Урон молнии
-Lightning Max Hit	Макс. попадание молнии
+Lightning Max Hit	Макс. удар молнией
 Lightning Pen	Пробитие молнии
 Lightning Taken as	Молния получается как
 Lightning?	Молния?
@@ -2200,8 +2200,8 @@ Unparsable Header	Не удалось разобрать заголовок
 Unrecognised base in imported item	Неопознанная база в импортированном предмете
 Unrecognised gem name '	Неопознанное название камня '
 Unreleased	Не выпущено
-Unreserved life	Незарезервированное здоровье
-Unreserved$	Не зарезервировано$
+Unreserved life	Неудержанное здоровье
+Unreserved$	Не удержано$
 Untyped	Без типа
 Unused Items	Неиспользуемые предметы
 Update Available	Доступно обновление

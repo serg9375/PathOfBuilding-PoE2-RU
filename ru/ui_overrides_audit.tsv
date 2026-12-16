@@ -57,7 +57,7 @@ Also implies you've crit recently if the value is 3s or below	Также под�
 Amount of Rage Sacrificed (if not maximum):	Принесено свирепости (не макс.):
 Amount of stacks of Hoarfrost applied to the enemy.	Число зарядов «Изморози», наложенных на врага.
 AncestralEmpower+	Усил. предков+
-Append	Дописать
+Append	Доб.
 Applies mods that use `while stationary` and `per / every second while stationary`	Применяет моды «пока вы неподвижны» и «за каждую секунду неподвижности»
 Are you animating Lingering Blades?	Анимируете «Задерживающиеся клинки»?
 Are you out of Life Flask uses?	Нет зарядов флакона здоровья?
@@ -143,10 +143,6 @@ Double-clicking one will add the jewel with that seed and keystone to your build
 ENERGY SHIELD	ЭЩ
 ES Recharge started past 2 seconds?	Перезарядка ЭЩ идёт больше 2 с?
 Each Faerie Fire Debuff causes Hits against the affected target to Gain 2% of damage as Extra Damage of a random Element.	Каждый дебафф «Волшебный огонь» заставляет удары по цели получать 2% урона как дополнительный урон случайной стихии.
-Each Magic enemy grants 2 Power	Каждый магический враг даёт 2 мощи
-Each Normal enemy grants 1 Power	Каждый обычный враг даёт 1 мощь
-Each Rare enemy grants 10 Power	Каждый редкий враг даёт 10 мощи
-Each Unique enemy grants 20 Power	Каждый уникальный враг даёт 20 мощи
 Each stack of Corrosion applies -5000 to total Armour and -1000 to total Evasion Rating to the enemy.	Каждый заряд «Коррозии» даёт врагу -5000 к общей броне и -1000 к общему уклонению.
 Eff. Bolt Count	Эфф. болтов
 Eff. Maximum Hit Taken	Эфф. макс. удар
@@ -266,7 +262,7 @@ LMB / RMB + 3 / D	ЛКМ / ПКМ + 3 / D
 Lastly is the search results box. This will list seeds from the best to the worst based on your search parameters.	Наконец, поле результатов поиска: в нём зёрна перечислены от лучшего к худшему по вашим параметрам.
 Life Leech/Flame	Здор. за пламя
 Life leech	Похищ. здоровья
-Life per Remnant	Здор./остаток
+Life per Remnant	Здор./сгусток
 Life regen	Рег. здоровья
 Light Radius	Радиус света
 Limit of Node distance to search (lower = faster)	Дальность поиска узлов (меньше = быстрее)
@@ -361,7 +357,6 @@ Number of times you've Blocked in the past 10s	Блоков за последн�
 OH Crit Bifurcates	Раздв. крита ОР
 Offence/Defence	Наступл./защита
 Offensive power shows as red, defensive power as blue.	Наступательная сила показана красным, оборонительная - синим.
-Offerings created by culling enemies gain 1% increased effect per Power.	Подношения, созданные добиванием врагов, получают 1% повышения эффекта за единицу мощи.
 On an equipped item will open it on the edit menu on the right.	На надетом предмете открывает его в меню правки справа.
 Only non-instant spells you cast count	Считаются только неинстантные чары, которые вы применили
 Only the number of different spells you cast count	Считается только число разных чар, которые вы применили
@@ -391,7 +386,6 @@ Player and Minion Attacks incur an Accuracy penalty based on distance from the o
 Points	Оч.
 Poison DPS	УВС яда
 Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.	Мощь определяет силу баффов боевых кличей и зависит от суммарной силы ближайших врагов.
-Power is assumed to be 20 if your target is a Boss, but you can override it here if necessary.	Если цель - босс, мощь считается равной 20, но здесь её можно задать вручную.
 Presence Radius	Рад. присутствия
 Projectile avoid chance	Избег. снарядов
 PvP Tvalue override (ms):	Своё значение T для PvP (мс):
@@ -407,7 +401,7 @@ Red & Blue	Кр. и син.
 Red & Green	Кр. и зел.
 Redo	Повторить
 Reload Time	Время перезар.
-Remnant Effect Mod	Мод. эфф. ост.
+Remnant Effect Mod	Мод. эфф. сгустков
 Rename Build	Переименовать билд
 Rename Folder	Переименовать папку
 Rename item, set, etc.	Переименовать предмет, набор и т. п.
@@ -654,7 +648,6 @@ Tvalue in milliseconds. This overrides the Tvalue of a given skill, for instance
 Undo	Отменить
 Undo / Redo path respectively (in build selection menu)	Отменить / повторить путь (в списке билдов)
 Unique	Уникальный
-Unique enemies always have 20 Power.	У уникальных врагов всегда 20 мощи.
 Unnamed Build	Без имени
 Up/Down arrow	Стрелка вверх/вниз
 Use system default	Как в системе

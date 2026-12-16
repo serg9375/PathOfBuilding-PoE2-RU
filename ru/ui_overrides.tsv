@@ -92,7 +92,7 @@ Damage over Time	Урон со временем
 Deactivating this flask will give you	Деактивация этого флакона даст вам
 Debuff Dur. Mult.	Мн. длит. дебаф
 Debuff Effect	Эффект ослабления
-Decay Duration	Длит. распада
+Decay Duration	Длит. разложения
 Default gem level	Ур. камня по умолч.
 Default gem quality	Кач. камня по умолч.
 Del All	Очист.
@@ -422,7 +422,7 @@ Trap Throw Time	Время броска лов.
 Trap Trigg. Radius	Радиус сраб. лов.
 Trigger Rate Cap	Предел сраб./с
 Unnamed build	Без имени
-Unreserved	Не зарезерв.
+Unreserved	Не удерж.
 Update Ready	Обновление готово
 Update check failed!	Не удалось проверить обновления!
 Utility Flask Charges/s	Заряды вспом. флаконов/с
@@ -449,3 +449,4 @@ Sort by:	Сортировка:
 Append	Добав.
 Monster Stats	Статы монстра
 Non-Lineage	Не династические
+Skill Hit Damage:	Урон от удара:
